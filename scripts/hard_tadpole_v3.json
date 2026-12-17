@@ -7,6 +7,8 @@
     "M_Pl_reduced_GeV": 2.435e+18,
     "H0_GeV": 1.4377e-42
   },
+  "reference_scale_mu": "m_psi",
+  "scale_note": "c(mu) contains ln(m_psi^2/mu^2); phi_min is a scheme-dependent estimate at mu=m_psi, not a renormalisation-invariant prediction.",
   "m_phi_GeV": 261090294807399.0,
   "frame_factor": 4569.759999999999,
   "c_GeV4": 3.810598016307794e+39,

@@ -4,12 +4,12 @@
 
 ## 当前状态
 
-- Active manuscript: `main.tex`（58 页）；compiled `main.pdf`。
+- Active manuscript: `main.tex`（59 页）；compiled `main.pdf`。
 - 活跃门控全部通过：
   - `python scripts/v3_verify.py` → exit 0
   - `python scripts/verify_v3_claims.py` → 14 claims / 0 failures
   - `python scripts/v3_regression.py` → exit 0
-  - `python scripts/audit_v3_prose.py` → 39 checks / 0 failures
+- `python scripts/audit_v3_prose.py` → 53 checks / 0 failures
   - `python scripts/audit_tex_numbers.py` → exit 0
   - `python scripts/audit_repository_layout.py` → 19 checks / 0 failures
   - `pdflatex` ×2 → exit 0，58 pages；无 undefined references / missing figures
@@ -59,7 +59,7 @@
   \(c\simeq3.8\times10^{39}\) GeV⁴、\(|\Delta\alpha/\alpha|\simeq2.1\times10^{-25}\)、
   \(\Delta w_{\rm Ricci}\sim2.1\times10^{-223}\)、\(\delta\Phi/\PhiV\sim3.1\times10^{-111}\)；
   小节保留在正文。
-- [x] 长公式改为 `aligned` 消除 overfull；一致性修复后当前为 58 页。
+- [x] 长公式改为 `aligned` 消除 overfull；一致性修复后当前为 59 页。
 
 ## 2026-12-17 夜间：派生数字与 README 一致性修复
 
@@ -72,6 +72,25 @@
   增加 `requirements.txt` 和 `scripts/audit_v3_prose.py`。
 - [x] `wolfram/README.md` 和根 README 注明：主 41 图模型仍用旧
   \(-g_\chi\) 归一化，仅可用于比值；trial 模型才用 \(2g_\chi\)。
+
+## 2026-12-17 夜间（续）：物理陈述收紧
+
+- [x] 删除引力子对通道中依赖 Jordan-frame 表述的 \(R^2\) 结构对比；
+  改为只陈述 Einstein frame 最小点处的树级结果，并给出一圈量级尺度
+  \(5.8\times10^{-9}\) GeV；不再称与 \(R^2\) 有结构差异。
+- [x] hard tadpole 改为 \(c(\mu)\)，明确数值取 \(\mu=m_\psi\)、
+  系数含 \(\ln(m_\psi^2/\mu^2)\)、\(\varphi_{\min}\) 是 scheme-dependent
+  estimate，需结合 \(\lambda_0\) 跑动与 tadpole counterterm。
+- [x] 用显式 residual-motion 预算替换来源不明的 \(\Delta w\le10^{-10}\)：
+  Ricci \(2.1\times10^{-223}\)、tadpole \(5.7\times10^{-60}\)、
+  quantum \(2\times10^{-121}\)、tail 数值下溢；总计 \(<10^{-59}\)。
+- [x] 将 4.5 e-folds（约 1.4 个振荡）的 Floquet 线性扫描明确写成
+  不能排除共振；perturbative \(T_{\rm reh}\) 是条件分支。
+- [x] \(\Gamma_{\chi\to gg}\simeq0.060\) GeV（当前 benchmark 直接代入），
+  \(T_{\rm reh}^{\rm(anom)}\) 仅由 QCD 道定义；注明 anomaly 宽度归一化的
+  \(\mathcal O(1)\) convention uncertainty；\(\lambda_{\rm self}=5.6\times10^{-11}\)；
+  “strictly zero” 改为指数压低/数值下溢。
+- [x] `audit_v3_prose.py` 扩充为 53 项；README 同步。
 
 ## 提交前仍需作者确认/执行
 

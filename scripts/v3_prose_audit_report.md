@@ -15,6 +15,10 @@
 | n_s 1sigma lower edge | PASS | N=48.847 |
 | anomaly-channel Delta N | PASS | 1.0574 |
 | n_psi at benchmark H | PASS | 1.987993e-06 |
+| scalar self-coupling estimate | PASS | 5.5845e-11 |
+| QCD anomaly width at printed inputs | PASS | 0.0601 GeV |
+| QCD-only anomaly temperature | PASS | 2.068e+08 GeV |
+| graviton-loop rate scale arithmetic | PASS | 5.815e-09 GeV |
 | main.tex has m_\psi\simeq1.46\times10^{-3}H_{\rm inf} | PASS | present |
 | main.tex has 5.11\times10^{-92} | PASS | present |
 | main.tex has 5.37\times10^{-92} | PASS | present |
@@ -33,6 +37,16 @@
 | main.tex has \mathcal{G}\mathcal{G} | PASS | present |
 | main.tex has v3\_regression.py | PASS | present |
 | main.tex has audit\_v3\_prose.py | PASS | present |
+| main.tex has c(\mu)\,\varphi | PASS | present |
+| main.tex has \mu=m_\psi | PASS | present |
+| main.tex has 5.8\times10^{-9} | PASS | present |
+| main.tex has 5.6\times10^{-11} | PASS | present |
+| main.tex has \Gamma_{\chi\to gg}\simeq0.060 | PASS | present |
+| main.tex has below $10^{-59}$ | PASS | present |
+| main.tex has does not exclude a resonant band | PASS | present |
+| main.tex has not a structural distinction from $R^2$ inflation | PASS | present |
+| main.tex has scheme-dependent estimate | PASS | present |
+| main.tex has does not establish that non-homogeneous | PASS | present |
 | main.tex stale numeric/window/entry-point strings | PASS | absent |
 | 45--56 absent from README active text | PASS | absent |
 | old README dark-matter numbers removed | PASS | old DM section absent |
@@ -42,4 +56,4 @@
 | README mentions requirements.txt | PASS | present |
 | wolfram README warns about old one-loop normalization | PASS | caution present |
 
-39 checks, 0 failures
+53 checks, 0 failures

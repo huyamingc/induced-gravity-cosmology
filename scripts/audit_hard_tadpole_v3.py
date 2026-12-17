@@ -2,8 +2,10 @@
 """Arithmetic recheck of the hard-tadpole / Ricci-displacement numbers (AUDIT).
 
 Uses the v3 benchmark inputs and the formulas printed in Sec. VI and App. D5.
-This is an independent numerical check of the quoted estimates, not a new QFT
-calculation.
+This is an independent numerical check of the quoted estimates at the
+reference scale mu = m_psi, not a new QFT calculation.  The one-loop tadpole
+coefficient carries a ln(m_psi^2/mu^2) term; phi_min is scheme-dependent and
+is not a renormalisation-invariant prediction.
 """
 from __future__ import annotations
 
@@ -37,6 +39,8 @@ dw_ricci = delta_phi_ratio ** 2 / (6.0 * OmegaL * xi)
 out = {
     "inputs": {"xi": xi, "m_chi_GeV": mchi, "m_psi_GeV": mpsi,
                "lambda0": lam, "M_Pl_reduced_GeV": MP, "H0_GeV": H0},
+    "reference_scale_mu": "m_psi",
+    "scale_note": "c(mu) contains ln(m_psi^2/mu^2); phi_min is a scheme-dependent estimate at mu=m_psi, not a renormalisation-invariant prediction.",
     "m_phi_GeV": mp,
     "frame_factor": frame_factor,
     "c_GeV4": c,
@@ -52,6 +56,6 @@ out = {
 (HERE / "hard_tadpole_v3.json").write_text(
     json.dumps(out, indent=2) + "\n", encoding="utf-8")
 for name, value in out.items():
-    if isinstance(value, dict):
+    if isinstance(value, (dict, str)):
         continue
     print(f"{name}: {value:.6e}")

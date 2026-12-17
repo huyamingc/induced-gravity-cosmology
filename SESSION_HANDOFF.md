@@ -1,18 +1,21 @@
 # 新会话续推导交接（2026-12-17）
 
-> **最新状态（2026-12-17 夜间，派生数字与 README 一致性修复）**：
-> 主稿仍为树级 benchmark，但清除了旧基准残留并修正 \(n_s\) 窗口逻辑。
-> 当前 `main.tex` 58 页，SHA-256
-> `3df9486f0f4a2619ac160dae0b5ebd5b2da36c8cb031ae2198878b7b23da5724`；
+> **最新状态（2026-12-17 夜间，派生数字修复 + 物理陈述收紧）**：
+> 主稿仍为树级 benchmark，且 headline 未因本轮文字修订改变。
+> 当前 `main.tex` 59 页，SHA-256
+> `5cf9297b51b1d2a41a913663cc01f21f9ed64907b89cb432591b2599f2e0a14c`；
 > `main.pdf` SHA-256
-> `5c39ccdb26a0a080b88cb8b79a978dc3ec744919baa536fd7ce208d54f30a5bb`；
+> `eeb456368c8137591012398a3e4a170a8b18548fdd9aa732bd2d283d1b63442b`；
 > `submission/EPJC_v3_source_2026-12-17.zip` SHA-256
-> `69eacfe8853d4fdf66b6960e7b727821896ee5c6e664d99cc4e98e9c0365893c`。
+> `6e9d5a9f8910071ada00ac8c161ecb1e32baeb178c08d3ba60e8b3fd8d2aaffc`。
 > 活跃门控：`v3_verify.py` exit 0、`verify_v3_claims.py` 14/0、
-> `v3_regression.py` exit 0、`audit_v3_prose.py` 39/0、
+> `v3_regression.py` exit 0、`audit_v3_prose.py` 53/0、
 > `audit_tex_numbers.py` exit 0、`audit_repository_layout.py` 19/0；
 > `pdflatex` 两遍 exit 0、0 overfull box、0 undefined reference。
-> 修复提交为 `dd24282`（已推送 `origin/main`）。详见 README 的
+> 第一轮修复提交为 `dd24282`（已推送 `origin/main`）。这轮又删除了引力子通道
+> 的 \(R^2\) 结构对比、明确 tadpole 系数的 \(\mu\) 依赖、用 \(<10^{-59}\)
+> 的显式预算替换 \(10^{-10}\)、把短 Floquet 扫描写成不能排除共振，
+> 并校正 \(\lambda_{\rm self}\)、anomaly 宽度的归一化/温度口径。详见 README 的
 > "Prose consistency repair"、`scripts/audit_v3_prose.py` 与
 > `scripts/v3_prose_audit_report.md`。
 > 下列按日期排列的历史记录保留当时状态，具体旧数字以本段和当前 README 为准。
@@ -41,9 +44,9 @@
   2. 冻结原始版本，并把 v3 作为当前主体；
   3. 在 README / 审计文件中记录有用路径；
   4. 把必要聊天内容写入本交接文件。
-- **当前主稿**：根目录 `main.tex` / `main.pdf`（v3，58 页），
-  SHA-256 `3df9486f0f4a2619ac160dae0b5ebd5b2da36c8cb031ae2198878b7b23da5724`（tex）。
-  当前 PDF 哈希 `5c39ccdb26a0a080b88cb8b79a978dc3ec744919baa536fd7ce208d54f30a5bb`。
+- **当前主稿**：根目录 `main.tex` / `main.pdf`（v3，59 页），
+  SHA-256 `5cf9297b51b1d2a41a913663cc01f21f9ed64907b89cb432591b2599f2e0a14c`（tex）。
+  当前 PDF 哈希 `eeb456368c8137591012398a3e4a170a8b18548fdd9aa732bd2d283d1b63442b`。
   （19:55 按选项 B 加入 hybrid EFT scheme：gχ 与 χff 用 MSbar、外场/质量
   on-shell、μ0=mχ、gχ(μ0) 为输入；RG 方程、UV matching 限制；仍 59 页，
   gates 全过。）

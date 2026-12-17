@@ -19,12 +19,12 @@ Target: `main.tex`
 
 | Pattern | Line | Context check | Verdict |
 |---|---|---|---|
-| attractor r at N=50 | L72 | allow | OK_NOTE |
-| attractor r at N=50 | L262 | allow | OK_NOTE |
-| large-field analytic lambda0 | L1162 | allow | OK_NOTE |
-| large-field analytic lambda0 | L1167 | allow | OK_NOTE |
+| attractor r at N=50 | L71 | allow | OK_NOTE |
+| attractor r at N=50 | L261 | allow | OK_NOTE |
+| large-field analytic lambda0 | L1173 | allow | OK_NOTE |
 | large-field analytic lambda0 | L1178 | allow | OK_NOTE |
-| wrong A5 formula value | L1167 | allow | OK_NOTE |
+| large-field analytic lambda0 | L1189 | allow | OK_NOTE |
+| wrong A5 formula value | L1178 | allow | OK_NOTE |
 
 Statistics: OK_NOTE=6, FLAG=0
 

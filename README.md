@@ -5,7 +5,7 @@ Paper: **Induced-Gravity Cosmology: Inflation, Dark Energy, and Dark Matter from
 Target journal: **Eur. Phys. J. C** (Springer Nature `sn-jnl`; SCOAP3 covers the journal, APC = 0).
 
 > **Version status (2026-12-17).** `main.tex` and `main.pdf` are now the
-> **v3 main manuscript** (58 pages). The original manuscript is frozen at
+> **v3 main manuscript** (59 pages). The original manuscript is frozen at
 > [`archive/original_v1/main.tex`](archive/original_v1/main.tex) and
 > [`archive/original_v1/main.pdf`](archive/original_v1/main.pdf), with
 > SHA-256 snapshots in `archive/original_v1/SHA256SUMS.txt`. The pre-promotion
@@ -33,7 +33,17 @@ Target journal: **Eur. Phys. J. C** (Springer Nature `sn-jnl`; SCOAP3 covers the
 > carries values left from the old $T_{\rm reh}=10^9$ GeV or $2.1\times10^8$ GeV
 > benchmarks. The corrected derived quantities are independently checked by
 > `scripts/audit_v3_prose.py`; the active benchmark numbers themselves are
-> unchanged. The active PDF is now 58 pages after the display-equation split.
+> unchanged. The active PDF is now 59 pages after the display-equation split.
+>
+> **Physics-clarification pass (2026-12-17, same day).** The frame-dependent
+> $R^2$ comparison for the graviton-pair channel was removed; the channel is
+> stated only as a tree-level Einstein-frame statement at the minimum. The
+> hard-tadpole values are now explicitly at $\mu=m_\psi$ and the coefficient is
+> declared scale-dependent. The unsourced $\Delta w\le10^{-10}$ was replaced
+> by the explicit budget (largest entry $5.7\times10^{-60}$, total below
+> $10^{-59}$). The 4.5 e-fold Floquet scan is explicitly stated not to exclude
+> resonance, and the anomaly-width normalization and $\lambda_{\rm self}$ were
+> clarified/corrected. No headline number changed.
 
 In pure induced gravity, a single real scalar $\Phi$ with non-minimal coupling
 $\xi\Phi^2R$ and a $\mathbb{Z}_2$-symmetric potential generates the Planck mass
@@ -45,9 +55,9 @@ $w_0=-1$ and is therefore exposed to DESI DR2.
 
 **Last active verification** (author machine, Python 3.13): `v3_verify.py`
 exit 0; `verify_v3_claims.py` 14 claims / 0 failures; `v3_regression.py`
-exit 0; `audit_v3_prose.py` 39 checks / 0 failures; `audit_tex_numbers.py`
+exit 0; `audit_v3_prose.py` 53 checks / 0 failures; `audit_tex_numbers.py`
 exit 0; `audit_repository_layout.py` 19 checks / 0 failures;
-`pdflatex main.tex` twice exit 0; active PDF **58 pages** (no overfull boxes
+`pdflatex main.tex` twice exit 0; active PDF **59 pages** (no overfull boxes
 and no undefined references in the final build). The old v1 baseline audits
 (152 claims, 93 consistency checks) remain historical records for
 `archive/original_v1/`, not a certification of the current v3 main.
@@ -636,7 +646,7 @@ source zip; all are kept at repository root for traceability.
 ## Main manuscript (v3; 2026-12-16, tree normalisation corrected 2026-12-17)
 
 `main.tex` is now the **active v3 main manuscript** and `main.pdf` is its
-58-page compiled PDF. The previous `main_v3.tex`/`main_v3.pdf` names were
+59-page compiled PDF. The previous `main_v3.tex`/`main_v3.pdf` names were
 promoted to `main.*`; the pre-promotion copies remain in
 `archive/v3_promotion/`. The abstract, front-matter note, body and tables now
 use one leading derivative-Higgs benchmark:
@@ -659,7 +669,7 @@ the `HuCompanion` citation has been removed.
 | Role | File |
 |---|---|
 | active v3 manuscript | `main.tex` |
-| active v3 compiled PDF | `main.pdf` (58 pages) |
+| active v3 compiled PDF | `main.pdf` (59 pages) |
 | frozen v1 original | `archive/original_v1/main.tex`, `archive/original_v1/main.pdf`, `archive/original_v1/SHA256SUMS.txt` |
 | v3 headline arithmetic check | `scripts/v3_verify.py` → `scripts/v3_benchmark.json`, `scripts/v3_verification_report.md` |
 | v3 active-claims registry | `scripts/verify_v3_claims.py` → `scripts/v3_claims_report.json`, `scripts/v3_claims_report.md` (14 claims, 0 failures) |
@@ -710,8 +720,8 @@ The earlier $32\pi$ branch is retained in
 | dilution, $H_{\rm reh}$, residual density | $5.11\times10^{-92}$, $35.3$ GeV, $8.36\times10^{-29}$ GeV$^4$ | `cosmo_model.py`; independently rechecked by `scripts/audit_v3_prose.py`; the alternative $N=51.28$ dilution is $5.37\times10^{-92}$ |
 | $T_{\rm reh}$ window and its anchor | $T=5.011\times10^9$ GeV row; $g\propto T_{\rm reh}^{-1/2}$ | `scripts/treh_error_band_v3.py` → `scripts/treh_error_band_v3.json` |
 | isocurvature energy fraction | $6.040\times10^{-14}$ | `scripts/v3_verify.py` leading stochastic-spectator estimate |
-| Minkowski Floquet band | $\kappa\simeq0.4$–$0.7$, $\mu\simeq0.13$–$0.22\,m_\chi$ | `scripts/floquet_higgs_check.py` |
-| actual-background window ratios | 0.57–1.25 over 4.5 e-folds, no monotonic growth | `scripts/floquet_expanding_higgs.py` |
+| Minkowski Floquet band (preliminary) | $\kappa\simeq0.4$–$0.7$, $\mu\simeq0.13$–$0.22\,m_\chi$ | `scripts/floquet_higgs_check.py`; harmonic approximation, not an absence/presence proof |
+| actual-background short window | 0.57–1.25 over 4.5 e-folds ($\approx1.4$ oscillations), no monotonic growth | `scripts/floquet_expanding_higgs.py`; too short to exclude resonance; non-perturbative reheating remains open |
 
 `scripts/v3_benchmark.json` stores the computed headline values;
 `scripts/v3_verification_report.md` is the readable output. The estimates not
@@ -741,7 +751,9 @@ and rejects superseded one-pass values. `audit_v3_prose.py` covers the derived
 numbers and stale prose that the 14-headline registry does not cover: dilution,
 $H_{\rm reh}$/GW scale, $V_{\rm end}/K_{\rm end}$, the $n_s$ window, the
 anomaly-channel $N$ shift, tadpole displacement, Tremaine--Gunn estimate,
-README normalization, and legacy entry-point wording. All listed active
+README normalization, legacy entry-point wording, the graviton-pair
+clarification, tadpole scale dependence, the residual-motion bound, and the
+Floquet/anomaly/$\lambda_{\rm self}$ wording. All listed active
 checks must pass.
 
 ### What is *not* certified
@@ -752,7 +764,9 @@ checks must pass.
 - The v3 numbers use the leading four-real-component $\chi\to HH$ width and a
   rematch of the saved exact-homogeneous spectrum. The $\mathcal O(g^2)$
   gauge/thermal width, a fresh mode integration, and the 3D preheating/lattice
-  calculation remain open.
+  calculation remain open. The 4.5 e-fold linear scan does not establish the
+  absence of derivative-Higgs parametric resonance; the perturbative $T_{\rm reh}$
+  is the conditional branch pending that calculation.
 - A one-loop check was started on 2026-12-17. An earlier intermediate model
   used ordinary rather than covariant derivatives in the dimension-five
   operator, so its gauge-dependent amplitudes (including the formerly quoted

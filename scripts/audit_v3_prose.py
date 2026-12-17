@@ -77,6 +77,17 @@ check("n_s 1sigma lower edge", abs(N_1sig_low - 48.85) < 0.15, f"N={N_1sig_low:.
 check("anomaly-channel Delta N", abs(dN_anom - 1.06) < 0.02, f"{dN_anom:.4f}")
 check("n_psi at benchmark H", abs(rem["n_over_H3_at_benchmark_H"] / 1.99e-6 - 1) < 5e-3,
       f"{rem['n_over_H3_at_benchmark_H']:.6e}")
+lambda_self = p["lambda0"] * cm.beta_p(XI) ** 4 / (4.0 * XI ** 2)
+check("scalar self-coupling estimate", abs(lambda_self / 5.6e-11 - 1) < 0.01, f"{lambda_self:.4e}")
+alpha_s = 0.0262
+gamma_gg = 7.0 ** 2 * alpha_s ** 2 * p["m_chi"] ** 3 / (
+    16.0 * math.pi ** 3 * M ** 2 * (6.0 + 1.0 / XI))
+check("QCD anomaly width at printed inputs", abs(gamma_gg / 0.060 - 1) < 0.01, f"{gamma_gg:.4f} GeV")
+T_gg = (90.0 / (math.pi ** 2 * 106.75)) ** 0.25 * math.sqrt(gamma_gg * M) / 1.0
+check("QCD-only anomaly temperature", abs(T_gg / 2.1e8 - 1) < 0.03, f"{T_gg:.3e} GeV")
+check("graviton-loop rate scale arithmetic",
+      abs(p["m_chi"] ** 5 / (16.0 * math.pi ** 2 * M ** 4) / 5.8e-9 - 1) < 0.01,
+      f"{p['m_chi'] ** 5 / (16.0 * math.pi ** 2 * M ** 4):.3e} GeV")
 
 # Printed rounding in main.tex.
 needed_tex = [
@@ -86,6 +97,11 @@ needed_tex = [
     r"1.30\times10^{63}", r"3.0\times10^{41}", r"\Delta N\simeq1.06",
     r"N\approx44", r"N\approx44.0", r"55.6", r"3.02N",
     r"\mathcal{G}\mathcal{G}", r"v3\_regression.py", r"audit\_v3\_prose.py",
+    r"c(\mu)\,\varphi", r"\mu=m_\psi", r"5.8\times10^{-9}",
+    r"5.6\times10^{-11}", r"\Gamma_{\chi\to gg}\simeq0.060",
+    r"below $10^{-59}$", r"does not exclude a resonant band",
+    r"not a structural distinction from $R^2$ inflation",
+    r"scheme-dependent estimate", r"does not establish that non-homogeneous",
 ]
 for s in needed_tex:
     check("main.tex has " + s, s in tex, "present" if s in tex else "MISSING")
@@ -96,6 +112,11 @@ forbidden("main.tex stale numeric/window/entry-point strings", [
     r"45$--$56", r"45\text{--}56", r"\chi\to h\bar h",
     r"anomaly-driven radiation bath", r"single entry point, \texttt{scripts/run\_all.py}",
     r"making the conformal-anomaly decay the dominant reheating channel",
+    r"structurally closed", r"in contrast to $R^2$ inflation",
+    r"independent of the renormalisation scale", r"4\times10^{-11}",
+    r"10^{-8}\,$GeV", r"\Gamma_{\chi\to gg}\simeq0.065",
+    r"removes the initial reason for alarm", r"strictly zero",
+    r"vanishes for every", r"\Delta w\leq10^{-10}",
 ])
 check("45--56 absent from README active text", "45--56" not in readme and "45–56" not in readme, "absent")
 check("old README dark-matter numbers removed",
