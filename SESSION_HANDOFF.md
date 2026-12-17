@@ -12,6 +12,9 @@
 > `v3_regression.py` exit 0、`audit_v3_prose.py` 39/0、
 > `audit_tex_numbers.py` exit 0、`audit_repository_layout.py` 19/0；
 > `pdflatex` 两遍 exit 0、0 overfull box、0 undefined reference。
+> 修复提交为 `dd24282`（已推送 `origin/main`）。详见 README 的
+> "Prose consistency repair"、`scripts/audit_v3_prose.py` 与
+> `scripts/v3_prose_audit_report.md`。
 > 下列按日期排列的历史记录保留当时状态，具体旧数字以本段和当前 README 为准。
 
 > **2026-12-17 16:00 已修正**：主稿树级 χ→HH 归一化由

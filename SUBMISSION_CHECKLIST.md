@@ -75,11 +75,10 @@
 
 ## 提交前仍需作者确认/执行
 
-- [ ] **commit/push 仓库**：目前 `git status` 有大量未提交/未跟踪的 v3
-  文件（包括新 NLO scripts、`wolfram/`、`SESSION_HANDOFF.md`）。
-  Code availability 指向公开 GitHub URL；提交前必须把 `main.tex`、
-  gate 脚本和所需数据 commit/push（不要提交 `wolfram/archive/debug_outputs/`
-  470 MB 等本地过程文件）。`docs/v3/` 的文档可随仓库提交。
+- [x] **commit/push 仓库**：已提交为 `dd24282` 并推送到 `origin/main`；
+  `main.tex`、PDF、源码 zip、README、派生数审计与数据均已入库。
+  未跟踪的 `InducedGravity_ZPenergy_SpacetimeBubbles/` 按约定未提交；
+  `wolfram/archive/debug_outputs/` 等本地大文件也未提交。
 - [ ] 用新 zip 上传；已生成
   `submission/EPJC_v3_source_2026-12-17.zip`（旧 `Suppl_Source_Files.zip`
   已删除）。
