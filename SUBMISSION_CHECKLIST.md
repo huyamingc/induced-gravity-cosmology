@@ -9,7 +9,7 @@
   - `python scripts/v3_verify.py` → exit 0
   - `python scripts/verify_v3_claims.py` → 14 claims / 0 failures
   - `python scripts/v3_regression.py` → exit 0
-- `python scripts/audit_v3_prose.py` → 58 checks / 0 failures
+- `python scripts/audit_v3_prose.py` → 60 checks / 0 failures
   - `python scripts/audit_tex_numbers.py` → exit 0
   - `python scripts/audit_repository_layout.py` → 19 checks / 0 failures
   - `pdflatex` ×2 → exit 0，58 pages；无 undefined references / missing figures
@@ -96,7 +96,9 @@
   （两处旧值已加入 forbidden）；附录 D 引用统一为
   `\ref{app:D}`+段号，不再硬编码；热化检查注明 \(10^9\) GeV 是参考点并补
   benchmark 处的 \(\Gamma/H\simeq1.8\times10^5\)；\(m_\psi n_\psi\propto m_\psi^2\)
-  改为局部近似的表述。`audit_v3_prose.py` 共 58 项。
+  改为局部近似的表述。`audit_v3_prose.py` 共 60 项。
+- [x] 最终量级核对：L713 稳定凝聚体相对暗物质预算的过闭合倍数
+  \(10^{18}\to10^{19}\)（独立复算 \(8.61\times10^{18}\)），并新增两条回归检查。
 
 ## 提交前仍需作者确认/执行
 

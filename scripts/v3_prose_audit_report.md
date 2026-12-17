@@ -18,6 +18,7 @@
 | n_psi at benchmark H | PASS | 1.987993e-06 |
 | rho_psi at production | PASS | 1.90544e+44 GeV^4 |
 | rho_psi/rho_end and reheating ratio | PASS | 1.22395e-19 |
+| stable-condensate overclosure relative to DM | PASS | 8.614e+18 |
 | scalar self-coupling estimate | PASS | 5.5845e-11 |
 | QCD anomaly width at printed inputs | PASS | 0.0601 GeV |
 | QCD-only anomaly temperature | PASS | 2.068e+08 GeV |
@@ -52,6 +53,7 @@
 | main.tex has does not establish that non-homogeneous | PASS | present |
 | main.tex has 1.91\times10^{44} | PASS | present |
 | main.tex has 1.22\times10^{-19} | PASS | present |
+| main.tex has by $\sim10^{19}$ relative to the dark-matter budget | PASS | present |
 | main.tex stale numeric/window/entry-point strings | PASS | absent |
 | 45--56 absent from README active text | PASS | absent |
 | old README dark-matter numbers removed | PASS | old DM section absent |
@@ -61,4 +63,4 @@
 | README mentions requirements.txt | PASS | present |
 | wolfram README warns about old one-loop normalization | PASS | caution present |
 
-58 checks, 0 failures
+60 checks, 0 failures

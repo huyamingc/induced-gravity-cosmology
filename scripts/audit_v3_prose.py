@@ -87,6 +87,9 @@ ratio_psi_end = rho_psi / rho_end
 check("rho_psi at production", abs(rho_psi / 1.91e44 - 1) < 5e-3, f"{rho_psi:.5e} GeV^4")
 check("rho_psi/rho_end and reheating ratio", abs(ratio_psi_end / 1.22e-19 - 1) < 5e-3,
       f"{ratio_psi_end:.5e}")
+rho_cond_over_DM = rho_residual / 9.7e-48
+check("stable-condensate overclosure relative to DM", abs(rho_cond_over_DM / 8.6e18 - 1) < 0.02,
+      f"{rho_cond_over_DM:.3e}")
 lambda_self = p["lambda0"] * cm.beta_p(XI) ** 4 / (4.0 * XI ** 2)
 check("scalar self-coupling estimate", abs(lambda_self / 5.6e-11 - 1) < 0.01, f"{lambda_self:.4e}")
 alpha_s = 0.0262
@@ -113,6 +116,7 @@ needed_tex = [
     r"not a structural distinction from $R^2$ inflation",
     r"scheme-dependent estimate", r"does not establish that non-homogeneous",
     r"1.91\times10^{44}", r"1.22\times10^{-19}",
+    r"by $\sim10^{19}$ relative to the dark-matter budget",
 ]
 for s in needed_tex:
     check("main.tex has " + s, s in tex, "present" if s in tex else "MISSING")
@@ -129,6 +133,7 @@ forbidden("main.tex stale numeric/window/entry-point strings", [
     r"removes the initial reason for alarm", r"strictly zero",
     r"vanishes for every", r"\Delta w\leq10^{-10}",
     r"1.8\times10^{44}", r"1.1\times10^{-19}",
+    r"by $\sim10^{18}$ relative to the dark-matter budget",
 ])
 check("45--56 absent from README active text", "45--56" not in readme and "45–56" not in readme, "absent")
 check("old README dark-matter numbers removed",

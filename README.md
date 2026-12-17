@@ -55,7 +55,7 @@ $w_0=-1$ and is therefore exposed to DESI DR2.
 
 **Last active verification** (author machine, Python 3.13): `v3_verify.py`
 exit 0; `verify_v3_claims.py` 14 claims / 0 failures; `v3_regression.py`
-exit 0; `audit_v3_prose.py` 58 checks / 0 failures; `audit_tex_numbers.py`
+exit 0; `audit_v3_prose.py` 60 checks / 0 failures; `audit_tex_numbers.py`
 exit 0; `audit_repository_layout.py` 19 checks / 0 failures;
 `pdflatex main.tex` twice exit 0; active PDF **59 pages** (no overfull boxes
 and no undefined references in the final build). The old v1 baseline audits
