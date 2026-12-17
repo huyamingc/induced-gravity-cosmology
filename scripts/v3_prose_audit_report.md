@@ -10,11 +10,14 @@
 | V_end at benchmark | PASS | 1.297970e+63 |
 | K_end at benchmark | PASS | 2.588254e+62 |
 | Tremaine-Gunn Q~m_psi^4 | PASS | 3.00873e+41 |
+| appendix references use the semantic label | PASS | D, D0, D4, D5, D5c resolve through \ref{app:D}+suffix |
 | n_s-only 2sigma lower edge | PASS | N=44.003 |
 | n_s-only 2sigma upper edge | PASS | N=72.592 |
 | n_s 1sigma lower edge | PASS | N=48.847 |
 | anomaly-channel Delta N | PASS | 1.0574 |
 | n_psi at benchmark H | PASS | 1.987993e-06 |
+| rho_psi at production | PASS | 1.90544e+44 GeV^4 |
+| rho_psi/rho_end and reheating ratio | PASS | 1.22395e-19 |
 | scalar self-coupling estimate | PASS | 5.5845e-11 |
 | QCD anomaly width at printed inputs | PASS | 0.0601 GeV |
 | QCD-only anomaly temperature | PASS | 2.068e+08 GeV |
@@ -47,6 +50,8 @@
 | main.tex has not a structural distinction from $R^2$ inflation | PASS | present |
 | main.tex has scheme-dependent estimate | PASS | present |
 | main.tex has does not establish that non-homogeneous | PASS | present |
+| main.tex has 1.91\times10^{44} | PASS | present |
+| main.tex has 1.22\times10^{-19} | PASS | present |
 | main.tex stale numeric/window/entry-point strings | PASS | absent |
 | 45--56 absent from README active text | PASS | absent |
 | old README dark-matter numbers removed | PASS | old DM section absent |
@@ -56,4 +61,4 @@
 | README mentions requirements.txt | PASS | present |
 | wolfram README warns about old one-loop normalization | PASS | caution present |
 
-53 checks, 0 failures
+58 checks, 0 failures

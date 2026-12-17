@@ -3,20 +3,23 @@
 > **最新状态（2026-12-17 夜间，派生数字修复 + 物理陈述收紧）**：
 > 主稿仍为树级 benchmark，且 headline 未因本轮文字修订改变。
 > 当前 `main.tex` 59 页，SHA-256
-> `5cf9297b51b1d2a41a913663cc01f21f9ed64907b89cb432591b2599f2e0a14c`；
+> `b68d7334242ce1631d5b5c855671e54465ce86fce48a2b405b9ccf4cdd31b27f`；
 > `main.pdf` SHA-256
-> `eeb456368c8137591012398a3e4a170a8b18548fdd9aa732bd2d283d1b63442b`；
+> `cbd20a2b7f43829bd0781ec308a5eb00f976c78a1af304942dabd63c6c8f4e38`；
 > `submission/EPJC_v3_source_2026-12-17.zip` SHA-256
-> `6e9d5a9f8910071ada00ac8c161ecb1e32baeb178c08d3ba60e8b3fd8d2aaffc`。
+> `0d527d5e21951c58cbb9049f8a0fdb44d4d6f370aa4351e954d6a73505b633a5`。
 > 活跃门控：`v3_verify.py` exit 0、`verify_v3_claims.py` 14/0、
-> `v3_regression.py` exit 0、`audit_v3_prose.py` 53/0、
+> `v3_regression.py` exit 0、`audit_v3_prose.py` 58/0、
 > `audit_tex_numbers.py` exit 0、`audit_repository_layout.py` 19/0；
 > `pdflatex` 两遍 exit 0、0 overfull box、0 undefined reference。
 > 第一轮修复提交为 `dd24282`（已推送 `origin/main`）。这轮又删除了引力子通道
 > 的 \(R^2\) 结构对比、明确 tadpole 系数的 \(\mu\) 依赖、用 \(<10^{-59}\)
 > 的显式预算替换 \(10^{-10}\)、把短 Floquet 扫描写成不能排除共振，
 > 并校正 \(\lambda_{\rm self}\)、anomaly 宽度的归一化/温度口径。本轮提交为
-> `2b1e6e1`（已推送 `origin/main`）。详见 README 的
+> `2b1e6e1`（已推送 `origin/main`）。最终补查又修正
+> \(\rho_\psi(a_{\rm end})=1.91\times10^{44}\) GeV⁴ 与两处比值
+> \(1.22\times10^{-19}\)，将附录 D 引用改为 `\ref{app:D}`+段号，
+> 并把 \(T=10^9\) GeV 的热化检查标明为参考点。详见 README 的
 > "Prose consistency repair"、`scripts/audit_v3_prose.py` 与
 > `scripts/v3_prose_audit_report.md`。
 > 下列按日期排列的历史记录保留当时状态，具体旧数字以本段和当前 README 为准。
@@ -46,8 +49,8 @@
   3. 在 README / 审计文件中记录有用路径；
   4. 把必要聊天内容写入本交接文件。
 - **当前主稿**：根目录 `main.tex` / `main.pdf`（v3，59 页），
-  SHA-256 `5cf9297b51b1d2a41a913663cc01f21f9ed64907b89cb432591b2599f2e0a14c`（tex）。
-  当前 PDF 哈希 `eeb456368c8137591012398a3e4a170a8b18548fdd9aa732bd2d283d1b63442b`。
+  SHA-256 `b68d7334242ce1631d5b5c855671e54465ce86fce48a2b405b9ccf4cdd31b27f`（tex）。
+  当前 PDF 哈希 `cbd20a2b7f43829bd0781ec308a5eb00f976c78a1af304942dabd63c6c8f4e38`。
   （19:55 按选项 B 加入 hybrid EFT scheme：gχ 与 χff 用 MSbar、外场/质量
   on-shell、μ0=mχ、gχ(μ0) 为输入；RG 方程、UV matching 限制；仍 59 页，
   gates 全过。）

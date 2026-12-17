@@ -28,6 +28,7 @@ import lock_n_convention as lk
 
 T = json.loads((HERE / "chi_to_hh_check.json").read_text(encoding="utf-8"))["T_reh_preferred_GeV"]
 rem = json.loads((HERE / "rematch_after_higgs.json").read_text(encoding="utf-8"))
+psi = json.loads((HERE / "psi_mode_oscillating.json").read_text(encoding="utf-8"))
 tex = (ROOT / "main.tex").read_text(encoding="utf-8")
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
 wreadme = (ROOT / "wolfram" / "README.md").read_text(encoding="utf-8")
@@ -71,12 +72,21 @@ check("V_end at benchmark", abs(p["V_end"] / 1.30e63 - 1) < 8e-3, f"{p['V_end']:
 check("K_end at benchmark", abs(p["V_end"] * cm.K_over_V_end() / 2.6e62 - 1) < 8e-3,
       f"{p['V_end'] * cm.K_over_V_end():.6e}")
 check("Tremaine-Gunn Q~m_psi^4", abs(Q / 3.0e41 - 1) < 2e-2, f"{Q:.5e}")
+check("appendix references use the semantic label",
+      r"\label{app:D}" in tex and r"\ref{app:D}0" in tex
+      and all(x not in tex for x in [r"Appendix~D", r"App.~D"]),
+      "D, D0, D4, D5, D5c resolve through \\ref{app:D}+suffix")
 check("n_s-only 2sigma lower edge", abs(N_low - 44.0) < 0.1, f"N={N_low:.3f}")
 check("n_s-only 2sigma upper edge", abs(N_high - 72.6) < 0.2, f"N={N_high:.3f}")
 check("n_s 1sigma lower edge", abs(N_1sig_low - 48.85) < 0.15, f"N={N_1sig_low:.3f}")
 check("anomaly-channel Delta N", abs(dN_anom - 1.06) < 0.02, f"{dN_anom:.4f}")
 check("n_psi at benchmark H", abs(rem["n_over_H3_at_benchmark_H"] / 1.99e-6 - 1) < 5e-3,
       f"{rem['n_over_H3_at_benchmark_H']:.6e}")
+rho_psi = rem["m_psi_GeV_new"] * rem["n_over_H3_new"] * psi["constants"]["H_inf_GeV"] ** 3
+ratio_psi_end = rho_psi / rho_end
+check("rho_psi at production", abs(rho_psi / 1.91e44 - 1) < 5e-3, f"{rho_psi:.5e} GeV^4")
+check("rho_psi/rho_end and reheating ratio", abs(ratio_psi_end / 1.22e-19 - 1) < 5e-3,
+      f"{ratio_psi_end:.5e}")
 lambda_self = p["lambda0"] * cm.beta_p(XI) ** 4 / (4.0 * XI ** 2)
 check("scalar self-coupling estimate", abs(lambda_self / 5.6e-11 - 1) < 0.01, f"{lambda_self:.4e}")
 alpha_s = 0.0262
@@ -102,6 +112,7 @@ needed_tex = [
     r"below $10^{-59}$", r"does not exclude a resonant band",
     r"not a structural distinction from $R^2$ inflation",
     r"scheme-dependent estimate", r"does not establish that non-homogeneous",
+    r"1.91\times10^{44}", r"1.22\times10^{-19}",
 ]
 for s in needed_tex:
     check("main.tex has " + s, s in tex, "present" if s in tex else "MISSING")
@@ -117,6 +128,7 @@ forbidden("main.tex stale numeric/window/entry-point strings", [
     r"10^{-8}\,$GeV", r"\Gamma_{\chi\to gg}\simeq0.065",
     r"removes the initial reason for alarm", r"strictly zero",
     r"vanishes for every", r"\Delta w\leq10^{-10}",
+    r"1.8\times10^{44}", r"1.1\times10^{-19}",
 ])
 check("45--56 absent from README active text", "45--56" not in readme and "45–56" not in readme, "absent")
 check("old README dark-matter numbers removed",

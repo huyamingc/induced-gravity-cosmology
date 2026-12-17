@@ -9,7 +9,7 @@
   - `python scripts/v3_verify.py` → exit 0
   - `python scripts/verify_v3_claims.py` → 14 claims / 0 failures
   - `python scripts/v3_regression.py` → exit 0
-- `python scripts/audit_v3_prose.py` → 53 checks / 0 failures
+- `python scripts/audit_v3_prose.py` → 58 checks / 0 failures
   - `python scripts/audit_tex_numbers.py` → exit 0
   - `python scripts/audit_repository_layout.py` → 19 checks / 0 failures
   - `pdflatex` ×2 → exit 0，58 pages；无 undefined references / missing figures
@@ -90,7 +90,13 @@
   \(T_{\rm reh}^{\rm(anom)}\) 仅由 QCD 道定义；注明 anomaly 宽度归一化的
   \(\mathcal O(1)\) convention uncertainty；\(\lambda_{\rm self}=5.6\times10^{-11}\)；
   “strictly zero” 改为指数压低/数值下溢。
-- [x] `audit_v3_prose.py` 扩充为 53 项；README 同步。
+- [x] `audit_v3_prose.py` 扩充；README 同步。
+- [x] 最终补查：\(\rho_\psi(a_{\rm end})=1.91\times10^{44}\) GeV⁴、
+  \(\rho_\psi/\rho_{\rm end}=\rho_\psi/\rho_{\rm rad}=1.22\times10^{-19}\)
+  （两处旧值已加入 forbidden）；附录 D 引用统一为
+  `\ref{app:D}`+段号，不再硬编码；热化检查注明 \(10^9\) GeV 是参考点并补
+  benchmark 处的 \(\Gamma/H\simeq1.8\times10^5\)；\(m_\psi n_\psi\propto m_\psi^2\)
+  改为局部近似的表述。`audit_v3_prose.py` 共 58 项。
 
 ## 提交前仍需作者确认/执行
 
