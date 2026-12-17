@@ -21,7 +21,8 @@
 > \(1.22\times10^{-19}\)，将附录 D 引用改为 `\ref{app:D}`+段号，
 > 并把 \(T=10^9\) GeV 的热化检查标明为参考点。最后一处量级收口：
 > L713 的稳定凝聚体过闭合倍数由 \(10^{18}\) 改为 \(10^{19}\)（对暗物质预算
-> 实为 \(8.61\times10^{18}\)），并新增两条回归检查。详见 README 的
+> 实为 \(8.61\times10^{18}\)），并新增两条回归检查。修复提交为
+> `f790e0c`（已推送 `origin/main`）。详见 README 的
 > "Prose consistency repair"、`scripts/audit_v3_prose.py` 与
 > `scripts/v3_prose_audit_report.md`。
 > 下列按日期排列的历史记录保留当时状态，具体旧数字以本段和当前 README 为准。
