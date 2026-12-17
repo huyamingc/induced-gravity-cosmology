@@ -1,0 +1,18 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+u = Get["D:/work/papers/llun/wolfram/results/fc_lo_11_uvpart.wl"];
+Print["UVE loaded head=", Head[u]];
+u = u /. {cw^2 + sw^2 -> 1};
+u = u /. D -> 4 - 2*eps;
+Print["UVE after D Short=", Short[u, 15]];
+ser = Series[u, {eps, 0, 0}] // Normal;
+Print["UVE series Short=", Short[ser, 20]];
+Print["UVE series Input=", InputForm[ser]];
+Print["UVE pole coeff=", InputForm[FullSimplify[Coefficient[ser, eps, -1]]]];
+Print["UVE finite coeff=", InputForm[FullSimplify[ser /. eps -> 0]]];
+Put[ser, "D:/work/papers/llun/wolfram/results/fc_lo_11_uv_series.wl"];
+Print["UVE DONE"];
+Exit[0];

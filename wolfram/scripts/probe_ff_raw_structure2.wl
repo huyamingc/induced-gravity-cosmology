@@ -1,0 +1,13 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Get["FeynCalc`"];
+$FAVerbose = 0;
+raw = Get["D:/work/papers/llun/wolfram/results/smchi_ff_raw_nowf.wl"];
+items = List @@ raw;
+sub = Head[raw] @@ Take[items, 188];
+Print["R2 before len=", Length[sub], " head=", Short[Head[sub], 6]];
+sub2 = sub /. M$FACouplings;
+Print["R2 after len=", Length[sub2], " head=", Short[Head[sub2], 8], " leaf=", LeafCount[sub2]];
+Print["R2 after FullForm head=", FullForm[Head[sub2]]];
+Print["R2 after element heads=", Tally[Head /@ sub2]];
+Exit[0];

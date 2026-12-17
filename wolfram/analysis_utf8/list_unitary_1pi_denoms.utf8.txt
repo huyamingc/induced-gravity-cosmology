@@ -1,0 +1,31 @@
+Loading FeynCalc from C:\Users\64687\AppData\Roaming\WolframEngine\Applications\FeynCalc\
+$PrePrint is set to FeynCalcForm. Use FI and FC to change the display format.
+FeynCalc 9.3.1 (stable version). For help, use the DisplayForm[ButtonBox[documentation center, BaseStyle -> Link, ButtonData :> paclet:FeynCalc/, ButtonNote -> paclet:FeynCalc/]], check out the DisplayForm[ButtonBox[wiki, ButtonData :> {URL[https://github.com/FeynCalc/feyncalc/wiki], None}, BaseStyle -> Hyperlink, ButtonNote -> https://github.com/FeynCalc/feyncalc/wiki]] or visit the DisplayForm[ButtonBox[forum., ButtonData :> {URL[https://github.com/FeynCalc/feyncalc/discussions], None}, BaseStyle -> Hyperlink, ButtonNote -> http://www.feyncalc.org/forum/]]
+To save your and our time, please check our DisplayForm[ButtonBox[FAQ, ButtonData :> {URL[https://github.com/FeynCalc/feyncalc/wiki/FAQ], None}, BaseStyle -> Hyperlink, ButtonNote -> https://github.com/FeynCalc/feyncalc/wiki]] for answers to some common FeynCalc questions.
+See also the supplied DisplayForm[ButtonBox[examples., BaseStyle -> Hyperlink, ButtonFunction :> SystemOpen[FileNameJoin[{$FeynCalcDirectory, Examples}]], Evaluator -> Automatic, Method -> Preemptive]] If you use FeynCalc in your research, please cite
+ • V. Shtabovenko, R. Mertig and F. Orellana, Comput.Phys.Commun. 256 (2020) 107478, arXiv:2001.04407.
+ • V. Shtabovenko, R. Mertig and F. Orellana, Comput.Phys.Commun. 207 (2016) 432-444, arXiv:1601.01167.
+ • R. Mertig, M. Böhm, and A. Denner, Comput. Phys. Commun. 64 (1991) 345-359.
+Loading FeynArts from C:\Users\64687\AppData\Roaming\WolframEngine\Applications\FeynCalc\FeynArts
+FeynArts 3.11 (25 Mar 2022) patched for use with FeynCalc, for documentation see the DisplayForm[ButtonBox[manual, BaseStyle -> Hyperlink, ButtonFunction :> SystemOpen[First[FileNames[{*.pdf, *.PDF}, FileNameJoin[{$FeynArtsDirectory, manual}]]]], Evaluator -> Automatic, Method -> Preemptive]] or visit DisplayForm[ButtonBox[www.feynarts.de., ButtonData :> {URL[http://www.feynarts.de/], None}, BaseStyle -> Hyperlink, ButtonNote -> www.feynarts.de/]]
+If you use FeynArts in your research, please cite
+ • T. Hahn, Comput. Phys. Commun., 140, 418-431, 2001, arXiv:hep-ph/0012260
+UD count=18
+UD 1=InputForm[Hold[-mh^2 + Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 2=InputForm[Hold[-mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] - 2*Pair[Momentum[k1, D], Momentum[q, D]] + Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 3=InputForm[Hold[-mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 2*Pair[Momentum[k1, D], Momentum[k2, D]] - 2*Pair[Momentum[k1, D], Momentum[q, D]] + Pair[Momentum[k2, D], Momentum[k2, D]] - 2*Pair[Momentum[k2, D], Momentum[q, D]] + Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 4=InputForm[Hold[-Mchi^2 + Pair[Momentum[k1, D], Momentum[k1, D]] - 2*Pair[Momentum[k1, D], Momentum[q, D]] + Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 5=InputForm[Hold[cw]]
+UD 6=InputForm[Hold[mz]]
+UD 7=InputForm[Hold[sw]]
+UD 8=InputForm[Hold[mz^2 - Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 9=InputForm[Hold[mz^2 - Pair[Momentum[k1, D], Momentum[k1, D]] + 2*Pair[Momentum[k1, D], Momentum[q, D]] - Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 10=InputForm[Hold[-mz^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 2*Pair[Momentum[k1, D], Momentum[k2, D]] - 2*Pair[Momentum[k1, D], Momentum[q, D]] + Pair[Momentum[k2, D], Momentum[k2, D]] - 2*Pair[Momentum[k2, D], Momentum[q, D]] + Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 11=InputForm[Hold[mw]]
+UD 12=InputForm[Hold[mw^2 - Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 13=InputForm[Hold[mw^2 - Pair[Momentum[k1, D], Momentum[k1, D]] + 2*Pair[Momentum[k1, D], Momentum[q, D]] - Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 14=InputForm[Hold[-mw^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 2*Pair[Momentum[k1, D], Momentum[k2, D]] - 2*Pair[Momentum[k1, D], Momentum[q, D]] + Pair[Momentum[k2, D], Momentum[k2, D]] - 2*Pair[Momentum[k2, D], Momentum[q, D]] + Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 15=InputForm[Hold[-mz^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 2*Pair[Momentum[k1, D], Momentum[q, D]] + Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 16=InputForm[Hold[-mw^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 2*Pair[Momentum[k1, D], Momentum[q, D]] + Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 17=InputForm[Hold[-mz^2 + Pair[Momentum[k2, D], Momentum[k2, D]] + 2*Pair[Momentum[k2, D], Momentum[q, D]] + Pair[Momentum[q, D], Momentum[q, D]]]]
+UD 18=InputForm[Hold[-mw^2 + Pair[Momentum[k2, D], Momentum[k2, D]] + 2*Pair[Momentum[k2, D], Momentum[q, D]] + Pair[Momentum[q, D], Momentum[q, D]]]]

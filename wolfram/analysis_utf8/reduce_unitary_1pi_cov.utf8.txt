@@ -1,0 +1,27 @@
+RUC count=12 leaf=1871
+RUC leftover pair denominators=0
+RUC i=1 Dirac leaf=76
+RUC i=1 TID leaf=152 sec=0.4 head=Short[Plus, 5]
+RUC i=2 Dirac leaf=90
+RUC i=2 TID leaf=12234 sec=4.800000000000001 head=Short[Plus, 5]
+RUC i=3 Dirac leaf=281
+RUC i=3 TID leaf=10007 sec=6.7 head=Short[Plus, 5]
+RUC i=4 Dirac leaf=269
+RUC i=4 TID leaf=9947 sec=6.4 head=Short[Plus, 5]
+RUC i=5 Dirac leaf=269
+RUC i=5 TID leaf=9947 sec=6.1000000000000005 head=Short[Plus, 5]
+RUC i=6 Dirac leaf=53
+RUC i=6 TID leaf=89 sec=0.4 head=Short[Plus, 5]
+RUC i=7 Dirac leaf=133
+RUC i=7 TID leaf=1270 sec=1.7000000000000002 head=Short[Plus, 5]
+RUC i=8 Dirac leaf=121
+RUC i=8 TID leaf=1246 sec=1.5 head=Short[Plus, 5]
+RUC i=9 Dirac leaf=118
+RUC i=9 TID leaf=129 sec=0.6000000000000001 head=Short[Plus, 5]
+RUC i=10 Dirac leaf=106
+RUC i=10 TID leaf=105 sec=0.6000000000000001 head=Short[Plus, 5]
+RUC i=11 Dirac leaf=118
+RUC i=11 TID leaf=129 sec=0.6000000000000001 head=Short[Plus, 5]
+RUC i=12 Dirac leaf=106
+RUC i=12 TID leaf=105 sec=0.6000000000000001 head=Short[Plus, 5]
+RUC DONE

@@ -1,0 +1,15 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+initDiag = InsertFields[CreateTopologies[0, 1 -> 2], {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+raw = Get["D:/work/papers/llun/wolfram/results/smchi_xi2_nowf_raw.wl"];
+Print["CX2 raw len=", Length[raw]];
+raw = raw /. M$FACouplings;
+Print["CX2 sumover=", Count[raw, _SumOver, Infinity]];
+conv = FCFAConvert[raw, IncomingMomenta -> {p}, OutgoingMomenta -> {k1, k2}, LoopMomenta -> {q}, ChangeDimension -> D, Contract -> True, List -> True, DropSumOver -> True, SMP -> True, UndoChiralSplittings -> True];
+conv = conv /. FCGV[x_] :> Symbol[x] /. {SMP["m_H"] -> mh, SMP["m_Z"] -> mz, SMP["m_W"] -> mw};
+Print["CX2 conv count=", Length[conv], " leaf=", LeafCount[conv]];
+Put[conv, "D:/work/papers/llun/wolfram/results/fc_lo_41_xi2_sub.wl"];
+Print["CX2 DONE"]; Exit[0];

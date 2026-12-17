@@ -1,0 +1,13 @@
+$FeynCalcStartupMessages = False;
+Print["LT begin"];
+lt = Install["D:/work/papers/llun/wolfram/vendor/looptools/LoopTools.exe"];
+Print["LT link=", lt];
+Print["LT test B0=", LoopTools`B0[1000, 50, 80]];
+Print["LT test A0=", LoopTools`A0[1000]];
+Print["LT test C0=", LoopTools`C0[80, 80, 10000, 300, 100, 200]];
+Print["LT mudim=", LoopTools`GetMudim[]];
+Print["LT delta=", LoopTools`GetDelta[]];
+Print["LT UV=", LoopTools`GetUVDiv[]];
+Print["LT DONE"];
+Uninstall[lt];
+Exit[0];

@@ -1,0 +1,84 @@
+R41 count=41 leafcounts={50, 50, 50, 50, 64, 134, 104, 104, 102, 72, 72, 112, 82, 82, 68, 56, 56, 125, 93, 93, 233, 161, 161, 54, 42, 42, 36, 35, 36, 45, 33, 87, 57, 57, 40, 28, 87, 57, 57, 40, 28}
+R41 i=1 after DiracSimplify leaf=50 sec=0.
+R41 i=1 after TID leaf=152 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=2 after DiracSimplify leaf=50 sec=0.
+R41 i=2 after TID leaf=152 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=3 after DiracSimplify leaf=50 sec=0.
+R41 i=3 after TID leaf=152 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=4 after DiracSimplify leaf=50 sec=0.
+R41 i=4 after TID leaf=152 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=5 after DiracSimplify leaf=64 sec=0.
+R41 i=5 after TID leaf=12234 sec=3.6 head=Short[Plus, 5]
+R41 i=6 after DiracSimplify leaf=134 sec=0.
+R41 i=6 after TID leaf=461 sec=1.6 head=Short[Plus, 5]
+R41 i=7 after DiracSimplify leaf=104 sec=0.
+R41 i=7 after TID leaf=401 sec=1.6 head=Short[Plus, 5]
+R41 i=8 after DiracSimplify leaf=104 sec=0.
+R41 i=8 after TID leaf=401 sec=1.9000000000000001 head=Short[Plus, 5]
+R41 i=9 after DiracSimplify leaf=102 sec=0.
+R41 i=9 after TID leaf=267 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=10 after DiracSimplify leaf=72 sec=0.
+R41 i=10 after TID leaf=219 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=11 after DiracSimplify leaf=72 sec=0.
+R41 i=11 after TID leaf=219 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=12 after DiracSimplify leaf=112 sec=0.
+R41 i=12 after TID leaf=267 sec=0.4 head=Short[Plus, 5]
+R41 i=13 after DiracSimplify leaf=82 sec=0.
+R41 i=13 after TID leaf=219 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=14 after DiracSimplify leaf=82 sec=0.
+R41 i=14 after TID leaf=219 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=15 after DiracSimplify leaf=68 sec=0.
+R41 i=15 after TID leaf=200 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=16 after DiracSimplify leaf=56 sec=0.
+R41 i=16 after TID leaf=164 sec=0.2 head=Short[Plus, 5]
+R41 i=17 after DiracSimplify leaf=56 sec=0.
+R41 i=17 after TID leaf=164 sec=0.2 head=Short[Plus, 5]
+R41 i=18 after DiracSimplify leaf=125 sec=0.
+R41 i=18 after TID leaf=200 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=19 after DiracSimplify leaf=93 sec=0.
+R41 i=19 after TID leaf=164 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=20 after DiracSimplify leaf=93 sec=0.
+R41 i=20 after TID leaf=164 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=21 after DiracSimplify leaf=233 sec=0.
+R41 i=21 after TID leaf=261 sec=0.4 head=Short[Plus, 5]
+R41 i=22 after DiracSimplify leaf=161 sec=0.
+R41 i=22 after TID leaf=213 sec=0.4 head=Short[Plus, 5]
+R41 i=23 after DiracSimplify leaf=161 sec=0.
+R41 i=23 after TID leaf=213 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=24 after DiracSimplify leaf=54 sec=0.
+R41 i=24 after TID leaf=80 sec=0.1 head=Short[Times, 5]
+R41 i=25 after DiracSimplify leaf=42 sec=0.
+R41 i=25 after TID leaf=68 sec=0.1 head=Short[Times, 5]
+R41 i=26 after DiracSimplify leaf=42 sec=0.
+R41 i=26 after TID leaf=68 sec=0.1 head=Short[Times, 5]
+R41 i=27 after DiracSimplify leaf=36 sec=0.
+R41 i=27 after TID leaf=89 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=28 after DiracSimplify leaf=35 sec=0.
+R41 i=28 after TID leaf=89 sec=0.2 head=Short[Plus, 5]
+R41 i=29 after DiracSimplify leaf=36 sec=0.
+R41 i=29 after TID leaf=87 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=30 after DiracSimplify leaf=45 sec=0.
+R41 i=30 after TID leaf=63 sec=0. head=Short[Times, 5]
+R41 i=31 after DiracSimplify leaf=33 sec=0.
+R41 i=31 after TID leaf=51 sec=0.1 head=Short[Times, 5]
+R41 i=32 after DiracSimplify leaf=87 sec=0.
+R41 i=32 after TID leaf=97 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=33 after DiracSimplify leaf=57 sec=0.
+R41 i=33 after TID leaf=73 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=34 after DiracSimplify leaf=57 sec=0.
+R41 i=34 after TID leaf=73 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=35 after DiracSimplify leaf=40 sec=0.
+R41 i=35 after TID leaf=46 sec=0.1 head=Short[Times, 5]
+R41 i=36 after DiracSimplify leaf=28 sec=0.
+R41 i=36 after TID leaf=34 sec=0.1 head=Short[Times, 5]
+R41 i=37 after DiracSimplify leaf=87 sec=0.
+R41 i=37 after TID leaf=97 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=38 after DiracSimplify leaf=57 sec=0.
+R41 i=38 after TID leaf=73 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=39 after DiracSimplify leaf=57 sec=0.
+R41 i=39 after TID leaf=73 sec=0.30000000000000004 head=Short[Plus, 5]
+R41 i=40 after DiracSimplify leaf=40 sec=0.
+R41 i=40 after TID leaf=46 sec=0.1 head=Short[Times, 5]
+R41 i=41 after DiracSimplify leaf=28 sec=0.
+R41 i=41 after TID leaf=34 sec=0. head=Short[Times, 5]
+R41 DONE

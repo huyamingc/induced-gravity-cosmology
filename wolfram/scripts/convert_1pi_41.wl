@@ -1,0 +1,14 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+initDiag = InsertFields[CreateTopologies[0, 1 -> 2], {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+raw = Get["D:/work/papers/llun/wolfram/results/smchi_raw_nowf.wl"];
+Print["C41 raw len=", Length[raw]];
+raw = raw /. M$FACouplings;
+conv = FCFAConvert[raw, IncomingMomenta -> {p}, OutgoingMomenta -> {k1, k2}, LoopMomenta -> {q}, ChangeDimension -> D, Contract -> True, List -> True, DropSumOver -> True, SMP -> True, UndoChiralSplittings -> True];
+conv = conv /. FCGV[x_] :> Symbol[x] /. {SMP["m_H"] -> mh, SMP["m_Z"] -> mz, SMP["m_W"] -> mw};
+Print["C41 done count=", Length[conv], " leaf=", LeafCount[conv]];
+Put[conv, "D:/work/papers/llun/wolfram/results/fc_lo_41_1pi_sub.wl"];
+Exit[0];

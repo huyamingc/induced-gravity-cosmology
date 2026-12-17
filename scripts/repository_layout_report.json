@@ -1,0 +1,102 @@
+{
+  "checks": [
+    {
+      "check": "frozen original main.tex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "frozen original main.pdf",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "active main.tex is promoted v3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "active main.tex contains corrected 8pi tree-level claim",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "main.pdf exists and is nonempty",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "active main.pdf is 59 pages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "old main_v3.tex removed from root",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "pre-promotion copy archived",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "Wolfram work-area layout",
+      "ok": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "one-loop status is honestly open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "covariant diagram counts recorded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "README documents archive/original_v1/main.tex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "README documents wolfram/README.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "README documents Main manuscript (v3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "README documents active v3 manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "README documents SESSION_HANDOFF.md",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "active gate v3_verify.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "active gate verify_v3_claims.py",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "check": "active gate v3_regression.py",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "all_passed": true,
+  "n_checks": 19,
+  "n_failed": 0
+}

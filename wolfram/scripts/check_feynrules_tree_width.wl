@@ -1,0 +1,14 @@
+$FeynRulesPath = "C:/Users/64687/AppData/Roaming/WolframEngine/Applications/FeynRules";
+Get["FeynRules`"];
+SetDirectory["D:/work/papers/llun/wolfram/models"];
+LoadModel["chiSM.fr"];
+Print["FRW gchi=", gchi, " Mchi=", Mchi, " MH=", MH, " MZ=", MZ, " MW=", MW];
+vertChi = FeynmanRules[Lchi, Name -> "LchiTreeCheck", ScreenOutput -> False];
+Print["FRW vertChi=", InputForm[vertChi]];
+wid = ComputeWidths[vertChi, SimplifyDecays -> True, Save -> True];
+Print["FRW widths=", InputForm[wid]];
+Print["FRW PartialWidth direct=", InputForm[PartialWidth[chi -> {H, H}, wid, Verbose -> True]]];
+Print["FRW TRY other =", InputForm[PartialWidth[chi -> {G0, G0}, wid, Verbose -> True]]];
+Print["FRW TRY ch =", InputForm[PartialWidth[chi -> {GP, GPbar}, wid, Verbose -> True]]];
+Print["FRW DONE"];
+Exit[0];

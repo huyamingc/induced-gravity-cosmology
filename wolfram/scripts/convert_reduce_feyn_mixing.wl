@@ -1,0 +1,15 @@
+$FeynCalcStartupMessages = False; $LoadAddOns = {"FeynArts"}; Unprotect[Commutator,Discard,MatrixSymbol]; Get["FeynCalc`"]; $FAVerbose = 0;
+initDiag = InsertFields[CreateTopologies[0, 1 -> 2], {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+raw=Get["D:/work/papers/llun/wolfram/results/feyn_se_hg0_raw.wl"];
+raw=raw/.M$FACouplings;
+conv=FCFAConvert[raw,IncomingMomenta->{p},OutgoingMomenta->{p},LoopMomenta->{q},ChangeDimension->D,Contract->True,List->True,DropSumOver->True,SMP->True,UndoChiralSplittings->True];
+conv=conv/.FCGV[x_]:>Symbol[x]/.{SMP["m_H"]->mh,SMP["m_Z"]->mz,SMP["m_W"]->mw};
+Print["FMX conv n=",Length[conv]," leaf=",LeafCount[conv]];
+Put[conv,"D:/work/papers/llun/wolfram/results/fc_feyn_se_hg0_sub.wl"];
+ylDiag={2.9350233942354686*^-6,0.0006068778313794906,0.010206529494239586}; yuDiag={0.000014646398542662322,0.007294480842816136,0.987913940916831}; ydDiag={0.000028948175943144353,0.000580112256003488,0.026995322804122708};
+yuk=Join[Flatten@Table[If[i==j,yl[i,j]->ylDiag[[i]],yl[i,j]->0],{i,3},{j,3}],Flatten@Table[If[i==j,yu[i,j]->yuDiag[[i]],yu[i,j]->0],{i,3},{j,3}],Flatten@Table[If[i==j,yd[i,j]->ydDiag[[i]],yd[i,j]->0],{i,3},{j,3}]];
+amps=conv/.{SMP["e"]->e,SMP["m_u"]->mUp,SMP["m_c"]->mCharm,SMP["m_t"]->mTop,SMP["m_d"]->mDown,SMP["m_s"]->mStrange,SMP["m_b"]->mBottom,Mchi->mc,Me->mE,MMU->mMu,MTA->mTau}/.yuk;
+red=ConstantArray[0,Length[amps]];
+Do[t0=AbsoluteTime[];a=DiracSimplify[amps[[i]]];Print["FMX i=",i," dirac leaf=",LeafCount[a]];r=TID[a,q,ToPaVe->True,TimeConstrained->120];Print["FMX i=",i," tid leaf=",LeafCount[r]," sec=",Round[AbsoluteTime[]-t0,0.1]];red[[i]]=r;Put[red,"D:/work/papers/llun/wolfram/results/fc_feyn_se_hg0_reduced_partial.wl"],{i,Length[amps]}];
+Put[red,"D:/work/papers/llun/wolfram/results/fc_feyn_se_hg0_reduced.wl"];
+Print["FMX DONE"];Exit[0];

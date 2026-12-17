@@ -1,0 +1,14 @@
+$FeynCalcStartupMessages = False;
+Get["FeynCalc`"];
+$FAVerbose = 0;
+i1 = FAD[{q, m}];
+Print["NU i1=", InputForm[i1]];
+t1 = TID[i1, q, ToPaVe -> True];
+Print["NU TID(FAD)=", Short[t1, 20], " Input=", InputForm[t1]];
+Print["NU PaVeUVPart(TID, pref=1)=", InputForm[PaVeUVPart[t1]]];
+Print["NU PaVeUVPart(TID, pref=(2Pi)^-D)=", InputForm[PaVeUVPart[t1, Prefactor -> (2*Pi)^(-D)]]];
+Print["NU PaVeUVPart(A0[m^2])=", InputForm[PaVeUVPart[A0[m^2]]]];
+Print["NU PaVeUVPart(A0[m^2], pref=(2Pi)^-D)=", InputForm[PaVeUVPart[A0[m^2], Prefactor -> (2*Pi)^(-D)]]];
+Print["NU A0[m^2] N=", N[A0[m^2] /. D -> 4 - 2*eps]];
+Print["NU DONE"];
+Exit[0];

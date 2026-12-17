@@ -1,0 +1,13 @@
+FCT begin
+FCT raw=InputForm[FAFeynAmpList[Process -> {{S[100], FourMomentum[Incoming, 1], Mchi, {}}} -> {{S[1], FourMomentum[Outgoing, 1], FCGV[MH], {}}, {S[1], FourMomentum[Outgoing, 2], FCGV[MH], {}}}, Model -> {SMchi_FA}, GenericModel -> {SMchi_FA}, AmplitudeLevel -> {Particles}, ExcludeParticles -> {}, ExcludeFieldPoints -> {}, LastSelections -> {}][FAFeynAmp[GraphID[Topology == 1, Generic == 1, Particles == 1, Number == 1], Integral[], I*gc16*FAScalarProduct[-FourMomentum[Outgoing, 1], -FourMomentum[Outgoing, 2]]]]]
+FCT amp=InputForm[I*gc16*Pair[Momentum[k1], Momentum[k2]]]
+FCT amp simplified=InputForm[I*gc16*Pair[Momentum[k1], Momentum[k2]]]
+FCT amp2 raw=InputForm[gc16^2*Pair[Momentum[k1], Momentum[k2]]^2]
+FCT DONE
+wolframscript.exe : The Wolfram Engine exited because of a license error.
+At line:1 char:179
++ ... _tree.wl'){ & 'C:\Program Files\Wolfram Research\Wolfram Engine\14.3\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The Wolfram Eng... license error.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,17 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+Print["FCT begin"];
+top0 = CreateTopologies[0, 1 -> 2];
+diags = InsertFields[top0, {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+raw = CreateFeynAmp[diags, PreFactor -> 1, Truncated -> True];
+Print["FCT raw=", InputForm[raw]];
+amp = FCFAConvert[raw, IncomingMomenta -> {p}, OutgoingMomenta -> {k1, k2}, ChangeDimension -> 4, Contract -> True, List -> False, SMP -> True, DropSumOver -> True, UndoChiralSplittings -> True];
+Print["FCT amp=", InputForm[amp]];
+Print["FCT amp simplified=", InputForm[Simplify[amp]]];
+amp2 = Simplify[amp*ComplexConjugate[amp]];
+Print["FCT amp2 raw=", InputForm[amp2]];
+Print["FCT DONE"];
+Exit[0];

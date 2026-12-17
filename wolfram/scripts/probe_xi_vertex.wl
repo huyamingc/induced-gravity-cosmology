@@ -1,0 +1,14 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Get["FeynCalc`"];
+$FAVerbose = 0;
+top = CreateTopologies[1, 1 -> 2, ExcludeTopologies -> {WFCorrections}];
+dnw = InsertFields[top, {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+Print["XI probe inserts=", Length[dnw]];
+raw1 = CreateFeynAmp[dnw, PreFactor -> 1, Truncated -> True, GaugeRules -> {_FAGaugeXi -> 1}];
+raw2 = CreateFeynAmp[dnw, PreFactor -> 1, Truncated -> True, GaugeRules -> {_FAGaugeXi -> 2}];
+Print["XI raw lengths=", Length[raw1], " ", Length[raw2], " free GaugeXi1=", !FreeQ[raw1, GaugeXi], " free GaugeXi2=", !FreeQ[raw2, GaugeXi]];
+Print["XI sample2=", InputForm[Short[raw2[[1]], 20]]];
+Put[raw2, "D:/work/papers/llun/wolfram/results/smchi_xi2_nowf_raw.wl"];
+Print["XI DONE"];
+Exit[0];

@@ -1,0 +1,9 @@
+C41 raw len=41
+C41 done count=41 leaf=3123
+wolframscript.exe : The Wolfram Engine exited because of a license error.
+At line:1 char:129
++ ... ew($false); & 'C:\Program Files\Wolfram Research\Wolfram Engine\14.3\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The Wolfram Eng... license error.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

@@ -1,0 +1,12 @@
+$FeynCalcStartupMessages = False;
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+Print["CF A0[1000] raw=", InputForm[A0[1000]]];
+Print["CF A0[1000] N=", N[A0[1000]]];
+Print["CF B0[1000,50,80] raw=", InputForm[B0[1000,50,80]]];
+Print["CF B0[1000,50,80] N=", N[B0[1000,50,80]]];
+Print["CF C0 N=", N[C0[80,80,10000,300,100,200]]];
+Print["CF TID A0=", InputForm[TID[FAD[{q,m}],q,ToPaVe->True]]];
+Print["CF $LimitTo4=", $LimitTo4];
+Exit[0];

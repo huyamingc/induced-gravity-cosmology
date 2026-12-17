@@ -1,0 +1,10 @@
+$FeynCalcStartupMessages=False; Unprotect[Commutator,Discard,MatrixSymbol]; Get["FeynCalc`"];
+e = 1/(Pair[Momentum[q,D],Momentum[q,D]] - m^2);
+Print["BF original=", InputForm[e]];
+e1 = FCI[e]; Print["BF FCI=", InputForm[e1]];
+e2 = FeynAmpDenominatorCombine[e1]; Print["BF combine=", InputForm[e2]];
+Print["BF TID e1=", InputForm[TID[e1,q,ToPaVe->True]]];
+Print["BF TID e2=", InputForm[TID[e2,q,ToPaVe->True]]];
+e3 = FCI[FAD[{q,m}]/Pair[Momentum[q,D],Momentum[q,D]]]; Print["BF mixed=", InputForm[e3]];
+Print["BF mixed TID=", InputForm[TID[e3,q,ToPaVe->True]]];
+Exit[0];

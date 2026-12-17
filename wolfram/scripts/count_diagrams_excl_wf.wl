@@ -1,0 +1,17 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+diagsAll = InsertFields[CreateTopologies[1, 1 -> 2], {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+diagsNoWF = InsertFields[CreateTopologies[1, 1 -> 2, ExcludeTopologies -> {WFCorrections}], {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+diagsNoWFTad = InsertFields[CreateTopologies[1, 1 -> 2, ExcludeTopologies -> {WFCorrections, Tadpoles}], {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+Print["EX counts: blocks all=", Length[diagsAll], " noWF=", Length[diagsNoWF], " noWFTad=", Length[diagsNoWFTad]];
+rawAll = CreateFeynAmp[diagsAll, PreFactor -> 1, Truncated -> True];
+rawNoWF = CreateFeynAmp[diagsNoWF, PreFactor -> 1, Truncated -> True];
+Put[rawNoWF, "D:/work/papers/llun/wolfram/results/smchi_raw_nowf.wl"];
+rawNoWFTad = CreateFeynAmp[diagsNoWFTad, PreFactor -> 1, Truncated -> True];
+Print["EX amplitudes: all=", Length[rawAll], " noWF=", Length[rawNoWF], " noWFTad=", Length[rawNoWFTad]];
+Print["EX topo heads noWF: ", Tally[First /@ (List @@ diagsNoWF)]];
+Print["EX topo ids noWF: ", Cases[diagsNoWF, Topology[n_][__] :> n, Infinity]];
+Exit[0];

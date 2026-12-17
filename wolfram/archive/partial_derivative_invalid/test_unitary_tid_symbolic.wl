@@ -1,0 +1,12 @@
+$FeynCalcStartupMessages=False; Unprotect[Commutator,Discard,MatrixSymbol]; $LoadAddOns={"FeynArts"}; Get["FeynCalc`"]; $FAVerbose=0;
+conv=Get["D:/work/papers/llun/review_workspace/fc_unitary_se_h_sub_symbolic.wl"];
+a2=DiracSimplify[conv[[2]]];
+Print["UTS a2 leaf=",LeafCount[a2]];
+Print["UTS a2=",Short[a2,12]];
+r2=TID[a2,q,ToPaVe->True];
+Print["UTS TID leaf=",LeafCount[r2]];
+Print["UTS TID=",Short[r2,20]];
+l2=Limit[r2,xiZ->Infinity];
+Print["UTS limit=",Short[l2,20]];
+Print["UTS DONE"];
+Exit[0];

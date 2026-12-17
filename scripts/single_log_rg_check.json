@@ -1,0 +1,125 @@
+{
+  "vertex41_mu_records": [
+    {
+      "mu": 125.0,
+      "pole": [
+        0.0,
+        -228208.58045315882
+      ],
+      "finite": [
+        -60482618.05974819,
+        -498539867.17207676
+      ],
+      "ratio": [
+        -5.890954444016178,
+        0.7146877734490702
+      ]
+    },
+    {
+      "mu": 3189168931427.785,
+      "pole": [
+        0.0,
+        -228208.58045315882
+      ],
+      "finite": [
+        -60482618.05974819,
+        -509473345.3721904
+      ],
+      "ratio": [
+        -6.0201489703373445,
+        0.7146877734490702
+      ]
+    },
+    {
+      "mu": 15945844657138.926,
+      "pole": [
+        0.0,
+        -228208.58045315882
+      ],
+      "finite": [
+        -60482618.05974819,
+        -510208009.77526283
+      ],
+      "ratio": [
+        -6.028830070516332,
+        0.7146877734490702
+      ]
+    },
+    {
+      "mu": 31891689314277.85,
+      "pole": [
+        0.0,
+        -228208.58045315882
+      ],
+      "finite": [
+        -60482618.05974819,
+        -510524361.66577715
+      ],
+      "ratio": [
+        -6.032568216044932,
+        0.7146877734490702
+      ]
+    },
+    {
+      "mu": 63783378628555.7,
+      "pole": [
+        0.0,
+        -228208.58045315882
+      ],
+      "finite": [
+        -60482618.05974819,
+        -510840755.6057548
+      ],
+      "ratio": [
+        -6.036306858447482,
+        0.7146877734490702
+      ]
+    },
+    {
+      "mu": 318916893142778.5,
+      "pole": [
+        0.0,
+        -228208.58045315882
+      ],
+      "finite": [
+        -60482618.05974819,
+        -511575293.8604373
+      ],
+      "ratio": [
+        -6.0449864680046215,
+        0.7146877734490702
+      ]
+    }
+  ],
+  "vertex41_pole_GeV": [
+    0.0,
+    -228208.58045315882
+  ],
+  "M0_imag_GeV": 84628029.61894839,
+  "pole_over_M0": -0.0026966075126728752,
+  "vertex41_d_finite_dlnmu": [
+    0.0,
+    -456290.5154094173
+  ],
+  "vertex41_d_ratio_dlnmu": [
+    -0.005391718529474675,
+    0.0
+  ],
+  "two_times_pole_imag_GeV": -456417.16090631764,
+  "ratio_slope_from_2P_over_M0": -0.0053932150253457505,
+  "g2sq_over_16pi2": 0.002662333699895634,
+  "g1sq_over_16pi2": 0.0008119331527362384,
+  "pole_over_M0_divided_by_g2sq_over_16pi2": -1.0128735976179788,
+  "H_selfenergy_deriv_pole": [
+    0.0,
+    0.01415733850833093
+  ],
+  "H_selfenergy_d_deriv_dlnmu": 0.028314677016929413,
+  "H_selfenergy_two_pole": 0.02831467701666186,
+  "checks": {
+    "vertex_d_finite_equals_2P": 0.00027747750905966214,
+    "H_slope_equals_2P": 9.449281036699245e-12,
+    "vertex_ratio_slope_equals_2P_over_M0": 0.00027747750906321453
+  },
+  "interpretation": "The 41-diagram vertex has a UV pole P and d(finite)/dlnmu = 2P (checked). Its ratio to the tree amplitude is P/M0 = -0.0026966, numerically close to -g2^2/(16pi^2) = -0.0026623 (about 1.3% difference). The H self-energy derivative has pole 0.0141573 i and the same 2P slope relation. These are Feynman-gauge partial quantities; without the complete counterterm/LSZ combination they do not yet determine a gauge-invariant operator anomalous dimension. The ~2.7e-3 pole ratio is the one-loop RG scale coefficient seen in the 41-diagram subset."
+}

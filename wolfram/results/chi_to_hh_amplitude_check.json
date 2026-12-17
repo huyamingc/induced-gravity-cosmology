@@ -1,0 +1,8 @@
+{
+  "g_dimensionless": 1.6641373800114891e-19,
+  "amplitude_one_channel_GeV2": 84628029.61894839,
+  "amplitude_note": "FeynRules vertex g*p1.p2; no extra factor two for identical legs",
+  "Gamma_sum4_GeV": 8.935339833961203,
+  "Gamma_json": 8.935339833961205,
+  "relative_difference": -2.220446049250313e-16
+}

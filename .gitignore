@@ -27,6 +27,13 @@ scripts/*.json
 review_workspace/
 CLAUDE.md
 
+# Local Wolfram runtime / failed-debug artefacts (large; documented in wolfram/README.md)
+wolfram/archive/debug_outputs/
+wolfram/vendor/looptools/
+wolfram/vendor/installers/
+# Local install screenshots contain desktop/browser content; not for publication
+wolfram/setup/screenshots/
+
 # Pre-edit backups (CLAUDE.md 6.1 rollback points)
 *.bak
 *.bak2

@@ -1,0 +1,14 @@
+{
+ "totals": {
+  "CLAIM": 251,
+  "TABLE": 35,
+  "EXTERNAL": 58,
+  "HISTORICAL": 10,
+  "EXEMPT": 89,
+  "UNTRACED": 0
+ },
+ "total": 443,
+ "distinct": 178,
+ "untraced": [],
+ "claims_parsed": 152
+}

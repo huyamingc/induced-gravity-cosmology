@@ -1,0 +1,16 @@
+$FeynCalcStartupMessages = True;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Print["before get LoadAddOns=", $LoadAddOns];
+Get["FeynCalc`"];
+Print["after get version=", $FeynCalcVersion];
+Print["after get LoadAddOns=", $LoadAddOns];
+Print["contextpath=", $ContextPath];
+Print["FeynArts dir=", $FeynArtsDirectory];
+Print["FeynArts version=", FeynArts`$FeynArtsVersion];
+Print["Names count=", Length[Names["FeynArts`*"]]];
+Print["InsertFields head=", Head[FeynArts`InsertFields]];
+Print["CreateTopologies head=", Head[FeynArts`CreateTopologies]];
+Print["TEST call=", FeynArts`CreateTopologies[0, 1 -> 2]];
+Print["LOAD DIAG DONE"];
+Quit[];

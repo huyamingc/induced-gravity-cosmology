@@ -1,0 +1,10 @@
+$FeynRulesPath = "C:/Users/64687/AppData/Roaming/WolframEngine/Applications/FeynRules";
+Get["FeynRules`"];
+SetDirectory["D:/work/papers/llun/review_workspace"];
+LoadModel["chiSM_unitary.fr"];
+Print["UT model loaded name=", M$ModelName, " classes=", Length[M$ClassesDescription], " FeynmanGauge=", FeynmanGauge];
+Print["UT LchiU Input=", InputForm[LchiU]];
+vert := FeynmanRules[LchiU, Name -> "LchiUCheck", ScreenOutput -> True];
+Print["UT vertices count=", Length[vert]];
+Print["UT DONE"];
+Exit[0];

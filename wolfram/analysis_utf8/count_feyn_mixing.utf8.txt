@@ -1,0 +1,27 @@
+
+$FAVerbose::shdw: Symbol $FAVerbose appears in multiple contexts {FeynArts`, Global`}; definitions in context FeynArts` may shadow or be shadowed by other definitions.
+
+loading generic model file C:\Users\64687\AppData\Roaming\WolframEngine\Applications\FeynCalc\FeynArts\Models\SMchi_FA.gen
+> $GenericMixing is OFF
+generic model {SMchi_FA} initialized
+
+loading classes model file C:\Users\64687\AppData\Roaming\WolframEngine\Applications\FeynCalc\FeynArts\Models\SMchi_FA.mod
+> 44 particles (incl. antiparticles) in 17 classes
+> $CounterTerms are ON
+> 130 vertices
+classes model {SMchi_FA} initialized
+
+inserting at level(s) {Particles}
+> Top. 1: 1 Particles insertion
+in total: 1 Particles insertion
+
+inserting at level(s) {Particles}
+> Top. 1: 0 Particles insertions
+> Top. 2: 31 Particles insertions
+in total: 31 Particles insertions
+
+creating amplitudes at level(s) {Particles}
+> Top. 1: 31 Particles amplitudes
+in total: 31 Particles amplitudes
+FM blocks=1 raw=31
+FM DONE

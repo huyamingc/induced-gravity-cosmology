@@ -1,0 +1,12 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+conv = Get["D:/work/papers/llun/review_workspace/fc_unitary_se_h_sub_symbolic.wl"];
+l2 = Limit[conv[[2]], xiZ -> Infinity];
+Print["UL 2 head=", Head[l2], " Short=", Short[l2, 25]];
+l4 = Limit[conv[[4]], xiW -> Infinity];
+Print["UL 4 head=", Head[l4], " Short=", Short[l4, 25]];
+Print["UL DONE"];
+Exit[0];

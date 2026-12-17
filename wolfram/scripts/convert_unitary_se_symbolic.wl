@@ -1,0 +1,23 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+(* Use finite symbolic R_xi parameters first; take xi->Infinity after FCFAConvert. *)
+gr = {FAGaugeXi[V[2]] -> xiZ, FAGaugeXi[V[3]] -> xiW, FAGaugeXi[S[100]] -> 1};
+d0 = InsertFields[CreateTopologies[0, 1 -> 2], {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchiU_FA", GenericModel -> "SMchiU_FA"];
+top = CreateTopologies[1, 1 -> 1, ExcludeTopologies -> {Tadpoles}];
+dh = InsertFields[top, {S[1]} -> {S[1]}, InsertionLevel -> {Particles}, Model -> "SMchiU_FA", GenericModel -> "SMchiU_FA"];
+rh = CreateFeynAmp[dh, PreFactor -> 1, Truncated -> True, GaugeRules -> gr];
+Print["USX rawH len=", Length[rh], " FreeQ Infinity=", FreeQ[rh, Infinity]];
+Put[rh, "D:/work/papers/llun/wolfram/results/unitary_se_h_raw_symbolic.wl"];
+rhs = rh /. M$FACouplings;
+conv = FCFAConvert[rhs, IncomingMomenta -> {p}, OutgoingMomenta -> {p}, LoopMomenta -> {q}, ChangeDimension -> D, Contract -> True, List -> True, DropSumOver -> True, SMP -> True, UndoChiralSplittings -> True];
+conv = conv /. FCGV[x_] :> Symbol[x] /. {SMP["m_H"] -> mh, SMP["m_Z"] -> mz, SMP["m_W"] -> mw};
+Print["USX conv len=", Length[conv], " leaf=", LeafCount[conv], " head sample=", Head /@ Take[conv, UpTo[5]]];
+Print["USX xi symbols present=", Cases[conv, _xiZ | _xiW, Infinity] // Union];
+Print["USX first short=", Short[conv[[1]], 10]];
+Print["USX second short=", Short[conv[[2]], 10]];
+Put[conv, "D:/work/papers/llun/wolfram/results/fc_unitary_se_h_sub_symbolic.wl"];
+Print["USX DONE"];
+Exit[0];

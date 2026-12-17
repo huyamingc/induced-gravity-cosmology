@@ -1,0 +1,11 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+dnw = InsertFields[CreateTopologies[1, 1 -> 2, ExcludeTopologies -> {WFCorrections}], {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchiFF_FA", GenericModel -> "SMchiFF_FA"];
+raw = CreateFeynAmp[dnw, PreFactor -> 1, Truncated -> True];
+Print["FFRAW len=", Length[raw], " LeafCount=", LeafCount[raw]];
+Put[raw, "D:/work/papers/llun/wolfram/results/smchi_ff_raw_nowf.wl"];
+Print["FFRAW DONE"];
+Exit[0];

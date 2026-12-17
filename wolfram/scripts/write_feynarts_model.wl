@@ -1,0 +1,10 @@
+$FeynRulesPath = "C:/Users/64687/AppData/Roaming/WolframEngine/Applications/FeynRules";
+Get["FeynRules`"];
+SetDirectory["D:/work/papers/llun/wolfram/models"];
+LoadModel["chiSM.fr"];
+Print["CHECKMODEL START"];
+CheckModel[Ltot];
+Print["CHECKMODEL DONE"];
+Print["WRITE FEyNARTS START"];
+WriteFeynArtsOutput[Ltot, Output -> "D:/work/papers/llun/wolfram/models/SMchi_FA"];
+Print["WRITE FEyNARTS DONE"];

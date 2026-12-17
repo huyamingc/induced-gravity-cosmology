@@ -1,0 +1,11 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+raw = Get["D:/work/papers/llun/wolfram/results/smchi_diags1_feynamp.wl"];
+Print["IR Head=", Head[raw], " len=", Length[raw]];
+Print["IR item1 head=", Head[raw[[1]]], " len=", Length[raw[[1]]]];
+Print["IR item1=", Short[raw[[1]], 5]];
+Print["IR args=", Length[List @@ raw]];
+Exit[0];

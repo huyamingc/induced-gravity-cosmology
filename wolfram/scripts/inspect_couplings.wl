@@ -1,0 +1,14 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+top0 = CreateTopologies[0, 1 -> 2];
+diags = InsertFields[top0, {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+Print["CP M$FACouplings exists? ", ValueQ[M$FACouplings]];
+If[ValueQ[M$FACouplings], Print["CP length=", Length[M$FACouplings], " first=", Take[M$FACouplings, 15]]];
+Print["CP gc14=", gc14, " N=", N[gc14], " OwnValue=", OwnValue[gc14], " DownValues=", DownValues[gc14]];
+Print["CP gc9=", gc9, " N=", N[gc9]];
+Print["CP gchi=", gchi, " Mchi=", Mchi, " MH=", MH];
+Print["CP SMP list=", InputForm[SMP["m_H"]], " ", InputForm[SMP["m_Z"]], " ", InputForm[SMP["m_W"]]];
+Exit[0];

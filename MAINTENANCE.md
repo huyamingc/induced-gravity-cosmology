@@ -5,6 +5,13 @@ stays out of the journal submission zip. `README.md` is the front door for
 readers; this file keeps the historical narrative that is useful when editing
 the code but noisy for readers.
 
+> **Version note (2026-12-17).** The historical notes below describe the
+> original v1 manuscript and its `run_all.py` pipeline. The original is now
+> frozen in `archive/original_v1/`; repository-root `main.tex` and `main.pdf`
+> are the active v3 manuscript. For current checks use `scripts/v3_verify.py`,
+> `scripts/verify_v3_claims.py`, `scripts/v3_regression.py` and
+> `scripts/audit_repository_layout.py`; see `README.md` and `SESSION_HANDOFF.md`.
+
 ---
 
 ## run_all.py and SystemExit
@@ -516,6 +523,21 @@ conventional `main` before EPJC submission. `git mv` renamed the tracked
   same page count as before the rename.
 - README/provenance: Project-map paths and Run commands synced; no numeric-zone
   changes; generated block rewritten by PMAP.
+
+## EM abstract word-count round (main.tex)
+
+Editorial Manager reported **274/250** for the earlier longer paste. User
+supplied a tighter plain-text abstract; EM-style whitespace count ≈ **244**.
+Written into `main.tex` using the paper macros. Locked tokens kept:
+`6.70e-8`, `0.00425`, `0.962`, `N~50.7`, `45--56` with `N_max~55.6`,
+`g~1.5e-7`, `m_psi~1.1e11`, `x1.6`, DESI DR2, `Delta xi<=1e-6`.
+Dropped from abstract only (still in body/tables): free-streaming length,
+validation-battery wording, residual-condensate numeric bound, explicit
+w0 shared-with-LambdaCDM sentence.
+
+Reverse-provenance total moved **428 → 426** magnitudes (0 untraced);
+README coverage sentence synced; six audits exit 0; `main.tex` compiled
+55 pages clean.
 
 ## Backups
 

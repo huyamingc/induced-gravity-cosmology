@@ -1,0 +1,11 @@
+UCA tree blocks=1 raw=1
+UCA all blocks=13 raw=130
+UCA 1PI blocks=4 raw=12
+UCA DONE
+wolframscript.exe : The Wolfram Engine exited because of a license error.
+At line:1 char:129
++ ... ew($false); & 'C:\Program Files\Wolfram Research\Wolfram Engine\14.3\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The Wolfram Eng... license error.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

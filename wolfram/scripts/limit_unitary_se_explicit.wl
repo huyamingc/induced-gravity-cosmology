@@ -1,0 +1,12 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+conv = Get["D:/work/papers/llun/wolfram/results/fc_unitary_se_h_sub_symbolic.wl"];
+expl = Map[Function[a, Limit[Limit[FeynAmpDenominatorExplicit[a], xiZ -> Infinity], xiW -> Infinity]], conv];
+Print["ULE lengths=", LeafCount /@ expl];
+Put[expl, "D:/work/papers/llun/wolfram/results/unitary_se_h_explicit_afterlimit.wl"];
+Print["ULE first nonzero Short=", Short[Select[expl, # =!= 0 &][[1]], 20]];
+Print["ULE DONE"];
+Exit[0];

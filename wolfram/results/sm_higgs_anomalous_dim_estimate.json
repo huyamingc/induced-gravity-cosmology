@@ -1,0 +1,14 @@
+{
+  "status": "leading-log external-leg estimate only; NOT an O(g^2) width result",
+  "MZ_GeV": 91.1876,
+  "mu_GeV": 31755380000000.0,
+  "ln_mu_over_MZ": 26.57616435280738,
+  "g1_GUT_end": 0.546695085639562,
+  "g2_end": 0.5414479648114369,
+  "g3_end": 0.5744652691122581,
+  "yt_end": 0.36534920597369025,
+  "integral_gamma_H_dlnmu": -0.0008314631146019644,
+  "two_integral_gamma_H_dlnmu": -0.0016629262292039287,
+  "external_leg_factor_exp_2int_gamma": 0.9983384556665149,
+  "warning": "excludes vertex, operator mixing, finite terms, scheme matching"
+}

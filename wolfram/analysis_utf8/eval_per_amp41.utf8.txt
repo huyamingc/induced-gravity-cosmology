@@ -1,0 +1,88 @@
+Loading FeynCalc from C:\Users\64687\AppData\Roaming\WolframEngine\Applications\FeynCalc\
+$PrePrint is set to FeynCalcForm. Use FI and FC to change the display format.
+FeynCalc 9.3.1 (stable version). For help, use the DisplayForm[ButtonBox[documentation center, BaseStyle -> Link, ButtonData :> paclet:FeynCalc/, ButtonNote -> paclet:FeynCalc/]], check out the DisplayForm[ButtonBox[wiki, ButtonData :> {URL[https://github.com/FeynCalc/feyncalc/wiki], None}, BaseStyle -> Hyperlink, ButtonNote -> https://github.com/FeynCalc/feyncalc/wiki]] or visit the DisplayForm[ButtonBox[forum., ButtonData :> {URL[https://github.com/FeynCalc/feyncalc/discussions], None}, BaseStyle -> Hyperlink, ButtonNote -> http://www.feyncalc.org/forum/]]
+To save your and our time, please check our DisplayForm[ButtonBox[FAQ, ButtonData :> {URL[https://github.com/FeynCalc/feyncalc/wiki/FAQ], None}, BaseStyle -> Hyperlink, ButtonNote -> https://github.com/FeynCalc/feyncalc/wiki]] for answers to some common FeynCalc questions.
+See also the supplied DisplayForm[ButtonBox[examples., BaseStyle -> Hyperlink, ButtonFunction :> SystemOpen[FileNameJoin[{$FeynCalcDirectory, Examples}]], Evaluator -> Automatic, Method -> Preemptive]] If you use FeynCalc in your research, please cite
+ • V. Shtabovenko, R. Mertig and F. Orellana, Comput.Phys.Commun. 256 (2020) 107478, arXiv:2001.04407.
+ • V. Shtabovenko, R. Mertig and F. Orellana, Comput.Phys.Commun. 207 (2016) 432-444, arXiv:1601.01167.
+ • R. Mertig, M. Böhm, and A. Denner, Comput. Phys. Commun. 64 (1991) 345-359.
+Loading FeynArts from C:\Users\64687\AppData\Roaming\WolframEngine\Applications\FeynCalc\FeynArts
+FeynArts 3.11 (25 Mar 2022) patched for use with FeynCalc, for documentation see the DisplayForm[ButtonBox[manual, BaseStyle -> Hyperlink, ButtonFunction :> SystemOpen[First[FileNames[{*.pdf, *.PDF}, FileNameJoin[{$FeynArtsDirectory, manual}]]]], Evaluator -> Automatic, Method -> Preemptive]] or visit DisplayForm[ButtonBox[www.feynarts.de., ButtonData :> {URL[http://www.feynarts.de/], None}, BaseStyle -> Hyperlink, ButtonNote -> www.feynarts.de/]]
+If you use FeynArts in your research, please cite
+ • T. Hahn, Comput. Phys. Commun., 140, 418-431, 2001, arXiv:hep-ph/0012260
+
+PaVe::shdw: Symbol PaVe appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+Li2::shdw: Symbol Li2 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+A0::shdw: Symbol A0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+A00::shdw: Symbol A00 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B0::shdw: Symbol B0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B1::shdw: Symbol B1 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B00::shdw: Symbol B00 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B11::shdw: Symbol B11 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+DB0::shdw: Symbol DB0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+DB1::shdw: Symbol DB1 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+C0::shdw: Symbol C0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+D0::shdw: Symbol D0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+ ====================================================
+   FF 2.0, a package to evaluate one-loop integrals
+ written by G. J. van Oldenborgh, NIKHEF-H, Amsterdam
+ ====================================================
+ for the algorithms used see preprint NIKHEF-H 89/17,
+ 'New Algorithms for One-loop Integrals', by G.J. van
+ Oldenborgh and J.A.M. Vermaseren, published in 
+ Zeitschrift fuer Physik C46(1990)425.
+ ====================================================
+EPA41 tree amp numeric=InputForm[0. + 8.462802961894839*^7*I]
+EPA41 i=1 pole=InputForm[0. + 3.819472151364165*^-17*I] finite=InputForm[-3.151602956678565*^-15 - 2.4121565087281512*^-14*I]
+EPA41 i=2 pole=InputForm[0. + 4.243857945960184*^-18*I] finite=InputForm[-3.543830991275973*^-16 - 2.7498552993301294*^-15*I]
+EPA41 i=3 pole=InputForm[0. + 4.243857945960184*^-18*I] finite=InputForm[-3.5615752068609975*^-16 - 2.780108769963904*^-15*I]
+EPA41 i=4 pole=InputForm[0. + 4.243857945960184*^-18*I] finite=InputForm[-3.5615752068609975*^-16 - 2.780108769963904*^-15*I]
+EPA41 i=5 pole=InputForm[0. - 5.660557026403747*^-6*I] finite=InputForm[-2.2898453729193873*^-6 - 0.00022348358336065851*I]
+EPA41 i=6 pole=InputForm[0. + 294020.3581086607*I] finite=InputForm[-2.4321229034986675*^7 - 1.8672413065885475*^8*I]
+EPA41 i=7 pole=InputForm[0. + 225308.0552102922*I] finite=InputForm[-1.8731583610693224*^7 - 1.4466815994834936*^8*I]
+EPA41 i=8 pole=InputForm[0. + 225308.0552102922*I] finite=InputForm[-1.8731583610693224*^7 - 1.4466815994834936*^8*I]
+EPA41 i=9 pole=InputForm[0. + 2.2584598974998296*^-18*I] finite=InputForm[1.8149739507227585*^-16 + 1.6054692704698536*^-15*I]
+EPA41 i=10 pole=InputForm[0. + 1.7306597765861765*^-18*I] finite=InputForm[1.398052263023965*^-16 + 1.2433741476406805*^-15*I]
+EPA41 i=11 pole=InputForm[0. + 1.7306597765861765*^-18*I] finite=InputForm[1.398052263023965*^-16 + 1.2433741476406805*^-15*I]
+EPA41 i=12 pole=InputForm[0. + 2.2584598974998296*^-18*I] finite=InputForm[1.8149739507227585*^-16 + 1.6054692704698536*^-15*I]
+EPA41 i=13 pole=InputForm[0. + 1.7306597765861765*^-18*I] finite=InputForm[1.398052263023965*^-16 + 1.2433741476406805*^-15*I]
+EPA41 i=14 pole=InputForm[0. + 1.7306597765861765*^-18*I] finite=InputForm[1.398052263023965*^-16 + 1.2433741476406805*^-15*I]
+EPA41 i=15 pole=InputForm[0. + 2.4037756086865938*^-18*I] finite=InputForm[3.775841896564069*^-18 + 1.995380899941567*^-16*I]
+EPA41 i=16 pole=InputForm[0. + 1.4115379451588343*^-18*I] finite=InputForm[2.217238619387113*^-18 + 1.1810707480354676*^-16*I]
+EPA41 i=17 pole=InputForm[0. + 1.4115379451588343*^-18*I] finite=InputForm[2.217238619387113*^-18 + 1.1810707480354676*^-16*I]
+EPA41 i=18 pole=InputForm[0. + 2.4037756086865938*^-18*I] finite=InputForm[3.775841896564069*^-18 + 1.995380899941567*^-16*I]
+EPA41 i=19 pole=InputForm[0. + 1.4115379451588343*^-18*I] finite=InputForm[2.217238619387113*^-18 + 1.1810707480354676*^-16*I]
+EPA41 i=20 pole=InputForm[0. + 1.4115379451588343*^-18*I] finite=InputForm[2.217238619387113*^-18 + 1.1810707480354676*^-16*I]
+EPA41 i=21 pole=InputForm[0. + 1.2018878043432973*^-18*I] finite=InputForm[-1.0791525164352976*^-16 - 9.027065678089099*^-16*I]
+EPA41 i=22 pole=InputForm[0. + 7.057689725794172*^-19*I] finite=InputForm[-6.366476502216732*^-17 - 5.357391959708476*^-16*I]
+EPA41 i=23 pole=InputForm[0. + 7.057689725794172*^-19*I] finite=InputForm[-6.366476502216732*^-17 - 5.357391959708476*^-16*I]
+EPA41 i=24 pole=InputForm[0] finite=InputForm[-2.6256848112309145*^-38 - 2.21737226596253*^-37*I]
+EPA41 i=25 pole=InputForm[0] finite=InputForm[-1.1874344910522207*^-38 - 1.0084953748765315*^-37*I]
+EPA41 i=26 pole=InputForm[0] finite=InputForm[-1.1874344910522207*^-38 - 1.0084953748765315*^-37*I]
+EPA41 i=27 pole=InputForm[0. - 207184.43480247672*I] finite=InputForm[650889.0983136144 - 1.175927912085862*^6*I]
+EPA41 i=28 pole=InputForm[0. - 69061.47826749225*I] finite=InputForm[216963.0327712048 - 391975.97069528734*I]
+EPA41 i=29 pole=InputForm[0. - 138122.9565349845*I] finite=InputForm[433926.0655424096 - 783951.9413905747*I]
+EPA41 i=30 pole=InputForm[0. - 4.807551217373189*^-18*I] finite=InputForm[1.5103367586256275*^-17 - 2.488270308205681*^-17*I]
+EPA41 i=31 pole=InputForm[0. - 5.646151780635338*^-18*I] finite=InputForm[1.7737908955096905*^-17 - 2.922309341314496*^-17*I]
+EPA41 i=32 pole=InputForm[0. - 110257.63429074775*I] finite=InputForm[0. - 6.310276582825062*^6*I]
+EPA41 i=33 pole=InputForm[0. - 84490.52070385954*I] finite=InputForm[0. - 4.872877830748921*^6*I]
+EPA41 i=34 pole=InputForm[0. - 84490.52070385954*I] finite=InputForm[0. - 4.872877830748921*^6*I]
+EPA41 i=35 pole=InputForm[0. - 9.615102434746378*^-18*I] finite=InputForm[0. - 5.45485007894207*^-16*I]
+EPA41 i=36 pole=InputForm[0. - 1.1292303561270676*^-17*I] finite=InputForm[0. - 6.456223600405892*^-16*I]
+EPA41 i=37 pole=InputForm[0. - 110257.63429074775*I] finite=InputForm[0. - 6.310276582825062*^6*I]
+EPA41 i=38 pole=InputForm[0. - 84490.52070385954*I] finite=InputForm[0. - 4.872877830748921*^6*I]
+EPA41 i=39 pole=InputForm[0. - 84490.52070385954*I] finite=InputForm[0. - 4.872877830748921*^6*I]
+EPA41 i=40 pole=InputForm[0. - 9.615102434746378*^-18*I] finite=InputForm[0. - 5.45485007894207*^-16*I]
+EPA41 i=41 pole=InputForm[0. - 1.1292303561270676*^-17*I] finite=InputForm[0. - 6.456223600405892*^-16*I]
+EPA41 DONE

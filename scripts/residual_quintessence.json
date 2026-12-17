@@ -1,0 +1,208 @@
+{
+  "constants": {
+    "M_P": 2.435e+18,
+    "H0_GeV": 1.4377e-42,
+    "RHO_C": 3.676679141760074e-47,
+    "V_C": 2.5111718538221308e-47,
+    "V_C_paper_2p7e-47": 2.7e-47,
+    "V0": 4.7772e+63,
+    "V_end": 1.3624746756125458e+63,
+    "rho_end": 1.6341626996714096e+63,
+    "H_inf": 16388000000000.0,
+    "m_chi": 32533000000000.0,
+    "rho_pulse": 3.806298528252836e+50,
+    "N_to_a0": 70.60588081576775,
+    "Omega_DM_over_Omega_L": 0.38799414348462663
+  },
+  "delta_w": {
+    "Ricci_recomputed": 1.9529373846731964e-111,
+    "Ricci_paper": 2e-111,
+    "quant_recomputed_H0^4/Vc": 1.7013617155302354e-121,
+    "quant_with_paper_Vc": 1.5823746863740972e-121,
+    "quant_paper": 2e-121,
+    "quant_ratio_paper_over_recomputed": 1.1755289787843222,
+    "overclosure_bound_OmegaDM_over_OmegaL": 0.38799414348462663,
+    "displacement_sq": 1.9529373846731964e-111,
+    "dA_over_A_paper": 6.3e-111
+  },
+  "scan_with_decay": [
+    {
+      "Gamma": 4.807575951705633e-22,
+      "N_reh": 52.90000000000861,
+      "T_reh": 0.01180530902359579,
+      "rho_cond_a0": 0.0,
+      "rho_cond_a0_over_Vc": 0.0,
+      "rho_rad_a0": 2.851837920475519e-37,
+      "T_today_from_rad": 3.0018889091437206e-10,
+      "rho_rad_at_cross": 6.821121951531573e-07,
+      "N_total": 70.61000000000827,
+      "T_reh_input": 0.01,
+      "Gamma_over_H_reh": 3.4214686090045046
+    },
+    {
+      "Gamma": 4.807575951705632e-18,
+      "N_reh": 46.76000000000547,
+      "T_reh": 1.1803782429739327,
+      "rho_cond_a0": 0.0,
+      "rho_cond_a0_over_Vc": 0.0,
+      "rho_rad_a0": 6.144098546220806e-40,
+      "T_today_from_rad": 6.46737360148119e-11,
+      "rho_rad_at_cross": 68.17594364687453,
+      "N_total": 70.61000000000827,
+      "T_reh_input": 1.0,
+      "Gamma_over_H_reh": 3.421468609004504
+    },
+    {
+      "Gamma": 4.807575951705632e-12,
+      "N_reh": 37.55000000000076,
+      "T_reh": 1180.149256518404,
+      "rho_cond_a0": 0.0,
+      "rho_cond_a0_over_Vc": 0.0,
+      "rho_rad_a0": 6.144098546220781e-44,
+      "T_today_from_rad": 6.467373601481184e-12,
+      "rho_rad_at_cross": 68123056106468.67,
+      "N_total": 70.61000000000827,
+      "T_reh_input": 1000.0,
+      "Gamma_over_H_reh": 3.4214686090045046
+    },
+    {
+      "Gamma": 4.807575951705632e-06,
+      "N_reh": 28.339999999998646,
+      "T_reh": 1179920.273204217,
+      "rho_cond_a0": 0.0,
+      "rho_cond_a0_over_Vc": 0.0,
+      "rho_rad_a0": 6.144098546217933e-48,
+      "T_today_from_rad": 6.467373601480435e-13,
+      "rho_rad_at_cross": 6.807020006759689e+25,
+      "N_total": 70.61000000000827,
+      "T_reh_input": 1000000.0,
+      "Gamma_over_H_reh": 3.421468609004504
+    },
+    {
+      "Gamma": 4.8075759517056325,
+      "N_reh": 19.13000000000048,
+      "T_reh": 1179691293.025234,
+      "rho_cond_a0": 0.0,
+      "rho_cond_a0_over_Vc": 0.0,
+      "rho_rad_a0": 6.1440985462206335e-52,
+      "T_today_from_rad": 6.467373601481145e-14,
+      "rho_rad_at_cross": 6.801737551563562e+37,
+      "N_total": 70.61000000000827,
+      "T_reh_input": 1000000000.0,
+      "Gamma_over_H_reh": 3.4214686090045046
+    },
+    {
+      "Gamma": 4807575.951705632,
+      "N_reh": 9.920000000000151,
+      "T_reh": 1179462390673.944,
+      "rho_cond_a0": 0.0,
+      "rho_cond_a0_over_Vc": 0.0,
+      "rho_rad_a0": 6.14410127513119e-56,
+      "T_today_from_rad": 6.46737431960444e-15,
+      "rho_rad_at_cross": 6.796459965351328e+49,
+      "N_total": 70.61000000000827,
+      "T_reh_input": 1000000000000.0,
+      "Gamma_over_H_reh": 3.421468609004504
+    },
+    {
+      "Gamma": 4807575951705.632,
+      "N_reh": 0.8500000000000006,
+      "T_reh": 1106181532510218.9,
+      "rho_cond_a0": 0.0,
+      "rho_cond_a0_over_Vc": 0.0,
+      "rho_rad_a0": 8.179395273951266e-60,
+      "T_today_from_rad": 6.946942519856514e-16,
+      "rho_rad_at_cross": 5.258380264304449e+61,
+      "N_total": 70.61000000000827,
+      "T_reh_input": 1000000000000000.0,
+      "Gamma_over_H_reh": 3.421468609004504
+    }
+  ],
+  "stable_condensate": {
+    "no_pulse": {
+      "Gamma": 0.0,
+      "N_reh": NaN,
+      "T_reh": NaN,
+      "rho_cond_a0": 1.6470060397496915e-29,
+      "rho_cond_a0_over_Vc": 6.558714957094095e+17,
+      "rho_rad_a0": 0.0,
+      "T_today_from_rad": 0.0,
+      "rho_rad_at_cross": NaN,
+      "N_total": 70.61000000000827
+    },
+    "with_pulse": {
+      "Gamma": 0.0,
+      "N_reh": NaN,
+      "T_reh": NaN,
+      "rho_cond_a0": 1.6470060397496915e-29,
+      "rho_cond_a0_over_Vc": 6.558714957094095e+17,
+      "rho_rad_a0": 8.286466486735081e-73,
+      "T_today_from_rad": 3.919275123671487e-19,
+      "rho_rad_at_cross": NaN,
+      "N_total": 70.61000000000827
+    }
+  },
+  "pulse_scaling": [
+    {
+      "N": 0.0,
+      "a": 1.0,
+      "rho_rad_over_rho_cond": 2.3292041416795217e-13
+    },
+    {
+      "N": 4.0,
+      "a": 54.598150033144236,
+      "rho_rad_over_rho_cond": 4.266086195714617e-15
+    },
+    {
+      "N": 8.0,
+      "a": 2980.9579870417283,
+      "rho_rad_over_rho_cond": 7.813609422892268e-17
+    },
+    {
+      "N": 12.0,
+      "a": 162754.79141900392,
+      "rho_rad_over_rho_cond": 1.4311124860730549e-18
+    },
+    {
+      "N": 16.0,
+      "a": 8886110.520507872,
+      "rho_rad_over_rho_cond": 2.6211739504072694e-20
+    },
+    {
+      "N": 20.0,
+      "a": 485165195.4097903,
+      "rho_rad_over_rho_cond": 4.800847554021638e-22
+    }
+  ],
+  "pulse_scaling_slope_dlnr_dN": -1.0000000000000009,
+  "paper_pulse_crossing": {
+    "a_reh_over_a_end_claimed": 4293311960534.85,
+    "T_reh_claimed_by_same_arithmetic": 1814425405250.35
+  },
+  "pulse_correct_today": {
+    "a0_over_aend": 4.610461801932068e+30,
+    "rho_rad_today": 8.424131435498273e-73,
+    "T_today_GeV": 3.9354526361979487e-19,
+    "T_today_eV": 3.9354526361979487e-10
+  },
+  "decay_completeness": [
+    {
+      "T_reh": 0.01,
+      "Gamma_GeV": 4.807575951705633e-22,
+      "Gamma_s^-1": 730.3993647195371,
+      "Gamma_t0": 3.177237236529986e+20
+    },
+    {
+      "T_reh": 1.0,
+      "Gamma_GeV": 4.807575951705632e-18,
+      "Gamma_s^-1": 7303993.647195369,
+      "Gamma_t0": 3.1772372365299853e+24
+    },
+    {
+      "T_reh": 1000000000.0,
+      "Gamma_GeV": 4.8075759517056325,
+      "Gamma_s^-1": 7.30399364719537e+24,
+      "Gamma_t0": 3.177237236529986e+42
+    }
+  ]
+}

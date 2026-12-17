@@ -1,0 +1,295 @@
+{
+  "status": "read-only consistency audit of unclosed one-loop material; no new loop result",
+  "feynman_topology_split": {
+    "blocks": [
+      {
+        "block": 1,
+        "feynarts_type": 1,
+        "particle_graphs": 26,
+        "internal_edges": 3,
+        "is_1PI": true
+      },
+      {
+        "block": 2,
+        "feynarts_type": 2,
+        "particle_graphs": 5,
+        "internal_edges": 2,
+        "is_1PI": true
+      },
+      {
+        "block": 3,
+        "feynarts_type": 2,
+        "particle_graphs": 5,
+        "internal_edges": 2,
+        "is_1PI": true
+      },
+      {
+        "block": 4,
+        "feynarts_type": 2,
+        "particle_graphs": 5,
+        "internal_edges": 2,
+        "is_1PI": true
+      }
+    ],
+    "total_graphs": 41,
+    "genuine_1PI": 41,
+    "one_particle_reducible": 0,
+    "conclusion": "All four selected topology heads are 1PI (the three type-2 heads are bubble vertices with two parallel loop lines, not the single-propagator reducible blocks of the full list). The '41 1PI' label passes this graph-theoretic check."
+  },
+  "unitary_topology_split": {
+    "blocks": [
+      {
+        "block": 1,
+        "feynarts_type": 1,
+        "particle_graphs": 12,
+        "internal_edges": 3,
+        "is_1PI": true
+      }
+    ],
+    "total_graphs": 12,
+    "genuine_1PI": 12
+  },
+  "feynman_per_diagram": {
+    "all": {
+      "count": 41,
+      "sum_re": -60482618.05974818,
+      "sum_im": -510524370.8685945,
+      "max_single_index": 6,
+      "max_single_abs": 188301415.69323727,
+      "sum_abs": 514094621.9696678,
+      "cancellation_max_over_sum": 0.3662777388563059
+    },
+    "topology1_26": {
+      "count": 26,
+      "sum_re": -61784396.25637541,
+      "sum_im": -476060450.55577695,
+      "max_single_index": 6,
+      "max_single_abs": 188301415.69323727,
+      "sum_abs": 480052980.62207067,
+      "cancellation_max_over_sum": 0.3922513207796965
+    },
+    "topology2_5": {
+      "count": 5,
+      "sum_re": 1301778.1966272288,
+      "sum_im": -2351855.824171724,
+      "max_single_index": 27,
+      "max_single_abs": 1344047.2732482755,
+      "sum_abs": 2688094.546496551,
+      "cancellation_max_over_sum": 0.5
+    },
+    "topology3_5": {
+      "count": 5,
+      "sum_re": 0.0,
+      "sum_im": -16056032.244322905,
+      "max_single_index": 32,
+      "max_single_abs": 6310276.582825062,
+      "sum_abs": 16056032.244322905,
+      "cancellation_max_over_sum": 0.39301593860813594
+    },
+    "topology4_5": {
+      "count": 5,
+      "sum_re": 0.0,
+      "sum_im": -16056032.244322905,
+      "max_single_index": 37,
+      "max_single_abs": 6310276.582825062,
+      "sum_abs": 16056032.244322905,
+      "cancellation_max_over_sum": 0.39301593860813594
+    },
+    "largest": [
+      {
+        "i": 6,
+        "re": -24321229.034986675,
+        "im": -186724130.65885475,
+        "abs": 188301415.69323727
+      },
+      {
+        "i": 7,
+        "re": -18731583.610693224,
+        "im": -144668159.94834936,
+        "abs": 145875798.97777966
+      },
+      {
+        "i": 8,
+        "re": -18731583.610693224,
+        "im": -144668159.94834936,
+        "abs": 145875798.97777966
+      },
+      {
+        "i": 32,
+        "re": 0.0,
+        "im": -6310276.582825062,
+        "abs": 6310276.582825062
+      },
+      {
+        "i": 37,
+        "re": 0.0,
+        "im": -6310276.582825062,
+        "abs": 6310276.582825062
+      },
+      {
+        "i": 33,
+        "re": 0.0,
+        "im": -4872877.830748921,
+        "abs": 4872877.830748921
+      },
+      {
+        "i": 34,
+        "re": 0.0,
+        "im": -4872877.830748921,
+        "abs": 4872877.830748921
+      },
+      {
+        "i": 38,
+        "re": 0.0,
+        "im": -4872877.830748921,
+        "abs": 4872877.830748921
+      }
+    ],
+    "ratio_sum_over_M0": {
+      "re": -6.03256832478925,
+      "im": 0.7146877734490701
+    },
+    "two_re_ratio": -12.0651366495785
+  },
+  "unitary_per_diagram": {
+    "all": {
+      "count": 12,
+      "sum_re": -17592186044416.0,
+      "sum_im": 43980465111040.0,
+      "max_single_index": 8,
+      "max_single_abs": 5.832547820646832e+28,
+      "sum_abs": 47368410583475.9,
+      "cancellation_max_over_sum": 1231315923165357.5
+    },
+    "largest": [
+      {
+        "i": 8,
+        "re": 2.8245597215318954e+28,
+        "im": -5.102987013468853e+28,
+        "abs": 5.832547820646832e+28,
+        "norm_over_abs_sum": 1231315923165357.5
+      },
+      {
+        "i": 3,
+        "re": -1.4122798607659492e+28,
+        "im": 2.5514935067344295e+28,
+        "abs": 2.916273910323419e+28,
+        "norm_over_abs_sum": 615657961582679.4
+      },
+      {
+        "i": 4,
+        "re": -1.4122798607659483e+28,
+        "im": 2.5514935067344277e+28,
+        "abs": 2.9162739103234168e+28,
+        "norm_over_abs_sum": 615657961582679.0
+      },
+      {
+        "i": 5,
+        "re": -1.4122798607659483e+28,
+        "im": 2.5514935067344277e+28,
+        "abs": 2.9162739103234168e+28,
+        "norm_over_abs_sum": 615657961582679.0
+      },
+      {
+        "i": 7,
+        "re": 1.4122798607659483e+28,
+        "im": -2.5514935067344273e+28,
+        "abs": 2.9162739103234168e+28,
+        "norm_over_abs_sum": 615657961582679.0
+      },
+      {
+        "i": 6,
+        "re": 650889.0983136144,
+        "im": -1175927.912085862,
+        "abs": 1344047.2732482755,
+        "norm_over_abs_sum": 2.8374337595298922e-08
+      },
+      {
+        "i": 2,
+        "re": -2.2898453729193873e-06,
+        "im": -0.00022348358336065851,
+        "abs": 0.00022349531409752708,
+        "norm_over_abs_sum": 4.718235451528781e-18
+      },
+      {
+        "i": 1,
+        "re": -3.151602956678565e-15,
+        "im": -2.4121565087281512e-14,
+        "abs": 2.4326580184162825e-14,
+        "norm_over_abs_sum": 5.135612507262163e-28
+      },
+      {
+        "i": 9,
+        "re": 0.0,
+        "im": -1.402197468469634e-16,
+        "abs": 1.402197468469634e-16,
+        "norm_over_abs_sum": 2.9601953099071887e-30
+      },
+      {
+        "i": 11,
+        "re": 0.0,
+        "im": -1.402197468469634e-16,
+        "abs": 1.402197468469634e-16,
+        "norm_over_abs_sum": 2.9601953099071887e-30
+      },
+      {
+        "i": 10,
+        "re": 0.0,
+        "im": -1.2719764877802848e-16,
+        "abs": 1.2719764877802848e-16,
+        "norm_over_abs_sum": 2.6852842899145193e-30
+      },
+      {
+        "i": 12,
+        "re": 0.0,
+        "im": -1.2719764877802848e-16,
+        "abs": 1.2719764877802848e-16,
+        "norm_over_abs_sum": 2.6852842899145193e-30
+      }
+    ]
+  },
+  "mu_scan": {
+    "points": [
+      {
+        "mu": 125.0,
+        "finite_re": -60482618.05974819,
+        "finite_im": -498539867.17207676
+      },
+      {
+        "mu": 3189168931427.785,
+        "finite_re": -60482618.05974819,
+        "finite_im": -509473345.3721904
+      },
+      {
+        "mu": 15945844657138.926,
+        "finite_re": -60482618.05974819,
+        "finite_im": -510208009.77526283
+      },
+      {
+        "mu": 31891689314277.85,
+        "finite_re": -60482618.05974819,
+        "finite_im": -510524361.66577715
+      },
+      {
+        "mu": 63783378628555.7,
+        "finite_re": -60482618.05974819,
+        "finite_im": -510840755.6057548
+      },
+      {
+        "mu": 318916893142778.5,
+        "finite_re": -60482618.05974819,
+        "finite_im": -511575293.8604373
+      }
+    ],
+    "slope": {
+      "dlnmu": 28.567637924405673,
+      "dre": 0.0,
+      "dim": -456300.4726836093,
+      "rel_change_imag": 0.025956885683791963
+    }
+  },
+  "M0_GeV": {
+    "re": 0.0,
+    "im": 84628029.61894839
+  }
+}

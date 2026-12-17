@@ -1,0 +1,16 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+top = CreateTopologies[0, 1 -> 3];
+d = InsertFields[top, {S[100]} -> {S[1], S[2], V[2]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+raw = CreateFeynAmp[d, PreFactor -> 1, Truncated -> True];
+Print["TREE hG0Z raw=", Length[raw]];
+raw = raw /. M$FACouplings;
+conv = FCFAConvert[raw, IncomingMomenta -> {p}, OutgoingMomenta -> {k1, k2, k3}, ChangeDimension -> 4, Contract -> True, List -> True, DropSumOver -> True, SMP -> True, UndoChiralSplittings -> True];
+conv = conv /. FCGV[x_] :> Symbol[x] /. {SMP["m_H"] -> mh, SMP["m_Z"] -> mz, SMP["m_W"] -> mw};
+Print["TREE hG0Z conv=", Length[conv], " leaves=", LeafCount /@ conv];
+Put[conv, "D:/work/papers/llun/wolfram/results/tree_hg0z_conv.wl"];
+Print["TREE hG0Z DONE"];
+Exit[0];

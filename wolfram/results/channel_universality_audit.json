@@ -1,0 +1,131 @@
+{
+  "scheme_warning": "All numbers are Feynman-gauge 1PI partial sums with MSbar poles dropped at mu=mchi; gauge dependent and NOT physical NLO.",
+  "channels": {
+    "hh": {
+      "diagrams": 41,
+      "nonzero_finite": 13,
+      "finite_sum_re": -60482618.05974818,
+      "finite_sum_im": -510524370.8685945,
+      "pole_sum_re": 0.0,
+      "pole_sum_im": -228209.7524783027,
+      "M0_im": 84628029.61894839,
+      "ratio_re": -6.03256832478925,
+      "ratio_im": 0.7146877734490701,
+      "two_re": -12.0651366495785
+    },
+    "G0G0": {
+      "diagrams": 25,
+      "nonzero_finite": 13,
+      "finite_sum_re": -60482618.05974818,
+      "finite_sum_im": -509862529.2232992,
+      "pole_sum_re": 0.0,
+      "pole_sum_im": -228125.6535516721,
+      "M0_im": 84628029.61894839,
+      "ratio_re": -6.024747728607638,
+      "ratio_im": 0.7146877734490701,
+      "two_re": -12.049495457215276
+    },
+    "G+G-": {
+      "diagrams": 70,
+      "nonzero_finite": 16,
+      "finite_sum_re": -63468696.52946764,
+      "finite_sum_im": -559983144.4257895,
+      "pole_sum_re": 0.0,
+      "pole_sum_im": -228209.7524783028,
+      "M0_im": 84628029.61894839,
+      "ratio_re": -6.616993766098604,
+      "ratio_im": 0.7499725187416731,
+      "two_re": -13.233987532197208
+    }
+  },
+  "topology_1PI_check": {
+    "hh": "verified in unclosed_consistency_audit.json: 41/41 selected graphs are 1PI",
+    "G0G0": {
+      "blocks": [
+        {
+          "block": 1,
+          "type": 1,
+          "graphs": 14,
+          "is_1PI": true
+        },
+        {
+          "block": 2,
+          "type": 2,
+          "graphs": 5,
+          "is_1PI": true
+        },
+        {
+          "block": 3,
+          "type": 2,
+          "graphs": 3,
+          "is_1PI": true
+        },
+        {
+          "block": 4,
+          "type": 2,
+          "graphs": 3,
+          "is_1PI": true
+        }
+      ],
+      "total": 25,
+      "n_1PI": 25
+    },
+    "G+G-": {
+      "blocks": [
+        {
+          "block": 1,
+          "type": 1,
+          "graphs": 24,
+          "is_1PI": true
+        },
+        {
+          "block": 2,
+          "type": 2,
+          "graphs": 5,
+          "is_1PI": true
+        },
+        {
+          "block": 3,
+          "type": 2,
+          "graphs": 6,
+          "is_1PI": true
+        },
+        {
+          "block": 4,
+          "type": 2,
+          "graphs": 6,
+          "is_1PI": true
+        },
+        {
+          "block": 5,
+          "type": 2,
+          "graphs": 29,
+          "is_1PI": false
+        }
+      ],
+      "total": 70,
+      "n_1PI": 41
+    },
+    "G+G-_extra_reducible_block": {
+      "diagrams": 29,
+      "finite_sum_re": 0.0,
+      "finite_sum_im": 0.0,
+      "note": "29-graph block with a single Internal line plus self-loop; all finite parts are zero"
+    },
+    "G+G-_1PI_only_count": 41,
+    "G+G-_1PI_only_sum_re": -63468696.52946764,
+    "G+G-_1PI_only_sum_im": -559983144.4257895
+  },
+  "width_weighted_two_re": -12.645651792797048,
+  "spread": {
+    "G0G0_minus_hh": 0.015641192363224476,
+    "GpGm_minus_hh": -1.1688508826187078,
+    "weighted_minus_hh": -0.5805151432185482,
+    "relative_weighted_shift": -0.048115090618458
+  },
+  "sumover_check": {
+    "raw_GpGm_sumover_count": 12,
+    "replacement": "SumOver[Index[Colour, 4], 3] -> 3",
+    "result": "all per-diagram finite parts unchanged after the replacement (the colour-summed fermion diagrams reduce to zero)"
+  }
+}

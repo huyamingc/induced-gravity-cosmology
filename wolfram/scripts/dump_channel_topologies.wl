@@ -1,0 +1,13 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+d0 = InsertFields[CreateTopologies[1, 1 -> 2, ExcludeTopologies -> {WFCorrections}], {S[100]} -> {S[2], S[2]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+Print["G0G0 blocks=", Length[d0], " raw=", Length[CreateFeynAmp[d0, PreFactor -> 1, Truncated -> True]]];
+Put[d0, "D:/work/papers/llun/wolfram/results/g0g0_1pi_diags.wl"];
+dp = InsertFields[CreateTopologies[1, 1 -> 2, ExcludeTopologies -> {WFCorrections}], {S[100]} -> {S[3], -S[3]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+Print["GpGm blocks=", Length[dp], " raw=", Length[CreateFeynAmp[dp, PreFactor -> 1, Truncated -> True]]];
+Put[dp, "D:/work/papers/llun/wolfram/results/gpgn_1pi_diags.wl"];
+Print["TOPO DUMP DONE"];
+Exit[0];

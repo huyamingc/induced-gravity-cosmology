@@ -1,0 +1,57 @@
+{
+  "new_block_sums": [
+    [
+      1,
+      -123568792.51276456,
+      -952120901.1128948
+    ],
+    [
+      2,
+      2603556.3932544575,
+      -4703711.648343448
+    ],
+    [
+      3,
+      1.258416895081376e-19,
+      -32112064.48864581
+    ],
+    [
+      4,
+      1.258416895081376e-19,
+      -32112064.48864581
+    ]
+  ],
+  "new_total": [
+    -120965236.1195101,
+    -1021048741.7385298
+  ],
+  "old41_total": [
+    -60482618.05974818,
+    -510524370.8685945
+  ],
+  "twice_old41": [
+    -120965236.11949636,
+    -1021048741.737189
+  ],
+  "fermion_delta_new_minus_twice_old": [
+    -1.3738870620727539e-05,
+    -0.0013407468795776367
+  ],
+  "fermion_delta_over_old_M0": [
+    -1.623442100990542e-13,
+    -1.584282282849512e-11
+  ],
+  "new_R_M1_over_M0_with_new_tree": [
+    -6.032568324797172,
+    0.7146877734491514
+  ],
+  "old_R_M1_over_M0": [
+    -6.03256832478925,
+    0.7146877734490701
+  ],
+  "new2Re_shift_from_fermions": -1.584282282849512e-11,
+  "new2Re": -12.065136649594344,
+  "old2Re": -12.0651366495785,
+  "fractional_width_shift_vs_old": -1.3131493749939688e-12,
+  "note": "Corrected evaluation (LoopTools must be installed after the FeynCalc PV expressions are read; otherwise unqualified B0 resolves to LoopTools`B0 and is missed). The 216 extra fermionic diagrams sum to Delta M1 = -1.374e-5 - 1.341e-3 i GeV, i.e. a fractional change -1.31e-12 of the 2Re correction. This is numerically negligible and agrees qualitatively with the original rough estimate ~3e-14. The transient 0.16% claim came from the wrong-order log eval_ff_nowf_wrong_order.log and is retracted."
+}

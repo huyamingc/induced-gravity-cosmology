@@ -1,0 +1,7 @@
+SE model initialized
+SE topH count=2
+SE diagH blocks=2
+SE rawH len=44
+SE rawH DONE
+SE diagChi blocks=1 rawChi len=8
+SE DONE

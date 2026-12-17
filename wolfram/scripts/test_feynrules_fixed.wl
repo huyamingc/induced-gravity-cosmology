@@ -1,0 +1,10 @@
+$FeynRulesPath = "C:/Users/64687/AppData/Roaming/WolframEngine/Applications/FeynRules";
+Print["TEST BEFORE LOAD: Attributes[Commutator]=", Attributes[Commutator]];
+Get["FeynRules`"];
+Print["TEST AFTER LOAD: $FeynRulesVersion=", FR$VersionNumber, ", $FeynRulesPath=", $FeynRulesPath];
+Print["TEST AFTER LOAD: Attributes[Commutator]=", Attributes[Commutator]];
+Print["TEST AFTER LOAD: Attributes[MatrixSymbol]=", Attributes[MatrixSymbol]];
+Print["TEST AFTER LOAD: kernel count=", Length[Kernels[]]];
+Print["TEST DOWNVALUES Commutator count=", Length[DownValues[Commutator]]];
+Print["TEST DONE"];
+Quit[];

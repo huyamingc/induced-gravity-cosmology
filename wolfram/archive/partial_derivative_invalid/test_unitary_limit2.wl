@@ -1,0 +1,14 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+conv = Get["D:/work/papers/llun/review_workspace/fc_unitary_se_h_sub_symbolic.wl"];
+e2 = FeynAmpDenominatorExplicit[conv[[2]]];
+Print["UL2 explicit head=", Head[e2], " leaf=", LeafCount[e2]];
+Print["UL2 explicit short=", Short[e2, 15]];
+l2 = Limit[e2, xiZ -> Infinity];
+Print["UL2 limit=", Short[l2, 20]];
+Print["UL2 simplified=", Short[Simplify[l2], 20]];
+Print["UL2 DONE"];
+Exit[0];

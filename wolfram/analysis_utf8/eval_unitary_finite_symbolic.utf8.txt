@@ -1,0 +1,38 @@
+EUFS leaf=3584 freeeps=True
+
+PaVe::shdw: Symbol PaVe appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+Li2::shdw: Symbol Li2 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+A0::shdw: Symbol A0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+A00::shdw: Symbol A00 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B0::shdw: Symbol B0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B1::shdw: Symbol B1 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B00::shdw: Symbol B00 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B11::shdw: Symbol B11 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+DB0::shdw: Symbol DB0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+DB1::shdw: Symbol DB1 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+C0::shdw: Symbol C0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+D0::shdw: Symbol D0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+ ====================================================
+   FF 2.0, a package to evaluate one-loop integrals
+ written by G. J. van Oldenborgh, NIKHEF-H, Amsterdam
+ ====================================================
+ for the algorithms used see preprint NIKHEF-H 89/17,
+ 'New Algorithms for One-loop Integrals', by G.J. van
+ Oldenborgh and J.A.M. Vermaseren, published in 
+ Zeitschrift fuer Physik C46(1990)425.
+ ====================================================
+EUFS mu=1.594584465713892578125`50.*^13 val=InputForm[-4.22566963191843786568419900730196932748942239191133`32.27731768732835*^12 + 5.76905396823283977824441268766974772575689836600799`32.27727401946963*^12*I] ratio=InputForm[68169.54139436961550735107691203958402709737`32.27727401946963 + 49932.27008764365714927014844537412550123983`32.27731768732835*I]
+EUFS mu=3.18916893142778515625`50.*^13 val=InputForm[-4.22566963191843786568419900730196932748942239191133`32.27731768732835*^12 + 7.63369358956749455828002215622225005346863992823781`32.27728316403947*^12*I] ratio=InputForm[90202.89877880242347352414445172395879225978`32.27728316403947 + 49932.27008764365714927014844537412550123983`32.27731768732835*I]
+EUFS mu=6.3783378628555703125`50.*^13 val=InputForm[-4.22566963191843786568419900730196932748942239191133`32.27731768732835*^12 + 9.49833321086420304600553394757736541411096227835176`32.27728871503219*^12*I] ratio=InputForm[112236.25616278684226555529829730152688430178`32.27728871503219 + 49932.27008764365714927014844537412550123983`32.27731768732835*I]
+EUFS DONE

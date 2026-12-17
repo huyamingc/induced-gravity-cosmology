@@ -1,0 +1,50 @@
+{
+  "e": 0.31345100004952897,
+  "sw": 0.4834243823203631,
+  "cw": 0.8753861242778386,
+  "g2": 0.6483971671950267,
+  "g1": 0.35807170271074895,
+  "channels": {
+    "hG0Z": {
+      "g_eff": 0.37034923744646425,
+      "mult": 1,
+      "mass": 91.1876,
+      "g2_times_mult": 0.13715855767717755
+    },
+    "GpGmZ": {
+      "g_eff": 0.19724864573711978,
+      "mult": 1,
+      "mass": 91.1876,
+      "g2_times_mult": 0.03890702824512778
+    },
+    "GpGmgA": {
+      "g_eff": 0.31345100004952897,
+      "mult": 1,
+      "mass": 91.1876,
+      "g2_times_mult": 0.09825152943204982
+    },
+    "hGmWp_plus_conj": {
+      "g_eff": 0.32419858359751336,
+      "mult": 2,
+      "mass": 79.82435974619784,
+      "g2_times_mult": 0.2102094432132677
+    },
+    "G0GmWp_plus_conj": {
+      "g_eff": 0.32419858359751336,
+      "mult": 2,
+      "mass": 79.82435974619784,
+      "g2_times_mult": 0.2102094432132677
+    }
+  },
+  "sum_g_eff_sq": 0.6947360017808906,
+  "group_theory_2_g2sqCF_plus_g1sqY2": 0.6947360017808906,
+  "sum_over_group_ratio": 1.0,
+  "L2_common_L_ln_mchi_mZ": 706.5201970505825,
+  "real_DL_coefficient_common_L": 0.01759786850484628,
+  "real_total_split_W_Z_mass": 12.50878426994665,
+  "virtual_width_DL_coefficient_2A": 0.017273210741150465,
+  "virtual_total_DL_W": 12.326389541839141,
+  "ratio_common_coefficient": 1.0187954497030696,
+  "ratio_split_total_to_virtual_W_total": 1.014797092651373,
+  "note": "The explicit sum of eikonal couplings reproduces 2(g2^2 C_F + g1^2 Y_H^2) exactly. The resulting real-emission coefficient agrees with the virtual 41-diagram coefficient to 1.9% (common EW coefficient) or 1.5% (split W/Z log total): leading-double-log KLN cancellation is numerically verified at this accuracy. Photon channel uses the Z scale as the common EW regulator; a fully gauge-invariant treatment of the massless photon is still needed."
+}

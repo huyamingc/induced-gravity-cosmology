@@ -1,0 +1,29 @@
+{
+  "xi1": {
+    "total_GeV": [
+      -60482618.05974818,
+      -510524370.8685945
+    ],
+    "M1_over_M0": [
+      -6.03256832478925,
+      0.7146877734490701
+    ],
+    "two_Re": -12.0651366495785,
+    "max_abs_single": 188301415.69323727,
+    "sum_abs": 514853172.68416244
+  },
+  "xi2": {
+    "total_GeV": [
+      17337642213677.627,
+      -13980111951391.496
+    ],
+    "M1_over_M0": [
+      -165194.81800934335,
+      -204868.79219264837
+    ],
+    "two_Re": -330389.6360186867,
+    "max_abs_single": 10032235544465.238,
+    "sum_abs": 22955500142547.64
+  },
+  "note": "The 41-diagram 1PI subset is strongly gauge dependent at xi=2 (~1e13 GeV), as expected without external-leg/operator counterterms. This is an attempt at an Rxi check, not a gauge-invariance test of the full amplitude."
+}

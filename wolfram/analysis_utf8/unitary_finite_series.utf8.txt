@@ -1,0 +1,5 @@
+UFS raw leaf=3170 eps deg=1
+UFS series leaf=3462 eps count=1 epsFree=False head=Plus
+UFS SeriesCoefficient leaf=2943 epsFree=True head=Times
+UFS together leaf=3584 epsFree=True
+UFS DONE

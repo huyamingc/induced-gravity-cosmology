@@ -1,0 +1,17 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+red = Get["D:/work/papers/llun/wolfram/results/fc_lo_11_pave_raw.wl"];
+kin = {Pair[Momentum[k1, D], Momentum[k1, D]] -> mh^2, Pair[Momentum[k2, D], Momentum[k2, D]] -> mh^2, Pair[Momentum[k1, D], Momentum[k2, D]] -> (mc^2 - 2*mh^2)/2};
+tot = Total[red] /. kin;
+Print["UV begin leaf=", LeafCount[tot]];
+u1 = PaVeUVPart[tot, Prefactor -> 1/(2*Pi)^D];
+Print["UV u1 leaf=", LeafCount[u1]];
+Print["UV u1 short=", Short[u1, 30]];
+u1s = Simplify[u1 /. D -> 4];
+Print["UV u1s=", Short[u1s, 30]];
+Put[u1, "D:/work/papers/llun/wolfram/results/fc_lo_11_uvpart.wl"];
+Print["UV DONE"];
+Exit[0];

@@ -1,0 +1,10 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+Print["PATCH before gen head=", StringTake[Import[FileNameJoin[{$FeynArtsDirectory, "Models", "SMchi_FA.gen"}], "Text"], UpTo[80]]];
+FAPatch[PatchModelsOnly -> True, Quiet -> False];
+Print["PATCH gen head=", StringTake[Import[FileNameJoin[{$FeynArtsDirectory, "Models", "SMchi_FA.gen"}], "Text"], UpTo[100]]];
+Print["PATCH mod head=", StringTake[Import[FileNameJoin[{$FeynArtsDirectory, "Models", "SMchi_FA.mod"}], "Text"], UpTo[100]]];
+Print["PATCH DONE"];
+Exit[0];

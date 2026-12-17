@@ -1,0 +1,15 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+red = Get["D:/work/papers/llun/wolfram/results/fc_unitary_1pi_reduced.wl"];
+kin = {Pair[Momentum[k1, D], Momentum[k1, D]] -> mh^2, Pair[Momentum[k2, D], Momentum[k2, D]] -> mh^2, Pair[Momentum[k1, D], Momentum[k2, D]] -> (mc^2 - 2*mh^2)/2, Pair[Momentum[k1, D], Momentum[k1 - k2, D]] -> (2*mh^2 - mc^2)/2};
+tot = Total[red] /. kin /. {cw^2 + sw^2 -> 1} /. D -> 4 - 2*eps;
+Print["SUT raw leaf=", LeafCount[tot], " names=", Length[Variables[tot]]];
+tog = Together[tot];
+Print["SUT together leaf=", LeafCount[tog]];
+Print["SUT together short=", Short[tog, 30]];
+Put[tog, "D:/work/papers/llun/wolfram/unitary_1pi_total_together_symbolic.wl"];
+Print["SUT DONE"];
+Exit[0];

@@ -1,0 +1,8 @@
+USX rawH len=34 FreeQ Infinity=True
+
+FCFAConvert::sumOverWarn: You are omitting SumOver objects that may represent a nontrivial summation. This may lead to a loss of overall factors multiplying some of your diagrams. Please make sure that this is really what you want.
+USX conv len=34 leaf=3295 head sample={Times, Times, Times, Times, Times}
+USX xi symbols present={}
+USX first short=Short[3*lam*FeynAmpDenominator[PropagatorDenominator[Momentum[q, D], mh]], 10]
+USX second short=Short[((cw^2 + sw^2)^2*(D*FeynAmpDenominator[PropagatorDenominator[Momentum[q, D], mz]] - (1 - xiZ)*FeynAmpDenominator[PropagatorDenominator[Momentum[q, D], mz], PropagatorDenominator[Momentum[q, D], mz*Sqrt[xiZ]]]*Pair[Momentum[q, D], Momentum[q, D]])*SMP[e]^2)/(4*cw^2*sw^2), 10]
+USX DONE

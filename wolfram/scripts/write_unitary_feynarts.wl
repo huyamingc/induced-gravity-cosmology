@@ -1,0 +1,10 @@
+$FeynRulesPath = "C:/Users/64687/AppData/Roaming/WolframEngine/Applications/FeynRules";
+Get["FeynRules`"];
+SetDirectory["D:/work/papers/llun/wolfram/models"];
+LoadModel["chiSM_unitary.fr"];
+Print["UW model=", M$ModelName, " FeynmanGauge=", FeynmanGauge];
+Print["UW CheckModel start"];
+CheckModel[Ltot];
+Print["UW CheckModel done"];
+WriteFeynArtsOutput[Ltot, Output -> "D:/work/papers/llun/wolfram/models/SMchiU_FA"];
+Print["UW WRITE DONE"];

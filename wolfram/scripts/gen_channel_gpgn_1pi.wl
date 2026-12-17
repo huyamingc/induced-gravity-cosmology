@@ -1,0 +1,16 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+dch = InsertFields[CreateTopologies[1, 1 -> 2, ExcludeTopologies -> {WFCorrections}], {S[100]} -> {S[3], -S[3]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+Print["GpGm noWF blocks=", Length[dch], " rawlen=", Length[CreateFeynAmp[dch, PreFactor -> 1, Truncated -> True]]];
+r = CreateFeynAmp[dch, PreFactor -> 1, Truncated -> True];
+Put[r, "D:/work/papers/llun/wolfram/results/gpgn_1pi_raw.wl"];
+rs = r /. M$FACouplings;
+conv = FCFAConvert[rs, IncomingMomenta -> {p}, OutgoingMomenta -> {k1, k2}, LoopMomenta -> {q}, ChangeDimension -> D, Contract -> True, List -> True, DropSumOver -> True, SMP -> True, UndoChiralSplittings -> True];
+conv = conv /. FCGV[x_] :> Symbol[x] /. {SMP["m_H"] -> mh, SMP["m_Z"] -> mz, SMP["m_W"] -> mw};
+Print["GpGm conv count=", Length[conv], " leaf=", LeafCount[conv]];
+Put[conv, "D:/work/papers/llun/wolfram/results/gpgn_1pi_sub.wl"];
+Print["GpGm GEN DONE"];
+Exit[0];

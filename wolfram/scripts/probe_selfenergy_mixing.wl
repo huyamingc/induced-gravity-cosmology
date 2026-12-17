@@ -1,0 +1,13 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+top = CreateTopologies[1, 1 -> 1, ExcludeTopologies -> {Tadpoles}];
+dchi = InsertFields[top, {S[100]} -> {S[100]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+Print["PROBE chi blocks=", Length[dchi], " raw=", Length[CreateFeynAmp[dchi, PreFactor -> 1, Truncated -> True]]];
+dmix = InsertFields[top, {S[1]} -> {S[100]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+Print["PROBE Hchi blocks=", Length[dmix], " raw=", Length[CreateFeynAmp[dmix, PreFactor -> 1, Truncated -> True]]];
+dH = InsertFields[top, {S[1]} -> {S[1]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+Print["PROBE HH blocks=", Length[dH], " raw=", Length[CreateFeynAmp[dH, PreFactor -> 1, Truncated -> True]]];
+Exit[0];

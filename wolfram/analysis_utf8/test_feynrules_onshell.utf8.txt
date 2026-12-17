@@ -1,0 +1,53 @@
+ - FeynRules - 
+Version: 2.3.49 (*29 September 2021).
+Authors: A. Alloul, N. Christensen, C. Degrande, C. Duhr, B. Fuks
+ 
+Please cite:
+    - Comput.Phys.Commun.185:2250-2300,2014 (arXiv:1310.1921);
+    - Comput.Phys.Commun.180:1614-1641,2009 (arXiv:0806.4194).
+ 
+http://feynrules.phys.ucl.ac.be
+ 
+The FeynRules palette can be opened using the command FRPalette[].
+This model implementation was created by
+N. Christensen
+C. Duhr
+B. Fuks
+Model Version: 1.4.7
+http://feynrules.phys.ucl.ac.be/view/Main/StandardModel
+For more information, type ModelInformation[].
+
+   - Loading particle classes.
+   - Loading gauge group classes.
+   - Loading parameter classes.
+
+Model SMchi loaded.
+FRCT loaded model
+Extracting the mass and kinetic terms to simplify them
+Neglecting all terms with more than 2 particles.
+renormalizing the fields
+All mixing allowed for the renormalization
+renormalizing the parameters
+
+Solve::nongen: There may be values of the parameters for which some or all solutions are not valid.
+renormalizing the masses
+renormalizing the other external parameters
+Internal parameter renormalization
+renormalizing the Lagrangian
+with the parameters
+paramters before tadpole
+with the tadpoles
+Fields and corresponding vevs
+InputForm[{{G0 -> 0, H -> vev}}]
+Tadpole redefinition
+InputForm[{H -> H - (FR$CT*FR$deltat[H])/MH^2}]
+t3
+t4
+t5
+in if ee
+{aEWM1 -> (4*Pi)/ee^2}
+
+Solve::nongen: There may be values of the parameters for which some or all solutions are not valid.
+t6
+end tadpole renormalisation
+with the fields

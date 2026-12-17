@@ -1,0 +1,14 @@
+PATCH before gen head=(* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+Patched 4 FeynArts models.
+PATCH gen head=(* Patched for use with FeynCalc *)
+(* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+PATCH mod head=(* Patched for use with FeynCalc *)
+(* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+PATCH DONE
+wolframscript.exe : The Wolfram Engine exited because of a license error.
+At line:3 char:1
++ & 'C:\Program Files\Wolfram Research\Wolfram Engine\14.3\wolframscrip ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (The Wolfram Eng... license error.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

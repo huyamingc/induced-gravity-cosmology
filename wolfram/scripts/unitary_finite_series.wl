@@ -1,0 +1,14 @@
+$FeynCalcStartupMessages = False; $LoadAddOns = {"FeynArts"}; Unprotect[Commutator,Discard,MatrixSymbol]; Get["FeynCalc`"];
+tog = Get["D:/work/papers/llun/wolfram/unitary_1pi_total_together_symbolic.wl"];
+rep = {FeynCalc`A0[arg_] :> arg/eps + A0f[arg], FeynCalc`B0[arg__] :> 1/eps + B0f[arg], FeynCalc`C0[arg__] :> C0f[arg]};
+raw = tog /. rep;
+Print["UFS raw leaf=", LeafCount[raw], " eps deg=", Exponent[raw, eps]];
+ser = Series[(2*Pi)^(-D)*raw /. D -> 4 - 2*eps, {eps, 0, 0}] // Normal;
+Print["UFS series leaf=", LeafCount[ser], " eps count=", Count[ser, eps, Infinity], " epsFree=", FreeQ[ser, eps], " head=", Head[ser]];
+ser2 = SeriesCoefficient[(2*Pi)^(-D)*raw /. D -> 4 - 2*eps, {eps, 0, 0}];
+Print["UFS SeriesCoefficient leaf=", LeafCount[ser2], " epsFree=", FreeQ[ser2, eps], " head=", Head[ser2]];
+ser3 = Together[ser2];
+Print["UFS together leaf=", LeafCount[ser3], " epsFree=", FreeQ[ser3, eps]];
+Put[ser3, "D:/work/papers/llun/wolfram/unitary_1pi_finite_symbolic.wl"];
+Print["UFS DONE"];
+Exit[0];

@@ -24,9 +24,9 @@ FIGDIR.mkdir(exist_ok=True)
 
 def main() -> None:
     # Locked-N convention (Sec. III of paper): exact slow-roll A_s inversion at
-    # N=50, xi=11.1 -> lambda0 = 6.70e-8.  Use the shared helper instead of
-    # hand-patching the three derived fields (lam0 / V0 / H_inf).
-    fp = fiducial(use_locked_lam0=True)
+    # the v3 benchmark N=51.277960, xi=11.1 -> lambda0 ~ 6.38e-8. Use the shared
+    # helper instead of hand-patching the derived fields (lam0 / V0 / H_inf).
+    fp = fiducial(N=51.27796022815102, use_locked_lam0=True)
     Vc_val = fp.Vc
     varphi = np.linspace(-2.0, 6.0, 800)
     V = (fp.lam0 * M_P**4 / (4 * fp.xi**2)) * (1 - np.exp(-2 * varphi)) ** 2 + Vc_val * np.exp(-4 * varphi)

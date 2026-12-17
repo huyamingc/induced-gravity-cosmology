@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-17",
+  "status": "one-loop check in progress; NOT a completed O(g^2) width; tree-level headline unchanged",
+  "important_correction": {
+    "finding": "The intermediate SMchi_FA/SMchiU_FA models exported earlier used ordinary partial derivatives in -gchi*chi*|dH|^2. The physical operator is -gchi*chi*|D_mu H|^2. Ordinary derivatives omit chi-W/Z interactions, make the model non-gauge-invariant, and invalidate all amplitudes obtained from it.",
+    "fix": "chiSM.fr and build_chimodel.py now use DC[Phibar[ii],mu] DC[Phi[ii],mu]; export and FAPatch were repeated.",
+    "archived": "D:/work/papers/llun/wolfram/archive/partial_derivative_invalid/ and wolfram/archive/pre_covariant/models/*_partialD*",
+    "invalid_old_claims": [
+      "Feynman-gauge 162 diagrams / 11 1PI vertex diagrams and deltaGamma/Gamma=-11.306",
+      "unitary-gauge 3 1PI vertex diagrams and vertex correction -2.78%",
+      "unitary-gauge H selfenergy derivative and the provisional -4.54% combined correction",
+      "all earlier partialD numeric loop results"
+    ]
+  },
+  "tree": {
+    "formula": "gchi^2 mchi^3/(8 pi) + O(m_phi^2/mchi^2), after the 2026-12-17 factor-2 conformal-normalization fix (was 32 pi)",
+    "gchi_GeV_inv": 1.6641373800114891e-19,
+    "mchi_GeV": 31755384867546.695,
+    "Gamma_HH_GeV": 35.285041617773686,
+    "M0_FeynArts_FeynCalc": {
+      "re": 0.0,
+      "im": 84628029.61894839
+    },
+    "M0_normalization_note": "The stored M0 and absolute loop amplitudes were computed with the old operator coefficient gchi=1/f (32 pi branch). The corrected operator is -2 gchi chi|DH|^2: multiply absolute M0 and the linear-in-gchi M1 by 2, and the width by 4. The M1/M0 ratios below are unchanged."
+  },
+  "corrected_covariant_models": {
+    "full_feynman_gauge": {
+      "files": [
+        "D:/work/papers/llun/wolfram/models/SMchi_FA.mod",
+        "D:/work/papers/llun/wolfram/models/SMchi_FA.gen",
+        "D:/work/papers/llun/wolfram/models/SMchi_FA.pars"
+      ],
+      "vertices": 130,
+      "topology_blocks_all": 13,
+      "particle_level_one_loop_diagrams_all": 208,
+      "one_loop_1PI_vertex_blocks": 4,
+      "one_loop_1PI_vertex_diagrams": 41,
+      "WFCorrection_or_reducible_diagrams": 167
+    },
+    "unitary_gauge": {
+      "files": [
+        "D:/work/papers/llun/wolfram/models/SMchiU_FA.mod",
+        "D:/work/papers/llun/wolfram/models/SMchiU_FA.gen",
+        "D:/work/papers/llun/wolfram/models/SMchiU_FA.pars"
+      ],
+      "vertices": 38,
+      "topology_blocks_all": 13,
+      "particle_level_one_loop_diagrams_all": 130,
+      "one_loop_1PI_vertex_blocks": 4,
+      "one_loop_1PI_vertex_diagrams": 12
+    }
+  },
+  "covariant_feynman_gauge_1PI_vertex_41": {
+    "status": "gauge-dependent partial set only; not an S-matrix width correction",
+    "scheme": "MSbar subtraction of UV poles, mu=mchi",
+    "finite_amplitude_GeV": {
+      "re": -60482618.05974819,
+      "im": -510524361.6657771
+    },
+    "ratio_M1_over_M0": {
+      "re": -6.032568216044932,
+      "im": 0.7146877734490702
+    },
+    "interference_delta_Gamma_over_Gamma": -12.065136432089863,
+    "note": "Numerically stable: the largest single-diagram finite amplitude is of order 1e8 GeV. The result is large and gauge-dependent because the 41 1PI diagrams alone are not the complete on-shell S-matrix. Must not be quoted as a physical correction or as evidence of Sudakov breakdown."
+  },
+  "covariant_unitary_gauge_1PI_vertex_12": {
+    "status": "diagnostic only; naive unitary-gauge reduction does not match the Feynman-gauge partial sum",
+    "scheme": "symbolic R_xi -> infinity limit taken at integrand level, explicit FAD conversion, TID, symbolic epsilon expansion before numeric evaluation",
+    "finite_amplitude_GeV_at_mu_mchi": {
+      "re": -4225669631918.438,
+      "im": 7633693589567.495
+    },
+    "ratio_M1_over_M0": {
+      "re": 90202.89877880242,
+      "im": 49932.27008764366
+    },
+    "note": "The finite result is stable under 50-digit coefficient arithmetic plus LoopTools. It differs by many orders of magnitude from the Feynman-gauge 1PI partial sum; the missing pieces must involve the remaining WFCorrections/counterterms, or the strict unitary-gauge reduction requires a different renormalization treatment. This is not a physical result and not the source of a width update."
+  },
+  "cross_checks_after_covariant_fix": {
+    "tree_amplitude": "FAFeynAmp still is I*gc16*Pair[k1,k2] with gc16 -> gchi; numerical tree amplitude and width unchanged.",
+    "H_to_G0_mixing": "31 Feynman-gauge two-point diagrams generated and reduced (feyn_se_hg0_raw.wl, fc_feyn_se_hg0_reduced.wl); the summed reduced selfenergy is identically zero term-by-term after use of the equal-mass W/Z relations, so its derivative cannot cancel the large 1PI vertex piece. This is consistent with CP selection.",
+    "remaining_possible_sources": [
+      "WFCorrection/counterterm diagrams",
+      "on-shell field and operator renormalization",
+      "Goldstone/ghost or gauge-fixing subtleties in the naive unitary-gauge reduction"
+    ]
+  },
+  "automatic_counterterm_attempt": {
+    "tool": "FeynRules OnShellRenormalization",
+    "script": "wolfram/scripts/test_feynrules_onshell.wl",
+    "result": "stopped after >10 min in single-core ComplexExpand/Refine at the field-renormalization stage; no counterterm Lagrangian produced",
+    "log": "wolfram/logs/test_feynrules_onshell.log",
+    "usable": false
+  },
+  "followup_diagnostics_2026_12_17": {
+    "report": "wolfram/results/unclosed_followup_2026_12_17.md",
+    "status": "supplementary diagnostics only; no NLO width / fixed point is updated",
+    "1PI_classification_checked": "all 41 selected graphs pass a bridge test: one triangle block (26) plus three bubble-vertex blocks (5+5+5); the '41 1PI' label is correct",
+    "mu_dependence_check_41": {
+      "dRe_dlnmu_GeV": 0.0,
+      "dIm_dlnmu_GeV": -456300.47,
+      "pole_2x_GeV": -456419.5,
+      "relative_imag_change_over_scan": 0.02596,
+      "note": "MSbar bookkeeping is consistent; the real part has no visible ln(mu) dependence. CAVEAT (m-scan 16:00): this does NOT mean it is a constant: scaling mW,mZ together shows Re(M1/M0) is proportional to ln^2(mchi/mW), a Sudakov double log (see sudakov_mscan_2026_12_17)."
+    },
+    "unitary_per_diagram_cancellation": {
+      "max_single_finite_GeV": 5.832547820646832e+28,
+      "quoted_total_GeV": [
+        -4225669631918.438,
+        7633693589567.495
+      ],
+      "max_single_over_total": 6690000000000000.0,
+      "note": "50-digit stability does not make this gauge-dependent 1PI subset physical; the printed double-precision per-diagram values sum only to roundoff-level ~1e13-4e13 GeV"
+    },
+    "channel_universality_1PI_feynman_gauge_msbar_mu_mchi": {
+      "hh": {
+        "diagrams": 41,
+        "M1_over_M0_re": -6.032568216,
+        "M1_over_M0_im": 0.714687773,
+        "two_re": -12.065136432
+      },
+      "G0G0": {
+        "diagrams": 25,
+        "M1_over_M0_re": -6.024747729,
+        "M1_over_M0_im": 0.714687773,
+        "two_re": -12.049495457
+      },
+      "GpGm": {
+        "diagrams": 70,
+        "diagrams_1PI": 41,
+        "diagrams_1PR_zero_finite": 29,
+        "M1_over_M0_re": -6.616993766,
+        "M1_over_M0_im": 0.749972519,
+        "two_re": -13.233987532
+      },
+      "tree_phase_space_weighted_two_re": -12.645651793,
+      "relative_shift_vs_hh": -0.048115091,
+      "warning": "all numbers are gauge-dependent 1PI partial sums; NOT physical NLO; the spread shows that the hh correction is not universal across the scalar multiplet"
+    },
+    "sumover_warning": "full 208-diagram conversion in convert_all_loops.log emits FCFAConvert::sumOverWarn (explicit for blocks 8,9,10 before General::stop; blocks 8-12 actually carry 6+18+6+18+6=54 SumOver[Index[Colour,_],3] terms) which are dropped by DropSumOver->True. For the GpGm channel the 12 such terms reduce to zero (explicit replacement by 3 leaves every per-diagram finite part unchanged), but the stored converted 167-diagram set must be rechecked before use.",
+    "h_selfenergy_derivative_preliminary_feynman_gauge": {
+      "mu_mh": {
+        "re": -4.8769027786221444e-05,
+        "im": 0.028618317832354016
+      },
+      "mu_mchi": {
+        "re": -4.8769027786221444e-05,
+        "im": 0.7723048055863616
+      },
+      "pole_im": 0.01415733850833093,
+      "note": "44-diagram 1PI H self-energy derivative, no counterterm; Re Pi'_H ~ 2.9% at mu=mh, not enough by itself to cancel the -6.03 real part; scheme/gauge dependent"
+    },
+    "notation_issue": "main.tex uses O(g^2) for the missing gauge/thermal correction in lines 39,51,382,386, while g in the paper is the psi Yukawa (g~4.49e-8); the loop is driven by SM e,g2,lambda and is O(e^2/16pi^2), not O(g^2). No main.tex edit made."
+  },
+  "followup_2_diagnostics_2026_12_17": {
+    "report": "wolfram/results/unclosed_followup_2_2026_12_17.md",
+    "status": "diagnostics only; no NLO width",
+    "colour_fixed_reconversion": "all 208 raw diagrams re-converted with SumOver[Index[Colour,_,3] replaced by 3; storage fc_lo_top{1..13}_sub_cf.wl; blocks 1,4,6,7 (the 41 1PI) unchanged",
+    "full_208_reduction": "fc_lo_top{1..13}_reduced_cf.wl; all-208 evaluation log eval_all_loops_cf.log; 41-subset sum reproduces the earlier M1",
+    "topology_classification": {
+      "1PI_41_blocks": [
+        1,
+        4,
+        6,
+        7
+      ],
+      "WFCorrection_167_blocks": [
+        2,
+        3,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "with_on_shell_external_propagator_pole": 148,
+      "with_off_shell_external_denominator": 2,
+      "zero_reduced_block12": 17,
+      "example_divergent_sums": {
+        "block2": "-5.41e11 i /(k2^2-mh^2)",
+        "block13": "1/((k1+k2)^2-mchi^2) terms up to ~2.4e22"
+      }
+    },
+    "wfc_warning": "the 167 are external-leg WFCorrection classes with on-shell propagator poles; do NOT add them directly to the 41 1PI vertex at on-shell momenta. They belong to LSZ field-strength/mixing counterterms. The renormalized on-shell vertex = 41 1PI diagrams + counterterms.",
+    "two_point_results_feynman_gauge": {
+      "units": "d(iPi)/ds (GeV^0) at s=m^2",
+      "chi_selfenergy_derivative_mu_mchi": [
+        -5.60355e-13,
+        -1.08245e-11
+      ],
+      "chi_selfenergy_pole": 0.0,
+      "h_selfenergy_derivative_mu_mh": [
+        -4.8769e-05,
+        0.0286183
+      ],
+      "h_selfenergy_derivative_mu_mchi": [
+        -4.8769e-05,
+        0.772305
+      ],
+      "h_selfenergy_pole_im": 0.0141573,
+      "H_chi_mixing_at_mh2_mu_mh": [
+        0.0,
+        1.58e-14
+      ],
+      "H_chi_mixing_at_mh2_mu_mchi": [
+        0.0,
+        -1.16e-14
+      ],
+      "H_chi_mixing_at_mchi2_mu_mh": [
+        176526000.0,
+        2839280000.0
+      ],
+      "H_chi_mixing_at_mchi2_mu_mchi": [
+        176526000.0,
+        -112380000.0
+      ],
+      "mixing_angle_estimate_at_chi_pole": 1.8e-19,
+      "note": "chi selfenergy negligible, mixing angle negligible; H wavefunction ~2.9% at mu=mh and ~77% at mu=mchi cannot by itself cancel the -6.03 real part"
+    },
+    "implication": "the remaining large finite piece must come from the operator/gchi counterterm (the matching definition of gchi) or cancel against other gauge-dependent pieces; without a UV/on-shell matching condition for gchi the physical NLO width is not defined. The previous plan to add the 167 WFCorrection diagrams directly should be replaced by 41 1PI + on-shell counterterms."
+  },
+  "tree_normalization_warning_2026_12_17": {
+    "status": "APPLIED 2026-12-17 16:00: main.tex, v3 gates, README and scripts now use the corrected 8 pi width (35.285 GeV); old 32 pi point stored as superseded_wrong_32pi_point",
+    "finding": "Eq. (789) Lkin = 1/2 (dchi)^2 + Omega^{-2}|DH|^2 with Omega=exp(phi), dchi/dphi=M_Pl sqrt(6+1/xi) gives Omega^{-2}=exp(-2 chi/f). The coefficient of chi|DH|^2 is 2/f, not 1/f. With gchi=1/f the operator is -2 gchi chi|DH|^2.",
+    "consequence": "per-component vertex is 2 i gchi p1.p2, amplitude gchi(mchi^2-2mh^2), total width Gamma = gchi^2 mchi^3/(8 pi) = 35.74 GeV at the current mchi (4x the 8.935 GeV value)",
+    "corrected_self_consistent_benchmark": {
+      "Gamma_GeV": 35.285041617773686,
+      "T_reh_GeV": 5011162889.631627,
+      "N": 51.27796022815103,
+      "lambda0": 6.380820230915686e-08,
+      "mchi_GeV": 31755384867546.695,
+      "ns": 0.9625130102833197,
+      "r": 0.004051197357120613,
+      "g": 3.2044653623604e-08,
+      "m_psi_GeV": 23420475993.883453,
+      "note": "equals the value currently labeled superseded_factor4_point in chi_to_hh_check.json"
+    },
+    "scope": "does NOT change the relative NLO ratio M1/M0 (homogeneous in gchi at leading order); absolute NLO and all headline numbers must be recomputed after the factor is accepted",
+    "report": "wolfram/results/tree_normalization_audit_2026_12_17.md",
+    "script": "scripts/audit_tree_normalization.py",
+    "recheck_json": "scripts/tree_normalization_recheck.json",
+    "acted_on": false
+  },
+  "sudakov_mscan_2026_12_17": {
+    "report": "wolfram/results/sudakov_mscan_audit_2026_12_17.md",
+    "script": "wolfram/scripts/eval_vertex41_mscan.wl",
+    "log": "wolfram/logs/eval_vertex41_mscan.log",
+    "finding": "At fixed mu=mchi, scaling mW and mZ together (s=1,2,10,100) gives Re(M1/M0) = A ln^2[mchi/(s mW0)] + B with A=-0.0086366, B=0.134756; residuals ~4e-3",
+    "samples_Re_M1_over_M0": {
+      "1": -6.032568216,
+      "2": -5.709455625,
+      "10": -5.008871839,
+      "100": -4.088685379
+    },
+    "A_over_g2sq_16pi2": -3.244,
+    "channel_m_scan_slopes": {
+      "hh": -0.008636605,
+      "G0G0": -0.008564407,
+      "GpGm": -0.006778935
+    },
+    "channel_m_scan_note": "all three scalar channels show a negative ln^2 slope; hh and G0G0 agree to 0.8%, G+G- slope is ~21% smaller in the 1PI partial sums. Not fully universal; must be checked in the gauge-invariant inclusive amplitude (logs: eval_g0g0_mscan.log, eval_gpgn_mscan.log).",
+    "caveat": "41-diagram 1PI Feynman-gauge partial amplitude; gauge dependent, not a physical NLO number; leading Sudakov double log may be universal and must be confirmed in the complete on-shell/inclusive quantity",
+    "consequence": "the large correction is plausibly an electroweak Sudakov double log; resummation/RG improvement is a legitimate and likely necessary direction. The earlier mu-scan-only interpretation 'finite constant, not a log' is incomplete: a mu scan cannot see ln^2(mchi/mW)."
+  },
+  "inclusive_sudakov_argument_2026_12_17": {
+    "report": "wolfram/results/inclusive_sudakov_argument_2026_12_17.md",
+    "claim": "The ln^2(mchi/mW) seen in the exclusive 41-diagram 1PI amplitude is a final-state external-leg Sudakov double log. For a fully inclusive total width it is expected to cancel against real soft gauge-boson emission (KLN/Bloch-Nordsieck / unitarity), because chi is an SU(2)xU(1) singlet initial state and the total width sums over all final states with no veto.",
+    "status": "analytic argument only; NOT yet verified by an explicit real-emission calculation or by the two-loop chi self-energy imaginary part",
+    "consequence_if_cancels": "T_reh depends on the inclusive total width -> no such Sudakov double log; the corrected 35.3 GeV tree-level width remains the leading estimate. The exclusive HH branching ratio would still be Sudakov suppressed.",
+    "next": "compute chi->HH+V (W/Z/photon/Goldstone) soft/collinear real emission and compare its ln^2 coefficient to the virtual 41-diagram coefficient; or compute the two-loop imaginary part of the chi self-energy.",
+    "tree_level_real_emission_probe": {
+      "hhZ_hhW_hhgamma": "zero tree-level diagrams in SMchi_FA",
+      "hG0Z": 6,
+      "GpGmZ": 6,
+      "GpGmgamma": 5,
+      "hGmWp": 6,
+      "G0GmWp": 5,
+      "note": "soft gauge boson emission flips the doublet component; the Sudakov cancellation must be checked in the sum over the four real doublet components (h,G0,G+,G-), not in exclusive hh. Log: wolfram/logs/probe_real_emission.log"
+    },
+    "hG0Z_soft_limit": {
+      "lead_terms": "i M_soft = [gchi e/(2 cW sW)] (k1.k2) [k2_mu/(k2.k3) - k1_mu/(k1.k3)] eps^mu + O(k^0)",
+      "g_eff": "e/(2 cW sW) = g2/(2 cW)",
+      "estimated_real_DL_coefficient": "g_eff^2/(4 pi^2) = 0.00347 for L=ln(mchi/mZ), about 20% of the virtual width coefficient |2A|=0.01728",
+      "status": "single channel soft limit only; no full sum over all doublet/gauge channels or phase-space integration yet"
+    }
+  },
+  "inclusive_eikonal_sum_2026_12_17": {
+    "script": "scripts/inclusive_eikonal_sum.py",
+    "result": "scripts/inclusive_eikonal_sum.json",
+    "channels": {
+      "hG0Z": 1,
+      "GpGmZ": 1,
+      "GpGmgamma": 1,
+      "hGmWp_plus_conj": 2,
+      "G0GmWp_plus_conj": 2
+    },
+    "sum_g_eff_sq": 0.6947360017808906,
+    "group_identity": "2*(g2^2*C_F + g1^2*Y_H^2), C_F=3/4, Y_H=1/2",
+    "real_DL_coefficient_common_L": 0.01759786850484628,
+    "virtual_width_DL_coefficient_2A": 0.017273210741150465,
+    "ratio_common_coefficient": 1.0187954497030696,
+    "ratio_split_total_to_virtual_W_total": 1.014797092651373,
+    "note": "Leading-double-log KLN cancellation numerically verified at the 1-2% level: the sum of eikonal couplings squared over all doublet/gauge channels equals 2(g2^2 C_F + g1^2 Y_H^2) and reproduces the virtual 41-diagram double-log coefficient. Still LL/eikonal only; not a full 3-body phase-space or gauge-invariant NLO result. Photon channel uses the Z scale as a common EW regulator."
+  },
+  "rg_single_log_analysis_2026_12_17": {
+    "report": "wolfram/results/nlo_rg_scheme_progress_2026_12_17.md",
+    "script": "scripts/single_log_rg_check.py",
+    "data": "scripts/single_log_rg_check.json",
+    "vertex41_pole_GeV_imag": -228208.58045315882,
+    "vertex41_d_finite_dlnmu_imag_GeV": -456290.5154094173,
+    "two_times_pole_imag_GeV": -456417.16090631764,
+    "vertex_slope_vs_2P_relative": 0.00027747750905966214,
+    "pole_over_M0": -0.0026966075126728752,
+    "g2sq_over_16pi2": 0.002662333699895634,
+    "pole_over_M0_over_g2sq_over_16pi2": -1.0128735976179788,
+    "H_selfenergy_deriv_pole_imag": 0.01415733850833093,
+    "H_selfenergy_d_deriv_dlnmu": 0.028314677016929413,
+    "H_selfenergy_slope_vs_2P_relative": 9.449281036699245e-12,
+    "status": "pole-slope RG bookkeeping verified in the Feynman-gauge 41-diagram subset and H self-energy; pole/M0 is numerically close to -g2^2/(16pi^2) but is NOT yet a gauge-invariant anomalous dimension. Scheme/matching and complete LSZ/Rxi remain open."
+  },
+  "loop_model_fermion_gap_2026_12_17": {
+    "finding": "chiSM.fr only adds LSM and Lchi = 1/2(dchi)^2 - 1/2 Mchi^2 chi^2 - gchi chi DC[Phibar] DC[Phi]. It contains no chi-fermion coupling. SMchi_FA.gen/.mod has 0 vertices containing S[100] together with a fermion; fc_lo_41_1pi_sub.wl has F[ count 0 and U[ count 0.",
+    "issue": "The manuscript Eq. (gchiff) has a surviving gchi_ff ~ m_f/f coupling; consequently the full conformal-factor theory has fermion-triangle 1PI diagrams chi->ff->HH. These are not in the 41 or the 208 diagrams.",
+    "scope": "This does not change the tree benchmark or the leading-log gauge-Sudakov cancellation; it means the current 41/208 loop model is a simplified model LSM - gchi chi|DH|^2, not the complete one-loop conformal-factor theory.",
+    "report": "wolfram/results/nlo_rg_scheme_progress_2026_12_17.md section 7",
+    "fermion_numeric_result": "After correcting the evaluation-order bug, the 216 added fermionic diagrams give Delta M1 = -1.37e-5 - 1.341e-3 i GeV; fractional change of the 2Re correction = -1.31e-12 (negligible). The transient 0.16% claim was a bug (eval_ff_nowf_wrong_order.log) and is retracted."
+  },
+  "trial_chiff_model_2026_12_17": {
+    "model": "wolfram/models/chiSM_ff.fr (built by build_chimodel_ff.py)",
+    "change": "Lchi coefficient set to 2*gchi; added LchiYuk = -gchi*chi*LYukawa (Yukawa multiplied by (1-gchi*chi) at linear order).",
+    "export": "SMchiFF_FA.{gen,mod,pars}: 143 nonzero vertices vs 130 in SMchi_FA",
+    "diagram_counts": {
+      "old_all": 208,
+      "old_noWF": 41,
+      "new_all": 505,
+      "new_noWF": 257
+    },
+    "new_noWF_blocks": [
+      188,
+      5,
+      32,
+      32
+    ],
+    "old_noWF_blocks": [
+      26,
+      5,
+      5,
+      5
+    ],
+    "extra_noWF_diagrams": 216,
+    "status": "all 257 noWF trial-model diagrams were converted, reduced to PV and evaluated at mu=mchi in Feynman gauge. The (1-gchi*chi) implementation is a linear approximation and may have O(1) coefficient ambiguity from the full Omega^-2 conformal factor. All original 41-diagram numbers belong to the simplified model.",
+    "evaluation": {
+      "new_total_GeV": [
+        -120965236.1195101,
+        -1021048741.7385298
+      ],
+      "old41_total_GeV": [
+        -60482618.05974818,
+        -510524370.8685945
+      ],
+      "twice_old41_GeV": [
+        -120965236.11949636,
+        -1021048741.737189
+      ],
+      "fermion_delta_new_minus_twice_old_GeV": [
+        -1.3738870620727539e-05,
+        -0.0013407468795776367
+      ],
+      "new_M1_over_M0_with_new_tree": [
+        -6.032568324797172,
+        0.7146877734491514
+      ],
+      "old_M1_over_M0": [
+        -6.03256832478925,
+        0.7146877734490701
+      ],
+      "new_2Re": -12.065136649594344,
+      "old_2Re": -12.0651366495785,
+      "fractional_width_shift_vs_old": -1.3131493749939688e-12,
+      "interpretation": "CORRECTED after fixing the evaluation-order bug: LoopTools must be installed AFTER the FeynCalc PV expressions are read. Otherwise unqualified B0 resolves to LoopTools`B0, Cases only matches FeynCalc`B0, the pole expansion is wrong and a spurious 0.16% shift appears (saved as eval_ff_nowf_wrong_order.log). With the corrected order the 216 extra fermionic diagrams sum to Delta M1 = -1.37e-5 - 1.341e-3 i GeV, a fractional change -1.31e-12 of the 2Re correction: numerically negligible. The original rough estimate ~3e-14 was qualitatively right.",
+      "scripts": [
+        "convert_ff_nowf.wl",
+        "reduce_ff_nowf.wl",
+        "eval_ff_nowf.wl",
+        "eval_ff_nowf_summary.py"
+      ],
+      "data": "scripts/eval_ff_nowf_summary.json",
+      "new2Re_shift_from_fermions": -1.584282282849512e-11,
+      "wrong_order_log": "wolfram/logs/eval_ff_nowf_wrong_order.log"
+    },
+    "files": [
+      "wolfram/results/smchi_ff_diags1.input.txt",
+      "wolfram/results/smchi_ff_diags1_nowf.input.txt",
+      "wolfram/scripts/count_ff_diagrams.py"
+    ]
+  },
+  "manuscript_wording_fix_2026_12_17": {
+    "file": "main.tex",
+    "change": "abstract, Benchmark conventions, Sec. IV, conclusion: replaced ambiguous O(g^2) gauge-loop wording by O(g_2^2/16pi^2)/one-loop electroweak; added the UV matching condition for the dimension-five g_chi coupling; no number changed",
+    "tex_sha256_after_tree_fix": "ffff888c3c4f51921787e99093a0ec034ba56247669ac2c537138386a80c948d",
+    "pdf_sha256_after_tree_fix": "b502c9456206f115751413436ade56f6ea952e4c4b20a10a3220ef2461afd1ae",
+    "eft_scheme_paragraph_2026_12_17": "Added paragraph defining hybrid EFT scheme: MSbar gchi(mu) and chi-ff coefficient, on-shell external fields and masses, mu0=mchi with gchi(mu0) as input; one-loop amplitude structure and RG equation; finite counterterm fixed only by UV matching; partial Feynman-gauge slope -0.0054 is not a gauge-invariant anomalous dimension. No NLO width quoted. 59 pages, gates pass.",
+    "simplified_model_qualification_2026_12_17": "The Sudakov LL paragraph now explicitly says 'in the simplified model L_SM - gchi chi|DH|^2', because chiSM.fr lacks the induced chi-ff couplings (see loop_model_fermion_gap_2026_12_17). Recompiled 59 pages; gates pass.",
+    "stale_ratio_fix_2026_12_17": "main.tex had one remaining old point T_reh=2.5e9 and ratio 7.9e-5; corrected to 5.01e9 and 1.58e-4 (5.011e9/3.176e13). Recompiled 59 pages; gates still pass.",
+    "sudakov_ll_insertion_2026_12_17": "Added a short paragraph to main.tex reporting that the Feynman-gauge 1PI ln^2(mchi/mW) term cancels in the inclusive width at leading-double-log accuracy against the soft eikonal sum over the real-emission channels (sum g_eff^2 = 2(g2^2 C_F + g1^2 Y_H^2), agreeing at ~2%). Does not remove single-log/matching corrections. Recompiled 59 pages, gates pass.",
+    "verification": "pdflatex x2 exit 0, 59 pages; v3_verify, verify_v3_claims 14/0, v3_regression exit 0; audit_repository_layout 19 checks / 0 failures (after tree-level 8 pi correction)"
+  },
+  "missing_to_close_NLO": [
+    "MISSING FERMIONIC 1PI: chiSM.fr has only LSM + chi|DH|^2 (no chi-fbar-f coupling), whereas Eq. (gchiff) of the manuscript has g_chi_ff ~ m_f/f. Fermion-triangle 1PI diagrams chi->ff->HH are absent from the 41/208 set; add the induced chi-ff and other Omega-induced couplings to the model and regenerate.",
+    "reduce and combine all remaining WFCorrection/counterterm diagrams or implement a complete consistent on-shell renormalization",
+    "external H and chi wavefunction renormalization; possible H-Goldstone mixing in Feynman gauge and finite operator counterterms",
+    "gauge-invariance check of the full on-shell amplitude and a specified renormalization scheme for gchi",
+    "numerical fixed point update only after a validated O(g^2) width"
+  ],
+  "rxi_attempt_2026_12_17": {
+    "method": "FeynArts GaugeRules -> {_FAGaugeXi -> 2}, regenerate 41 noWF diagrams, convert/reduce/eval with the same Feynman-gauge pipeline.",
+    "xi1_total_GeV": [
+      -60482618.05974818,
+      -510524370.8685945
+    ],
+    "xi2_total_GeV": [
+      17337642213677.627,
+      -13980111951391.496
+    ],
+    "xi1_two_Re": -12.0651366495785,
+    "xi2_two_Re": -330389.6360186867,
+    "xi2_max_single": 10032235544465.238,
+    "conclusion": "The 41-diagram 1PI subset alone is strongly xi-dependent (~1e13 GeV at xi=2), as expected without external-leg/mixing/operator counterterms and full LSZ. This is an attempt, not a gauge-invariance verification; full Rxi check remains open.",
+    "files": [
+      "scripts/xi_gauge_compare.py",
+      "scripts/xi_gauge_compare.json",
+      "wolfram/logs/eval_xi2_41.log",
+      "wolfram/results/fc_lo_41_xi2_reduced.wl"
+    ]
+  }
+}

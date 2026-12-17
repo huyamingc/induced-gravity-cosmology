@@ -1,0 +1,52 @@
+Loading FeynCalc from C:\Users\64687\AppData\Roaming\WolframEngine\Applications\FeynCalc\
+$PrePrint is set to FeynCalcForm. Use FI and FC to change the display format.
+FeynCalc 9.3.1 (stable version). For help, use the DisplayForm[ButtonBox[documentation center, BaseStyle -> Link, ButtonData :> paclet:FeynCalc/, ButtonNote -> paclet:FeynCalc/]], check out the DisplayForm[ButtonBox[wiki, ButtonData :> {URL[https://github.com/FeynCalc/feyncalc/wiki], None}, BaseStyle -> Hyperlink, ButtonNote -> https://github.com/FeynCalc/feyncalc/wiki]] or visit the DisplayForm[ButtonBox[forum., ButtonData :> {URL[https://github.com/FeynCalc/feyncalc/discussions], None}, BaseStyle -> Hyperlink, ButtonNote -> http://www.feyncalc.org/forum/]]
+To save your and our time, please check our DisplayForm[ButtonBox[FAQ, ButtonData :> {URL[https://github.com/FeynCalc/feyncalc/wiki/FAQ], None}, BaseStyle -> Hyperlink, ButtonNote -> https://github.com/FeynCalc/feyncalc/wiki]] for answers to some common FeynCalc questions.
+See also the supplied DisplayForm[ButtonBox[examples., BaseStyle -> Hyperlink, ButtonFunction :> SystemOpen[FileNameJoin[{$FeynCalcDirectory, Examples}]], Evaluator -> Automatic, Method -> Preemptive]] If you use FeynCalc in your research, please cite
+ • V. Shtabovenko, R. Mertig and F. Orellana, Comput.Phys.Commun. 256 (2020) 107478, arXiv:2001.04407.
+ • V. Shtabovenko, R. Mertig and F. Orellana, Comput.Phys.Commun. 207 (2016) 432-444, arXiv:1601.01167.
+ • R. Mertig, M. Böhm, and A. Denner, Comput. Phys. Commun. 64 (1991) 345-359.
+Loading FeynArts from C:\Users\64687\AppData\Roaming\WolframEngine\Applications\FeynCalc\FeynArts
+FeynArts 3.11 (25 Mar 2022) patched for use with FeynCalc, for documentation see the DisplayForm[ButtonBox[manual, BaseStyle -> Hyperlink, ButtonFunction :> SystemOpen[First[FileNames[{*.pdf, *.PDF}, FileNameJoin[{$FeynArtsDirectory, manual}]]]], Evaluator -> Automatic, Method -> Preemptive]] or visit DisplayForm[ButtonBox[www.feynarts.de., ButtonData :> {URL[http://www.feynarts.de/], None}, BaseStyle -> Hyperlink, ButtonNote -> www.feynarts.de/]]
+If you use FeynArts in your research, please cite
+ • T. Hahn, Comput. Phys. Commun., 140, 418-431, 2001, arXiv:hep-ph/0012260
+
+PaVe::shdw: Symbol PaVe appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+Li2::shdw: Symbol Li2 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+A0::shdw: Symbol A0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+A00::shdw: Symbol A00 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B0::shdw: Symbol B0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B1::shdw: Symbol B1 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B00::shdw: Symbol B00 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+B11::shdw: Symbol B11 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+DB0::shdw: Symbol DB0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+DB1::shdw: Symbol DB1 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+C0::shdw: Symbol C0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+
+D0::shdw: Symbol D0 appears in multiple contexts {LoopTools`, FeynCalc`}; definitions in context LoopTools` may shadow or be shadowed by other definitions.
+ ====================================================
+   FF 2.0, a package to evaluate one-loop integrals
+ written by G. J. van Oldenborgh, NIKHEF-H, Amsterdam
+ ====================================================
+ for the algorithms used see preprint NIKHEF-H 89/17,
+ 'New Algorithms for One-loop Integrals', by G.J. van
+ Oldenborgh and J.A.M. Vermaseren, published in 
+ Zeitschrift fuer Physik C46(1990)425.
+ ====================================================
+V41 mu=NumberForm[125., 8] mudim=15625. pole=InputForm[0. - 228208.58045315882*I] finite=InputForm[-6.048261805974819*^7 - 4.9853986717207676*^8*I] ratio_b=InputForm[-5.890954444016178 + 0.7146877734490702*I]
+V41 mu=NumberForm[3.189168931427785*^12, 8] mudim=1.0170798473184242*^25 pole=InputForm[0. - 228208.58045315882*I] finite=InputForm[-6.048261805974819*^7 - 5.094733453721904*^8*I] ratio_b=InputForm[-6.0201489703373445 + 0.7146877734490702*I]
+V41 mu=NumberForm[1.5945844657138926*^13, 8] mudim=2.5426996182960602*^26 pole=InputForm[0. - 228208.58045315882*I] finite=InputForm[-6.048261805974819*^7 - 5.1020800977526283*^8*I] ratio_b=InputForm[-6.028830070516332 + 0.7146877734490702*I]
+V41 mu=NumberForm[3.189168931427785*^13, 8] mudim=1.0170798473184241*^27 pole=InputForm[0. - 228208.58045315882*I] finite=InputForm[-6.048261805974819*^7 - 5.1052436166577715*^8*I] ratio_b=InputForm[-6.032568216044932 + 0.7146877734490702*I]
+V41 mu=NumberForm[6.37833786285557*^13, 8] mudim=4.0683193892736963*^27 pole=InputForm[0. - 228208.58045315882*I] finite=InputForm[-6.048261805974819*^7 - 5.108407556057548*^8*I] ratio_b=InputForm[-6.036306858447482 + 0.7146877734490702*I]
+V41 mu=NumberForm[3.189168931427785*^14, 8] mudim=1.017079847318424*^29 pole=InputForm[0. - 228208.58045315882*I] finite=InputForm[-6.048261805974819*^7 - 5.115752938604373*^8*I] ratio_b=InputForm[-6.0449864680046215 + 0.7146877734490702*I]
+V41 DONE

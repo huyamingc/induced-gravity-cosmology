@@ -1,0 +1,10 @@
+$FeynCalcStartupMessages = False;
+Get["FeynCalc`"];
+$FAVerbose = 0;
+Print["CR A0[1000] PaVeReduce=", InputForm[PaVeReduce[A0[1000]]]];
+Print["CR A0[m^2] PaVeReduce=", InputForm[PaVeReduce[A0[m^2]]]];
+Print["CR B0[1000,50,80] PaVeReduce=", InputForm[PaVeReduce[B0[1000,50,80]]]];
+Print["CR B0[1000,50,50] PaVeReduce=", InputForm[PaVeReduce[B0[1000,50,50]]]];
+Print["CR C0[..] PaVeReduce=", InputForm[PaVeReduce[C0[80,80,10000,300,100,200]]]];
+Print["CR DONE"];
+Exit[0];

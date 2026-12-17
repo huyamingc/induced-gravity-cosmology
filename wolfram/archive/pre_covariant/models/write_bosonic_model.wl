@@ -1,0 +1,11 @@
+$FeynRulesPath = "C:/Users/64687/AppData/Roaming/WolframEngine/Applications/FeynRules";
+Get["FeynRules`"];
+SetDirectory["D:/work/papers/llun/review_workspace"];
+LoadModel["chiSM.fr"];
+Lbos := LGauge + LHiggs + LGhost + Lchi;
+Print["BOSONIC CHECK START"];
+CheckModel[Lbos];
+Print["BOSONIC CHECK DONE"];
+Print["BOSONIC WRITE START"];
+WriteFeynArtsOutput[Lbos, Output -> "D:/work/papers/llun/review_workspace/SMchi_boson_FA"];
+Print["BOSONIC WRITE DONE"];

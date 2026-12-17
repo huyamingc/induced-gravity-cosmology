@@ -1,0 +1,12 @@
+{
+  "T_old_GeV": 210000000.0,
+  "T_new_GeV": 5011162889.631627,
+  "m0_over_Hinf": 0.006613017160807476,
+  "n0_over_H3": 9.532616557636602e-06,
+  "m_over_Hinf_new": 0.001429123504630428,
+  "n_over_H3_new": 1.848514181233214e-06,
+  "g_new": 3.2044653623604e-08,
+  "m_psi_GeV_new": 23420475993.883453,
+  "m_over_Hinf_note": "m_over_Hinf_new uses the spectrum background H_inf (1.6388e13 GeV); the benchmark m_psi/H_inf at N=51.28 (H_inf=1.60e13 GeV) is computed in v3_verify.py.",
+  "residual_F": 0.0
+}

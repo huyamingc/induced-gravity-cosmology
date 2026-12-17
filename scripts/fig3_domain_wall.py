@@ -23,9 +23,9 @@ FIGDIR.mkdir(exist_ok=True)
 
 def main() -> None:
     # Locked-N convention (paper Sec. III / Table I): exact slow-roll lambda0 at
-    # N=50, xi=11.1 -> 6.70e-8.  Previously used use_numeric_lam0=True (legacy
-    # draft value 6.78e-8), which was inconsistent with the paper and with Fig. 1.
-    fp = fiducial(use_locked_lam0=True)
+    # the v3 benchmark N=51.277960, xi=11.1 -> ~6.38e-8. Previously used
+    # use_numeric_lam0=True (legacy draft value 6.78e-8), inconsistent with the paper.
+    fp = fiducial(N=51.27796022815102, use_locked_lam0=True)
     varphi = np.linspace(-3.0, 2.0, 600)
     F = F_of_varphi(varphi, fp.xi)
     VE = VE_of_varphi(varphi, fp.lam0, fp.xi, fp.Vc)

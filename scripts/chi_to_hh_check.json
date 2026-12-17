@@ -1,0 +1,25 @@
+{
+  "xi": 11.1,
+  "M_PL_reduced_GeV": 2.435e+18,
+  "g_star": 106.75,
+  "M_CHI_GeV": 31755384867546.695,
+  "lambda0": 6.380820230915686e-08,
+  "Gamma_HH_preferred_GeV": 35.285041617773686,
+  "T_reh_preferred_GeV": 5011162889.631627,
+  "N_at_T_preferred": 51.27796022815103,
+  "fixed_point_iterations": 5,
+  "note": "tree-level four-real-component width g_chi^2 m_chi^3/(8 pi) from Omega^{-2}=exp(-2 chi/f); solved self-consistently with lambda0(N)",
+  "superseded_wrong_32pi_point": {
+    "Gamma_HH_GeV": 8.935339833961205,
+    "T_reh_GeV": 2521730900.0826063,
+    "N": 51.050420523798216,
+    "reason": "used -g_chi chi |DH|^2 instead of -2 g_chi chi |DH|^2 (missing factor 2 in exp(-2 chi/f))"
+  },
+  "old_one_pass": {
+    "Gamma_HH_GeV": 37.8258,
+    "T_reh_GeV": 5188448261.437802,
+    "N": 51.28948,
+    "M_CHI_used_GeV": 32500000000000.0,
+    "superseded": true
+  }
+}

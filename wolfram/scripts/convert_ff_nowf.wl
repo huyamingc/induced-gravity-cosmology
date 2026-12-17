@@ -1,0 +1,26 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+initDiag = InsertFields[CreateTopologies[0, 1 -> 2], {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchiFF_FA", GenericModel -> "SMchiFF_FA"];
+Print["CFF M$FACouplings head=", Head[M$FACouplings], " len=", Length[M$FACouplings]];
+raw = Get["D:/work/papers/llun/wolfram/results/smchi_ff_raw_nowf.wl"];
+items = List @@ raw;
+Print["CFF raw len=", Length[raw], " items=", Length[items]];
+bounds = {188, 5, 32, 32};
+pos = 1;
+Do[
+  subraw = Head[raw] @@ Take[items, {pos, pos + bounds[[kk]] - 1}];
+  pos = pos + bounds[[kk]];
+  subraw = subraw /. M$FACouplings;
+  Print["CFF top ", kk, " n=", Length[subraw], " sumover before=", Count[subraw, _SumOver, Infinity]];
+  subraw = subraw /. SumOver[Index[Colour, _], 3] -> 3;
+  Print["CFF top ", kk, " sumover after=", Count[subraw, _SumOver, Infinity]];
+  conv = FCFAConvert[subraw, IncomingMomenta -> {p}, OutgoingMomenta -> {k1, k2}, LoopMomenta -> {q}, ChangeDimension -> D, Contract -> True, List -> True, DropSumOver -> True, SMP -> True, UndoChiralSplittings -> True];
+  conv = conv /. FCGV[x_] :> Symbol[x] /. {SMP["m_H"] -> mh, SMP["m_Z"] -> mz, SMP["m_W"] -> mw};
+  Print["CFF conv top ", kk, " count=", Length[conv], " leaf=", LeafCount[conv]];
+  Put[conv, "D:/work/papers/llun/wolfram/results/fc_ff_top" <> ToString[kk] <> "_sub.wl"];
+  , {kk, Length[bounds]}];
+Print["CFF DONE"];
+Exit[0];

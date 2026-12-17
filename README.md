@@ -4,6 +4,30 @@ Paper: **Induced-Gravity Cosmology: Inflation, Dark Energy, and Dark Matter from
 
 Target journal: **Eur. Phys. J. C** (Springer Nature `sn-jnl`; SCOAP3 covers the journal, APC = 0).
 
+> **Version status (2026-12-17).** `main.tex` and `main.pdf` are now the
+> **v3 main manuscript** (59 pages). The original manuscript is frozen at
+> [`archive/original_v1/main.tex`](archive/original_v1/main.tex) and
+> [`archive/original_v1/main.pdf`](archive/original_v1/main.pdf), with
+> SHA-256 snapshots in `archive/original_v1/SHA256SUMS.txt`. The pre-promotion
+> v3 copy is in `archive/v3_promotion/`. The old 152-claim provenance and
+> `run_all.py` description below documents the **frozen v1 baseline**, not the
+> active v3 manuscript. The active paper gate is `scripts/v3_verify.py`,
+> `scripts/verify_v3_claims.py` and `scripts/v3_regression.py`.
+> A detailed Chinese continuation record is in
+> [`SESSION_HANDOFF.md`](SESSION_HANDOFF.md).
+>
+> **Resolved tree-level normalization (2026-12-17 16:00, applied).**
+> Expanding $\Omega^{-2}=e^{-2\chi/f}$ gives
+> $\mathcal L\supset-2g_\chi\chi|DH|^2$ (a factor 2 missed in the earlier
+> $32\pi$ normalization). The manuscript, the v3 gates and the tables now use
+> the corrected self-consistent benchmark
+> $\Gamma_{\chi\to HH}=35.285$ GeV, $T_{\rm reh}=5.011\times10^9$ GeV,
+> $N=51.278$, $g=3.204\times10^{-8}$, $m_\psi=2.342\times10^{10}$ GeV.
+> See [`wolfram/results/tree_normalization_audit_2026_12_17.md`](wolfram/results/tree_normalization_audit_2026_12_17.md)
+> and `scripts/audit_tree_normalization.py` for the derivation and the
+> factor-by-factor check. The old $32\pi$ point is stored in
+> `scripts/chi_to_hh_check.json` as `superseded_wrong_32pi_point`.
+
 In pure induced gravity, a single real scalar $\Phi$ with non-minimal coupling
 $\xi\Phi^2R$ and a $\mathbb{Z}_2$-symmetric potential generates the Planck mass
 and, through the same VEV, inflation, dark matter, and a frozen dark-energy
@@ -12,37 +36,50 @@ $N=\ln(a_{\rm end}/a_*)$ convention; the dark-matter fermion $\psi$ is stable
 and matched on the **light branch**; the late-time dark-energy sector predicts
 $w_0=-1$ and is therefore exposed to DESI DR2.
 
-**Last full verification** (author machine, Python 3.13 / numpy 2.4 /
-scipy 1.18 / matplotlib 3.11): `scripts/run_all.py` exit 0;
-`verify_numerics` 144/0; `consistency_checks` 93/0; `audit_readme_numbers`
-0 fail; `audit_tex_numbers` FLAG=0; `audit_provenance` 0 untraced; compiled
-PDF 55 pages, title page on page 1.
+**Last active verification** (author machine, Python 3.13): `v3_verify.py`
+exit 0; `verify_v3_claims.py` 14 claims / 0 failures; `v3_regression.py`
+exit 0; `audit_repository_layout.py` 19 checks / 0 failures; `pdflatex main.tex`
+twice exit 0; active PDF **59 pages** (no overfull boxes and no undefined
+references in the final build). The old v1 baseline audits (152 claims, 93
+consistency checks) remain historical records for `archive/original_v1/`,
+not a certification of the current v3 main.
 
 ## Project map (roles → files)
 
 | Role | File |
 |---|---|
-| ORCH | `scripts/run_all.py` |
+| ORCH (v3) | `scripts/v3_verify.py`, `scripts/verify_v3_claims.py`, `scripts/v3_regression.py` |
+| ORCH (frozen v1 baseline) | `scripts/run_all.py` |
 | LIB | `scripts/cosmo_model.py`, `scripts/derive_from_action.py`, `scripts/order_estimates.py` |
 | COMPUTE (PAPER) | `scripts/lock_n_convention.py`, `scripts/background_and_reheating.py`, `scripts/psi_*.py`, `scripts/dm_gap_closure_test.py`, `scripts/treh_error_band.py`, `scripts/residual_quintessence.py` |
 | PLOT | `scripts/fig1_einstein_potential.py`, `scripts/fig2_ns_r.py`, `scripts/fig3_domain_wall.py` |
-| CLAIM | `scripts/verify_numerics.py` |
-| TABLE | `scripts/consistency_checks.py` |
-| STALE | `scripts/audit_tex_numbers.py`, `scripts/audit_provenance.py` |
-| RNUM | `scripts/audit_readme_numbers.py` |
-| PMAP | `scripts/provenance_map.py` |
-| Manuscript | `main.tex` |
+| CLAIM (v3 active) | `scripts/verify_v3_claims.py` (14 active claims) |
+| CLAIM (v1 frozen baseline) | `scripts/verify_numerics.py` (152 old claims) |
+| TABLE (v1 frozen baseline) | `scripts/consistency_checks.py` |
+| STALE (v1 frozen baseline) | `scripts/audit_tex_numbers.py`, `scripts/audit_provenance.py` |
+| RNUM (v1 frozen baseline) | `scripts/audit_readme_numbers.py` |
+| PMAP (v1 frozen baseline) | `scripts/provenance_map.py` |
+| LAYOUT (archive / v3 / wolfram) | `scripts/audit_repository_layout.py` → `scripts/repository_layout_report.json`, `scripts/repository_layout_report.md` |
+| Manuscript (active) | `main.tex` = v3 |
+| Frozen original | `archive/original_v1/main.tex`, `archive/original_v1/main.pdf`, `archive/original_v1/SHA256SUMS.txt` |
+| One-loop Wolfram work area | `wolfram/README.md` (models, scripts, results, logs, archive) |
+| Continuation handoff | `SESSION_HANDOFF.md` |
 
 ## Repository layout
 
 ```text
-main.tex     # the manuscript (EPJC / sn-jnl)
-main.pdf     # compiled output (pdflatex x2)
+main.tex     # active v3 manuscript (EPJC / sn-jnl)
+main.pdf     # compiled active v3 output (pdflatex x2, 59 pages)
+archive/original_v1/              # frozen original v1 main.tex/main.pdf + SHA-256
+archive/v3_promotion/             # pre-promotion v3 source/PDF
+wolfram/                          # FeynRules/FeynArts/FeynCalc one-loop work area
+  models/ scripts/ results/ logs/ setup/ vendor/ archive/
 sn-jnl.cls               # Springer Nature journal class
 sn-mathphys-num.bst      # numbered physics bibliography style
 figures/*.pdf            # figures included by the manuscript
 scripts/*.py             # numerical verification, audits, and figure scripts
-scripts/*.md, *.json     # generated reports (not tracked; rebuilt by run_all.py)
+scripts/*.md, *.json     # v1 generated reports are ignored; selected v3 inputs/outputs are force-tracked
+docs/v3/                   # preserved v3 working documents (history; not submission)
 README.md
 LICENSE                  # MIT for the code; manuscript text (c) the author
 .gitignore
@@ -61,15 +98,18 @@ Figure filenames on disk:
 
 ```powershell
 cd <repository root>
-pdflatex -interaction=nonstopmode main.tex
-pdflatex -interaction=nonstopmode main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
 ```
 
 Dependencies: `sn-jnl.cls`, `sn-mathphys-num.bst`, `figures/*.pdf`.
 The bibliography is inlined as `thebibliography`; **no** bibtex/biber pass is needed.
 
 Expect harmless `hyperref` PDF-bookmark warnings in the `.log`; there are no
-compilation errors, undefined references, or overfull boxes in the current PDF.
+compilation errors, undefined references or overfull boxes in the final v3
+build. The long display equations for the benchmark scales, dark-matter
+matching and Higgs kinetic term were split with `aligned` to remove the
+previous overfull boxes.
 
 ## Document class and format
 
@@ -84,6 +124,15 @@ compilation errors, undefined references, or overfull boxes in the current PDF.
 - AI use: declared in the manuscript Acknowledgements (Springer Nature policy)
 
 ## Numerical scripts
+
+> **Legacy v1 baseline notice.** The 152-claim registry, `run_all.py`,
+> `consistency_checks.py`, `audit_tex_numbers.py`, `audit_readme_numbers.py`,
+> `audit_provenance.py` and the generated provenance block in this README were
+> written for the original manuscript now frozen at `archive/original_v1/`.
+> They are retained as historical reproducibility records and must not be
+> interpreted as the active v3 gate. The active v3 checks are the three
+> `v3_*.py` / `verify_v3_claims.py` commands listed below and in “Main
+> manuscript (v3)”.
 
 Environment (local; do not commit the venv). Python **3.11+** recommended;
 measured on 3.13.
@@ -178,7 +227,7 @@ one to be a registered claim, a checked table cell, a declared external input
 comparison wording, or an entry of its `EXEMPT` table -- otherwise
 `run_all.py` fails.
 
-Coverage: **428 scientific magnitudes** classified, **144 registered claim call sites**, **0 untraced magnitudes** (any untraced value fails `run_all.py`).
+Coverage: **443 scientific magnitudes** classified, **152 registered claim call sites**, **0 untraced magnitudes** (any untraced value fails `run_all.py`).
 
 ## Exemptions
 
@@ -272,7 +321,7 @@ as a `claim(...)` call in `scripts/verify_numerics.py`.  The table below is
 extracted from that file, so it cannot drift from the audit it describes:
 the third column IS the expression the audit evaluates.
 
-- call sites listed below: **144**
+- call sites listed below: **152**
 - of which inside a loop (so one site evaluates several times): **0**
 - entries `verify_numerics.py` reports at run time: see the header of
   `scripts/verification_report.md`
@@ -282,6 +331,7 @@ Symbols appearing in the third column:
 | symbol | resolves to |
 |---|---|
 | `BETA` | `p50['beta_p']` |
+| `C_TAD` | `2.0 * G_DM ** 4 * oe.M_P ** 4 / (16.0 * math.pi ** 2 * XI ** 2)` |
 | `G_EXACT` | `pm['matching']['exact']['g'] if pm else None` |
 | `H0` | `rq['constants']['H0_GeV'] if rq else dfa.H0_GeV_v2()` |
 | `H0C` | `rq['constants']['H0_GeV']` |
@@ -290,9 +340,11 @@ Symbols appearing in the third column:
 | `M_OVER_H_EXACT` | `pm['matching']['exact']['m_over_Hinf'] if pm else None` |
 | `M_PSI` | `dmg['m_star_powerlaw'] * H_INF if dmg else None` |
 | `M_PSI_EXACT` | `pm['matching']['exact']['m_psi_GeV'] if pm else None` |
+| `PHI_MIN` | `C_TAD / (M_CHI ** 2 * oe.M_P ** 2 * (6.0 + 1.0 / XI))` |
 | `PhiV` | `teb['Phi_V_GeV'] if teb else None` |
 | `RHO_DM` | `0.265 * rq['constants']['RHO_C']` |
 | `RHO_END` | `rq['constants']['rho_end']` |
+| `SIGMA_DW` | `4.0 / 3.0 * math.sqrt(lam0 / 2.0) * PHI_V ** 3` |
 | `T50` | `lk.T_reh_for_N_derived(p50, 50.0)` |
 | `T51` | `lk.T_reh_for_N_derived(lk.point(XI, 51.0), 51.0)` |
 | `T56` | `lk.T_reh_for_N_derived(lk.point(XI, 56.0), 56.0)` |
@@ -437,7 +489,7 @@ Symbols appearing in the third column:
 | lambda_fs order (abstract rounding) | abstract / Sec. V | `dmg['free_streaming']['lambda_fs_Mpc']` |
 | m_chi order (decade rounding) | abstract / Secs. II-VIII | `M_CHI if M_CHI else None` |
 
-**VI dark energy** (19 call sites)
+**VI dark energy** (27 call sites)
 
 | manuscript quantity | where | produced by |
 |---|---|---|
@@ -452,6 +504,14 @@ Symbols appearing in the third column:
 | radiative correction delta V_c (chi) | Sec. VI | `M_CHI ** 4 / (16.0 * math.pi ** 2)` |
 | tuning vs V_c (psi end) | Sec. VI | `M_PSI_EXACT ** 4 / (16.0 * math.pi ** 2) / V_C if M_PSI_EXACT else None` |
 | tuning vs V_c (chi end) | Sec. VI | `M_CHI ** 4 / (16.0 * math.pi ** 2) / V_C` |
+| frame factor (6 xi + 1)^2 | Sec. VI one-loop | `(6.0 * XI + 1.0) ** 2` |
+| m_chi (Einstein-frame scalar mass) | Sec. VI one-loop | `M_CHI` |
+| hard tadpole coefficient c = 2 rho_E^psi | Sec. VI one-loop | `C_TAD` |
+| tadpole displacement phi_min | Sec. VI one-loop | `PHI_MIN` |
+| Delta alpha/alpha (scenario ii, tadpole-dominated) | Sec. VI one-loop | `2.0 * PHI_MIN` |
+| tuning vs V_c (chi end, Jordan frame) | Sec. VI one-loop | `(6.0 * XI + 1.0) ** 2 * M_CHI ** 4 / (16.0 * math.pi ** 2) / V_C` |
+| max-bias bounce action S_E | Sec. XII item (Phi=0) | `27.0 * math.pi ** 2 * SIGMA_DW ** 4 / (2.0 * p50['V0'] ** 3)` |
+| Delta w / w at the tadpole minimum | Sec. VI one-loop | `5.4e-10 * PHI_MIN ** 2` |
 | rho_cond(a_reh) bound, low edge | App. D5c | `lo` |
 | rho_cond(a_reh) bound, high edge | App. D5c | `hi` |
 | rho_cond(a_end) = m_chi^2 M_Pl^2 / 2 | App. D5c | `0.5 * M_CHI ** 2 * oe.M_P ** 2` |
@@ -529,30 +589,213 @@ Symbols appearing in the third column:
 | domain-wall suppression e^{-3N} | Sec. II / XII | `math.exp(-3.0 * 50.7)` |
 | orders below DESI 3-sigma | App. D5b | `10.0 ** math.log10(0.001 / (H0C / M_CHI) ** 2)` |
 
-Generated by `scripts/provenance_map.py` from `scripts/verify_numerics.py` -- 144 claim call sites.
+Generated by `scripts/provenance_map.py` from `scripts/verify_numerics.py` -- 152 claim call sites.
 <!-- END PROVENANCE -->
 
 ## Submission packaging
 
-Suggested zip contents for the journal:
+A fresh source archive for the journal is
+`submission/EPJC_v3_source_2026-12-17.zip`. It contains only:
 
 - `main.tex`
+- `main.pdf`
 - `sn-jnl.cls`
 - `sn-mathphys-num.bst`
 - `figures/*.pdf`
 
-The cover letter may note SCOAP3 (EPJC APC = 0). Code and numerical
-reproducibility are provided by this repository (not required inside the
-journal zip). The Declarations content is listed once in "Document class and
-format" above.
+Do not include `README.md`, `SUBMISSION_CHECKLIST.md`, `SESSION_HANDOFF.md`,
+`docs/`, `archive/`, `wolfram/` (including its large debug archive), LaTeX
+intermediates or other repository traces in the journal upload.
+Code and numerical reproducibility are provided by the public repository
+(not required inside the source zip). The cover letter may note SCOAP3
+(EPJC APC = 0). The Declarations content is listed once in "Document class
+and format" above. See `SUBMISSION_CHECKLIST.md` for the preflight list.
 
 ## Git
 
 Remote: <https://github.com/huyamingc/induced-gravity-cosmology> (SSH:
 `git@github.com:huyamingc/induced-gravity-cosmology.git`, branch `main`).
 
-Do not commit: `scripts/.venv/`, `__pycache__/`, LaTeX intermediates, generated
-`scripts/*.md` and `scripts/*.json` (see `.gitignore`). Local-only files such
-as `MAINTENANCE.md` and process notes under `review_workspace/` are ignored and
-are **not** part of the submission. `.gitattributes` pins `* -text` so every
-platform checks out byte-exact files.
+Normally do not commit: `scripts/.venv/`, `__pycache__/`, LaTeX intermediates,
+and automatically generated `scripts/*.md`/`*.json`. The selected v3
+benchmark inputs/outputs and reports (for example `chi_to_hh_check.json`,
+`v3_benchmark.json`, `treh_error_band_v3.json`, `hard_tadpole_v3.json`,
+`repository_layout_report.json`) are intentionally tracked with `git add -f`
+so the v3 gates can be inspected from a clone. Local-only files such as
+`CLAUDE.md` are **not** part of the submission.
+`.gitattributes` pins `* -text` so every platform checks out byte-exact files.
+`archive/` holds the frozen v1 snapshot, v3 promotion snapshot, and the
+pre-tree-factor-4 source; `docs/v3/` holds the preserved v3 working documents;
+`wolfram/` is the local one-loop research area. None is part of the journal
+source zip; all are kept at repository root for traceability.
+
+## Main manuscript (v3; 2026-12-16, tree normalisation corrected 2026-12-17)
+
+`main.tex` is now the **active v3 main manuscript** and `main.pdf` is its
+59-page compiled PDF. The previous `main_v3.tex`/`main_v3.pdf` names were
+promoted to `main.*`; the pre-promotion copies remain in
+`archive/v3_promotion/`. The abstract, front-matter note, body and tables now
+use one leading derivative-Higgs benchmark:
+$N\simeq51.28$, $\lambda_0\simeq6.38\times10^{-8}$, $n_s\simeq0.9625$,
+$r\simeq0.00405$, $H_{\rm inf}\simeq1.60\times10^{13}$ GeV,
+$g\simeq3.20\times10^{-8}$, $m_\psi\simeq2.34\times10^{10}$ GeV and
+$m_\psi/H_{\rm inf}\simeq1.46\times10^{-3}$ (with $H_{\rm inf}$ at $N=51.28$).
+The earlier anomaly-channel values are quoted only where that subdominant
+channel is itself discussed. Other $N$ rows of Table 1 are a sensitivity scan,
+not a second benchmark. The $T_{\rm reh}$ window in Table 2 is now anchored at
+the same benchmark and generated by `scripts/treh_error_band_v3.py`; the old
+factor-1.48 transition-only table has been retired. The NLO caveats are
+summarized in Sec. IV and the Sudakov/EFT-scheme details are in the appendix
+"One-loop electroweak status". `scripts/audit_hard_tadpole_v3.py` records an
+arithmetic recheck of the updated tadpole and Ricci-displacement numbers, and
+the `HuCompanion` citation has been removed.
+
+### V3 files and roles
+
+| Role | File |
+|---|---|
+| active v3 manuscript | `main.tex` |
+| active v3 compiled PDF | `main.pdf` (59 pages) |
+| frozen v1 original | `archive/original_v1/main.tex`, `archive/original_v1/main.pdf`, `archive/original_v1/SHA256SUMS.txt` |
+| v3 headline arithmetic check | `scripts/v3_verify.py` → `scripts/v3_benchmark.json`, `scripts/v3_verification_report.md` |
+| v3 active-claims registry | `scripts/verify_v3_claims.py` → `scripts/v3_claims_report.json`, `scripts/v3_claims_report.md` (14 claims, 0 failures) |
+| v3 regression gate | `scripts/v3_regression.py` → `scripts/v3_regression_report.md` |
+| Higgs-channel width/rematch inputs | `scripts/chi_to_hh_check.py`, `scripts/rematch_after_higgs.py` (and their `.json` outputs in `scripts/`) |
+| Benchmark-anchored $T_{\rm reh}$ window (Table 2) | `scripts/treh_error_band_v3.py` → `scripts/treh_error_band_v3.json`, `scripts/treh_error_band_v3.md` |
+| Hard-tadpole / Ricci-displacement arithmetic recheck | `scripts/audit_hard_tadpole_v3.py` → `scripts/hard_tadpole_v3.json` |
+| Linear preheating checks | `scripts/floquet_higgs_check.py`, `scripts/floquet_expanding_higgs.py` |
+| Preserved v3 working documents (index: `docs/README.md`) | `docs/v3/revision_derivations_2026-12-16.md`, `docs/v3/v2_closure_status.md`, `docs/v3/revised_benchmark_v3.md`, `docs/v3/main_manual_check_2026-12-16.md` |
+| Preserved v3 finalisation / remaining plans | `docs/v3/v3_finalization_plan.md`, `docs/v3/v3_remaining_plan.md`, `docs/v3/v3_vs_main_comparison.md` |
+| Preserved roadmap for remaining science projects | `docs/v3/remaining_physics_roadmap.md` |
+| One-loop Wolfram/FeynRules/FeynArts/FeynCalc work area | `wolfram/README.md`, `wolfram/wolfram_install_status.md`, `wolfram/results/chi_to_hh_one_loop_status.json` |
+| Wolfram scripts / models / results / logs | `wolfram/scripts/`, `wolfram/models/`, `wolfram/results/`, `wolfram/logs/` |
+| Invalid partial-derivative branch | `wolfram/archive/partial_derivative_invalid/` |
+| Pre-tree-factor-4 source snapshot | `archive/v3_before_tree_factor4/main.tex` |
+
+The v3 headline (provisional, leading tree-level result) is
+$N\simeq51.28$, $n_s\simeq0.9625$, $r\simeq0.00405$,
+$\lambda_0\simeq6.38\times10^{-8}$, $H_{\rm inf}\simeq1.60\times10^{13}\,$GeV,
+$\Gamma_{\chi\to HH}\simeq35.3\,$GeV, $T_{\rm reh}\simeq5.01\times10^9\,$GeV,
+$g\simeq3.20\times10^{-8}$, $m_\psi\simeq2.34\times10^{10}\,$GeV.
+
+**Tree-level normalization (2026-12-17; corrected 16:00).** The exact
+conformal factor gives $\Omega^{-2}=e^{-2\chi/f}=1-2\chi/f+\cdots$ with
+$f=\MP\sqrt{6+1/\xi}$, so the interaction is
+$-2g_\chi\chi|DH|^2$ (not $-g_\chi\chi|DH|^2$). For one real component
+the vertex is $2i g_\chi p_1\!\cdot p_2$ and the on-shell amplitude is
+$g_\chi(m_\chi^2-2m_\phi^2)$. With the $1/2$ identical-particle factor,
+the four real doublet components give
+$\Gamma_{\chi\to HH}=g_\chi^2m_\chi^3/(8\pi)$ (not $32\pi$).
+FeynRules `ComputeWidths` with the operator coefficient $2g_\chi$ agrees.
+The earlier $32\pi$ branch is retained in
+`scripts/chi_to_hh_check.json` as `superseded_wrong_32pi_point`.
+
+### V3 claim → source map
+
+| v3 quantity | value | producing source |
+|---|---:|---|
+| leading $\Gamma_{\chi\to HH}$ | 35.285 GeV | `scripts/chi_to_hh_check.py` (`Gamma_HH_preferred_GeV`; formula from $\Omega^{-2}=e^{-2\chi/f}$) |
+| $T_{\rm reh}$ | $5.011\times10^9$ GeV | same script, `T_reh_preferred_GeV` |
+| $N$ | 51.278 | same script, interpolation of `scripts/treh_error_band.json` |
+| $n_s$, $r$ | .96251, .004051 | `scripts/v3_verify.py` interpolation of the same table |
+| $\lambda_0$, $H_{\rm inf}$ | $6.3808\times10^{-8}$, $1.5996\times10^{13}$ GeV | `scripts/v3_verify.py` interpolation of the same table |
+| $V_0$, $m_\chi$, $U^{1/4}$ | $4.5516\times10^{63}$ GeV$^4$, $3.1755\times10^{13}$ GeV, $8.2137\times10^{15}$ GeV | `scripts/v3_verify.py` from the action formulas |
+| $g$, $m_\psi$, $m_\psi/H_{\rm inf}$ | $3.2045\times10^{-8}$, $2.3420\times10^{10}$ GeV, $1.4641\times10^{-3}$ | `scripts/rematch_after_higgs.py` → `scripts/rematch_after_higgs.json`; ratio with benchmark $H_{\rm inf}$ in `scripts/v3_verify.py` |
+| $T_{\rm reh}$ window and its anchor | $T=5.011\times10^9$ GeV row; $g\propto T_{\rm reh}^{-1/2}$ | `scripts/treh_error_band_v3.py` → `scripts/treh_error_band_v3.json` |
+| isocurvature energy fraction | $6.040\times10^{-14}$ | `scripts/v3_verify.py` leading stochastic-spectator estimate |
+| Minkowski Floquet band | $\kappa\simeq0.4$–$0.7$, $\mu\simeq0.13$–$0.22\,m_\chi$ | `scripts/floquet_higgs_check.py` |
+| actual-background window ratios | 0.57–1.25 over 4.5 e-folds, no monotonic growth | `scripts/floquet_expanding_higgs.py` |
+
+`scripts/v3_benchmark.json` stores the computed headline values;
+`scripts/v3_verification_report.md` is the readable output. The estimates not
+above remain in the preserved derivation log (`docs/v3/revision_derivations_2026-12-16.md`).
+
+### Reproducing the v3 headline
+
+```powershell
+python scripts\chi_to_hh_check.py
+python scripts\rematch_after_higgs.py
+python scripts\v3_verify.py
+python scripts\verify_v3_claims.py
+python scripts\v3_regression.py
+python scripts\audit_repository_layout.py
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+pdflatex -interaction=nonstopmode -halt-on-error main.tex
+```
+
+`v3_verify.py` recomputes the headline from the saved
+`scripts/treh_error_band.json` and `scripts/rematch_after_higgs.json` and
+asserts that the v3 abstract quotes it. `verify_v3_claims.py` checks the
+14 active v3 headline/derived claims against the source artefacts, with
+rounding-level tolerances. `v3_regression.py` additionally
+recomputes the fixed-point and rematch residuals, checks the Table 1 new row,
+and rejects superseded one-pass values. Both pass.
+
+### What is *not* certified
+
+- `run_all.py`/the 152 registered claims and the other submission audits were
+  written for the **frozen original** now at `archive/original_v1/main.tex`;
+  they are not the active v3 certification gate.
+- The v3 numbers use the leading four-real-component $\chi\to HH$ width and a
+  rematch of the saved exact-homogeneous spectrum. The $\mathcal O(g^2)$
+  gauge/thermal width, a fresh mode integration, and the 3D preheating/lattice
+  calculation remain open.
+- A one-loop check was started on 2026-12-17. An earlier intermediate model
+  used ordinary rather than covariant derivatives in the dimension-five
+  operator, so its gauge-dependent amplitudes (including the formerly quoted
+  provisional numbers) are invalid and archived under
+  `wolfram/archive/partial_derivative_invalid/`. The corrected covariant
+  simplified model (`L_SM - g_chi chi |DH|^2`) has 13 topology blocks / 208
+  particle-level diagrams and 41 one-loop 1PI vertex diagrams in Feynman
+  gauge. The full conformal-factor theory also has induced chi-fermion
+  couplings; a trial model adding the linear (1-g_chi chi) Yukawa factor has
+  505 particle-level diagrams and 257 noWF (1PI-candidate) diagrams. After
+  correcting an evaluation-order bug, the 216 extra fermionic diagrams
+  contribute only at the ~1e-12 relative level to the 2Re correction.
+  No gauge-invariant on-shell NLO width has been closed. A pure-EFT hybrid
+  scheme (MSbar g_chi and chi-ff coefficient, on-shell external fields,
+  mu0=m_chi with g_chi(mu0) as input) is written in
+  `wolfram/results/eft_scheme_rg_2026_12_17.md`, with the dimension-5 UV
+  matching dependence kept explicit. Details and caveats are also in
+  `wolfram/results/nlo_rg_scheme_progress_2026_12_17.md`,
+  `wolfram/wolfram_install_status.md` and
+  `wolfram/results/chi_to_hh_one_loop_status.json`. No NLO value has been
+  propagated to the headline.
+- The 14 active v3 headline/derived claims are registered in
+  `verify_v3_claims.py`; the old 152-claim baseline table is not replaced.
+  The previous mixing of two benchmarks has been removed: the body and both
+  numerical tables now use the $N\simeq51.28$ derivative-Higgs benchmark.
+  The 14-claim registry remains headline-level; the detailed new numbers are
+  covered by `treh_error_band_v3.json` and `hard_tadpole_v3.json` plus the
+  source scripts. A separate automated table-cell audit for the v3
+  sensitivity/window tables has not been built beyond the existing v3 gates.
+- $V_c$'s $10^{110}$ hierarchy, the Jordan-frame cutoff, full UV cosmology and
+  3D non-perturbative reheating remain open.
+
+### One-loop / NLO work-area reading guide (2026-12-17)
+
+`wolfram/` is a local research area (not part of the journal source zip).
+The following files are the authoritative current record; all other files in
+that tree are raw inputs, intermediate reductions or archived invalid
+branches.
+
+| Topic | Result / entry point |
+|---|---|
+| Tree-level normalization correction (factor 2, $8\pi$) | `wolfram/results/tree_normalization_audit_2026_12_17.md`, `scripts/audit_tree_normalization.py`, `scripts/tree_normalization_recheck.json` |
+| Feynman-gauge 41-diagram 1PI partial amplitude and μ scan | `wolfram/results/unclosed_consistency_audit.md`, `wolfram/results/unclosed_followup_2026_12_17.md`, `wolfram/results/unclosed_followup_2_2026_12_17.md` |
+| Sudakov double-log discovery and m-scan | `wolfram/results/sudakov_mscan_audit_2026_12_17.md` |
+| Inclusive eikonal cancellation check | `wolfram/results/inclusive_sudakov_argument_2026_12_17.md`, `scripts/inclusive_eikonal_sum.py` |
+| Single-log RG bookkeeping / H self-energy | `scripts/single_log_rg_check.py` → `scripts/single_log_rg_check.json` |
+| EFT scheme + RG + UV-matching limitation | `wolfram/results/eft_scheme_rg_2026_12_17.md` |
+| Full NLO status/progress log | `wolfram/results/nlo_rg_scheme_progress_2026_12_17.md`, `wolfram/wolfram_install_status.md` |
+| Trial χff FeynRules model and 257-diagram evaluation | `wolfram/models/chiSM_ff.fr`, `wolfram/scripts/build_chimodel_ff.py`, `wolfram/scripts/eval_ff_nowf.wl`, `scripts/eval_ff_nowf_summary.py` |
+| First Rξ attempt (ξ=2, 41 diagrams) | `scripts/xi_gauge_compare.py` → `scripts/xi_gauge_compare.json`, `wolfram/logs/eval_xi2_41.log` |
+| Machine-readable status | `wolfram/results/chi_to_hh_one_loop_status.json` |
+
+**Current scientific status:** the corrected tree-level benchmark is the only
+headline-level NLO-adjacent result. NLO is not closed: there is no
+gauge-invariant on-shell width, no general-Rξ/LSZ verification, and the
+dimension-5 finite matching constant requires a UV completion. The extensive
+`wolfram/archive/` tree (including ~470 MB of debug output), `docs/v3/`,
+`archive/`, and `SESSION_HANDOFF.md` are repository traces and must not be
+included in the journal source zip.

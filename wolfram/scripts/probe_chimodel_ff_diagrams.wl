@@ -1,0 +1,17 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+Print["FFD models files exist=", FileExistsQ[FileNameJoin[{$FeynArtsDirectory, "Models", "SMchiFF_FA.mod"}]], " ", FileExistsQ[FileNameJoin[{$FeynArtsDirectory, "Models", "SMchiFF_FA.gen"}]]];
+top0 = CreateTopologies[0, 1 -> 2];
+d0 = InsertFields[top0, {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchiFF_FA", GenericModel -> "SMchiFF_FA"];
+Print["FFD tree diagrams=", Length[d0]];
+top1 = CreateTopologies[1, 1 -> 2];
+d1 = InsertFields[top1, {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchiFF_FA", GenericModel -> "SMchiFF_FA"];
+Print["FFD full one-loop diagrams=", Length[d1]];
+top1nw = CreateTopologies[1, 1 -> 2, ExcludeTopologies -> {WFCorrections}];
+dnw = InsertFields[top1nw, {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchiFF_FA", GenericModel -> "SMchiFF_FA"];
+Print["FFD noWF diagrams=", Length[dnw]];
+Print["FFD DONE"];
+Exit[0];

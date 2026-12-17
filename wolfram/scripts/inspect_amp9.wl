@@ -1,0 +1,13 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+red = Get["D:/work/papers/llun/wolfram/results/fc_lo_11_pave_raw.wl"];
+kin = {Pair[Momentum[k1, D], Momentum[k1, D]] -> mh^2, Pair[Momentum[k2, D], Momentum[k2, D]] -> mh^2, Pair[Momentum[k1, D], Momentum[k2, D]] -> (mc^2 - 2*mh^2)/2};
+Print["IA9 raw=", InputForm[red[[9]]]];
+Print["IA9 kin=", InputForm[red[[9]] /. kin]];
+Print["IA9 eps=", InputForm[(red[[9]] /. kin) /. D -> 4 - 2*eps]];
+Print["IA10 kin=", InputForm[red[[10]] /. kin]];
+Print["IA11 kin=", InputForm[red[[11]] /. kin]];
+Exit[0];

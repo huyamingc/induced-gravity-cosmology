@@ -1,0 +1,82 @@
+
+$FAVerbose::shdw: Symbol $FAVerbose appears in multiple contexts {FeynArts`, Global`}; definitions in context FeynArts` may shadow or be shadowed by other definitions.
+
+loading generic model file C:\Users\64687\AppData\Roaming\WolframEngine\Applications\FeynCalc\FeynArts\Models\SMchi_FA.gen
+> $GenericMixing is OFF
+generic model {SMchi_FA} initialized
+
+loading classes model file C:\Users\64687\AppData\Roaming\WolframEngine\Applications\FeynCalc\FeynArts\Models\SMchi_FA.mod
+> 44 particles (incl. antiparticles) in 17 classes
+> $CounterTerms are ON
+> 130 vertices
+classes model {SMchi_FA} initialized
+
+inserting at level(s) {Particles}
+> Top. 1: 1 Particles insertion
+in total: 1 Particles insertion
+
+FCFAConvert::sumOverWarn: You are omitting SumOver objects that may represent a nontrivial summation. This may lead to a loss of overall factors multiplying some of your diagrams. Please make sure that this is really what you want.
+FMX conv n=31 leaf=2750
+FMX i=1 dirac leaf=3
+FMX i=1 tid leaf=3 sec=0.1
+FMX i=2 dirac leaf=1
+FMX i=2 tid leaf=1 sec=0.
+FMX i=3 dirac leaf=1
+FMX i=3 tid leaf=1 sec=0.
+FMX i=4 dirac leaf=3
+FMX i=4 tid leaf=3 sec=0.1
+FMX i=5 dirac leaf=1
+FMX i=5 tid leaf=1 sec=0.
+FMX i=6 dirac leaf=1
+FMX i=6 tid leaf=1 sec=0.
+FMX i=7 dirac leaf=1
+FMX i=7 tid leaf=1 sec=0.
+FMX i=8 dirac leaf=1
+FMX i=8 tid leaf=1 sec=0.
+FMX i=9 dirac leaf=3
+FMX i=9 tid leaf=3 sec=0.1
+FMX i=10 dirac leaf=3
+FMX i=10 tid leaf=3 sec=0.1
+FMX i=11 dirac leaf=1
+FMX i=11 tid leaf=1 sec=0.
+FMX i=12 dirac leaf=1
+FMX i=12 tid leaf=1 sec=0.
+FMX i=13 dirac leaf=3
+FMX i=13 tid leaf=3 sec=0.1
+FMX i=14 dirac leaf=1
+FMX i=14 tid leaf=1 sec=0.
+FMX i=15 dirac leaf=1
+FMX i=15 tid leaf=1 sec=0.
+FMX i=16 dirac leaf=1
+FMX i=16 tid leaf=1 sec=0.
+FMX i=17 dirac leaf=1
+FMX i=17 tid leaf=1 sec=0.
+FMX i=18 dirac leaf=3
+FMX i=18 tid leaf=3 sec=0.1
+FMX i=19 dirac leaf=3
+FMX i=19 tid leaf=3 sec=0.1
+FMX i=20 dirac leaf=1
+FMX i=20 tid leaf=1 sec=0.
+FMX i=21 dirac leaf=1
+FMX i=21 tid leaf=1 sec=0.
+FMX i=22 dirac leaf=3
+FMX i=22 tid leaf=3 sec=0.1
+FMX i=23 dirac leaf=1
+FMX i=23 tid leaf=1 sec=0.
+FMX i=24 dirac leaf=1
+FMX i=24 tid leaf=1 sec=0.
+FMX i=25 dirac leaf=1
+FMX i=25 tid leaf=1 sec=0.
+FMX i=26 dirac leaf=1
+FMX i=26 tid leaf=1 sec=0.
+FMX i=27 dirac leaf=3
+FMX i=27 tid leaf=3 sec=0.
+FMX i=28 dirac leaf=30
+FMX i=28 tid leaf=30 sec=0.1
+FMX i=29 dirac leaf=30
+FMX i=29 tid leaf=30 sec=0.1
+FMX i=30 dirac leaf=51
+FMX i=30 tid leaf=58 sec=0.2
+FMX i=31 dirac leaf=51
+FMX i=31 tid leaf=58 sec=0.2
+FMX DONE

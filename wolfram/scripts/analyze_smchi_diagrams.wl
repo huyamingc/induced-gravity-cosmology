@@ -1,0 +1,24 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+Print["DIAG begin"];
+top1 = CreateTopologies[1, 1 -> 2];
+diags1 = InsertFields[top1, {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchi_FA", GenericModel -> "SMchi_FA"];
+Print["DIAG count=", Length[diags1]];
+Put[diags1, "D:/work/papers/llun/wolfram/results/smchi_diags1.wl"];
+Print["DIAG saved wl"];
+str = OpenWrite["D:/work/papers/llun/wolfram/results/smchi_diags1.input.txt"];
+WriteString[str, InputForm[diags1]];
+Close[str];
+Print["DIAG saved input txt"];
+Do[
+  Print["DIAG diagram ", i, ": ", InputForm[diags1[[i]]]];
+  , {i, Length[diags1]}];
+Print["DIAG FeynAmp raw:"];
+fa1 = CreateFeynAmp[diags1, PreFactor -> 1, Truncated -> True];
+Print[InputForm[fa1]];
+Put[fa1, "D:/work/papers/llun/wolfram/results/smchi_diags1_feynamp.wl"];
+Print["DIAG DONE"];
+Exit[0];

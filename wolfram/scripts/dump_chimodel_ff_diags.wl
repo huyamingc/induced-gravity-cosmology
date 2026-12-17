@@ -1,0 +1,17 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Unprotect[Commutator, Discard, MatrixSymbol];
+Get["FeynCalc`"];
+$FAVerbose = 0;
+top1 = CreateTopologies[1, 1 -> 2];
+d1 = InsertFields[top1, {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchiFF_FA", GenericModel -> "SMchiFF_FA"];
+str = OpenWrite["D:/work/papers/llun/wolfram/results/smchi_ff_diags1.input.txt"];
+WriteString[str, InputForm[d1]];
+Close[str];
+Print["FFDUMP wrote; toplevel=", Length[d1]];
+dnw = InsertFields[CreateTopologies[1, 1 -> 2, ExcludeTopologies -> {WFCorrections}], {S[100]} -> {S[1], S[1]}, InsertionLevel -> {Particles}, Model -> "SMchiFF_FA", GenericModel -> "SMchiFF_FA"];
+str2 = OpenWrite["D:/work/papers/llun/wolfram/results/smchi_ff_diags1_nowf.input.txt"];
+WriteString[str2, InputForm[dnw]];
+Close[str2];
+Print["FFDUMP wrote noWF; toplevel=", Length[dnw]];
+Exit[0];

@@ -618,6 +618,45 @@ def main():
                     if M_PSI_EXACT else None, 0.5)
         claim_order(S, "tuning vs V_c (chi end)", "Sec. VI", 1.0e98,
                     M_CHI ** 4 / (16.0 * math.pi ** 2) / V_C, 0.5)
+        # --- one-loop frame factor + hard tadpole + no-bounce closure
+        #     (Sec. VI one-loop subsection; derivations in the companion
+        #     publication and InducedGravity_ZPenergy_SpacetimeBubbles/) ---
+        PHI_V = dfa.Phi0(XI)
+        SIGMA_DW = (4.0 / 3.0) * math.sqrt(lam0 / 2.0) * PHI_V ** 3
+        G_DM = 1.5e-7                   # the printed abundance-matched coupling
+        C_TAD = (2.0 * G_DM ** 4 * oe.M_P ** 4
+                 / (16.0 * math.pi ** 2 * XI ** 2))
+        PHI_MIN = C_TAD / (M_CHI ** 2 * oe.M_P ** 2 * (6.0 + 1.0 / XI))
+        claim(S, "frame factor (6 xi + 1)^2", "Sec. VI one-loop", 4.6e3,
+              (6.0 * XI + 1.0) ** 2, 5e-2, kind="rounding")
+        claim(S, "m_chi (Einstein-frame scalar mass)", "Sec. VI one-loop",
+              3.3e13, M_CHI, 5e-2, kind="rounding",
+              note="printed as m_Phi / sqrt(6 xi + 1); the Jordan-frame value "
+                   "2.7e14 is the registered m_Phi claim")
+        claim(S, "hard tadpole coefficient c = 2 rho_E^psi",
+              "Sec. VI one-loop", 1.8e42, C_TAD, 5e-2, kind="route",
+              note="route: computed from the printed g = 1.5e-7; the "
+                   "exact-background matching gives m_psi = 1.0837e11 "
+                   "(g = 1.4828e-7), 4.8% lower in c -- the residual is the "
+                   "2-3 sig-fig rounding of the printed coupling")
+        claim(S, "tadpole displacement phi_min", "Sec. VI one-loop", 4.8e-23,
+              PHI_MIN, 5e-2, kind="route",
+              note="same g-rounding route as the tadpole coefficient")
+        claim(S, "Delta alpha/alpha (scenario ii, tadpole-dominated)",
+              "Sec. VI one-loop", 9.6e-23, 2.0 * PHI_MIN, 5e-2, kind="route")
+        claim_order(S, "tuning vs V_c (chi end, Jordan frame)",
+                    "Sec. VI one-loop", 1.0e102,
+                    (6.0 * XI + 1.0) ** 2 * M_CHI ** 4
+                    / (16.0 * math.pi ** 2) / V_C, 0.5)
+        claim_order(S, "max-bias bounce action S_E", "Sec. XII item (Phi=0)",
+                    1.0e11,
+                    27.0 * math.pi ** 2 * SIGMA_DW ** 4
+                    / (2.0 * p50["V0"] ** 3), 0.5,
+                    note="thin-wall S_E at eps = V_0; the Z2 bias eps vanishes "
+                         "identically, so this bounds any conceivable bias")
+        claim_order(S, "Delta w / w at the tadpole minimum",
+                    "Sec. VI one-loop", 1.0e-54,
+                    5.4e-10 * PHI_MIN ** 2, 0.5)
         lo = RHO_DM * (1.0e-2 / 2.36e-13) ** 3
         hi = RHO_DM * (1.0e15 / 2.36e-13) ** 3
         claim_order(S, "rho_cond(a_reh) bound, low edge", "App. D5c", 5.2e-16,

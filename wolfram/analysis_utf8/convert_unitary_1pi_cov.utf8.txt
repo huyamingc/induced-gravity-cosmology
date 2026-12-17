@@ -1,0 +1,19 @@
+UC C raw len=12 FreeQ Inf=True
+UC C conv count=12 leaf=3263
+UC C explicit leaf counts={90, 104, 296, 284, 284, 62, 143, 131, 125, 113, 125, 113}
+UC C pair denominators=18
+UC D 1=InputForm[Hold[-mh^2 + Pair[Momentum[q, D], Momentum[q, D]]]]
+UC D 2=InputForm[Hold[-mh^2 + Pair[Momentum[-k1 + q, D], Momentum[-k1 + q, D]]]]
+UC D 3=InputForm[Hold[-mh^2 + Pair[Momentum[-k1 - k2 + q, D], Momentum[-k1 - k2 + q, D]]]]
+UC D 4=InputForm[Hold[-Mchi^2 + Pair[Momentum[-k1 + q, D], Momentum[-k1 + q, D]]]]
+UC D 8=InputForm[Hold[mz^2 - Pair[Momentum[q, D], Momentum[q, D]]]]
+UC D 9=InputForm[Hold[mz^2 - Pair[Momentum[-k1 + q, D], Momentum[-k1 + q, D]]]]
+UC D 10=InputForm[Hold[mz^2 - Pair[Momentum[-k1 - k2 + q, D], Momentum[-k1 - k2 + q, D]]]]
+UC D 12=InputForm[Hold[mw^2 - Pair[Momentum[q, D], Momentum[q, D]]]]
+UC D 13=InputForm[Hold[mw^2 - Pair[Momentum[-k1 + q, D], Momentum[-k1 + q, D]]]]
+UC D 14=InputForm[Hold[mw^2 - Pair[Momentum[-k1 - k2 + q, D], Momentum[-k1 - k2 + q, D]]]]
+UC D 15=InputForm[Hold[mz^2 - Pair[Momentum[k1 + q, D], Momentum[k1 + q, D]]]]
+UC D 16=InputForm[Hold[mw^2 - Pair[Momentum[k1 + q, D], Momentum[k1 + q, D]]]]
+UC D 17=InputForm[Hold[mz^2 - Pair[Momentum[k2 + q, D], Momentum[k2 + q, D]]]]
+UC D 18=InputForm[Hold[mw^2 - Pair[Momentum[k2 + q, D], Momentum[k2 + q, D]]]]
+UC DONE

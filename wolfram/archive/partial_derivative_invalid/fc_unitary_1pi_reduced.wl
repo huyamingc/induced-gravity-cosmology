@@ -1,0 +1,958 @@
+{(18*I)*gchi*lam^2*Pi^2*vev^2*B0[Pair[Momentum[k1, D], Momentum[k1, D]], 
+    mh^2, mh^2] + (18*I)*gchi*lam^2*Pi^2*vev^2*
+   B0[Pair[Momentum[k2, D], Momentum[k2, D]], mh^2, mh^2] + 
+  (18*I)*gchi*lam^2*Pi^2*vev^2*C0[Pair[Momentum[k1, D], Momentum[k1, D]], 
+    Pair[Momentum[k2, D], Momentum[k2, D]], 
+    Pair[Momentum[k1, D], Momentum[k1, D]] + 
+     2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+      Momentum[k2, D]], mh^2, mh^2, mh^2]*
+   (2*mh^2 - Pair[Momentum[k1, D], Momentum[k1, D]] - 
+    2*Pair[Momentum[k1, D], Momentum[k2, D]] - Pair[Momentum[k2, D], 
+     Momentum[k2, D]]), 
+ (I/8)*gchi^3*Pi^2*C0[Pair[Momentum[k1, D], Momentum[k1, D]], 
+    Pair[Momentum[k2, D], Momentum[k2, D]], 
+    Pair[Momentum[k1, D], Momentum[k1, D]] + 
+     2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+      Momentum[k2, D]], mh^2, mc^2, mh^2]*(mc^2 - mh^2 - 
+    Pair[Momentum[k1, D], Momentum[k1, D]])*
+   (mc^2 - mh^2 - Pair[Momentum[k2, D], Momentum[k2, D]])*
+   (2*mh^2 - Pair[Momentum[k1, D], Momentum[k1, D]] - 
+    2*Pair[Momentum[k1, D], Momentum[k2, D]] - Pair[Momentum[k2, D], 
+     Momentum[k2, D]]) - 
+  ((I/8)*gchi^3*Pi^2*B0[Pair[Momentum[k1, D], Momentum[k1, D]], mc^2, mh^2]*
+    (mc^2 - mh^2 - Pair[Momentum[k1, D], Momentum[k1, D]])*
+    (2*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+     Pair[Momentum[k1, D], Momentum[k1, D]]^2 - 
+     2*Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]] + (mc^2 - mh^2 + Pair[Momentum[k1, D], 
+        Momentum[k1, D]])*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+     Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]))/Pair[Momentum[k1, D], Momentum[k1, D]] + 
+  ((I/8)*gchi^3*Pi^2*A0[mc^2]*(mc^2*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]] - 
+     mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]] + 2*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]] + 
+     Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + mc^2*Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]] - 
+     mh^2*Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 4*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2))/
+   (Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k2, D], 
+     Momentum[k2, D]]) - 
+  ((I/8)*gchi^3*Pi^2*B0[Pair[Momentum[k2, D], Momentum[k2, D]], mc^2, mh^2]*
+    (mc^2 - mh^2 - Pair[Momentum[k2, D], Momentum[k2, D]])*
+    (2*mh^2*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+     Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 2*Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]] - 
+     Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 
+     Pair[Momentum[k1, D], Momentum[k2, D]]*(mc^2 - mh^2 + 
+       Pair[Momentum[k2, D], Momentum[k2, D]])))/
+   Pair[Momentum[k2, D], Momentum[k2, D]] + 
+  ((I/64)*gchi^3*Pi^2*B0[Pair[Momentum[k1, D], Momentum[k1, D]] + 
+      2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+       Momentum[k2, D]], mh^2, mh^2]*
+    (16*(-1 + D^2)*mc^2*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]^2 - 
+     16*D*(-1 + D^2)*mc^2*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]^2 - 
+     16*(1 - D)*mh^4*Pair[Momentum[k1, D], Momentum[k1, D]]^2 + 
+     16*(1 - D)*D^2*mh^4*Pair[Momentum[k1, D], Momentum[k1, D]]^2 - 
+     32*(-1 + D^2)*mh^4*Pair[Momentum[k1, D], Momentum[k1, D]]^2 + 
+     32*D*(-1 + D^2)*mh^4*Pair[Momentum[k1, D], Momentum[k1, D]]^2 - 
+     8*(1 - D)*(-1 + D^2)*mc^2*Pair[Momentum[k1, D], Momentum[k1, D]]^3 - 
+     16*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]^3 + 
+     8*(1 - D)*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]^3 + 
+     16*D*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]^3 + 
+     8*(1 - D)*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]^4 + 
+     64*(-1 + D^2)*mc^2*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]] - 64*D*(-1 + D^2)*mc^2*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]] - 64*(1 - D)*mh^4*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+     64*(1 - D)*D^2*mh^4*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]] - 128*(-1 + D^2)*mh^4*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]] + 128*D*(-1 + D^2)*mh^4*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+     48*(1 - D)*(-1 + D^2)*mc^2*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]] - 64*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]] + 48*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]] + 64*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]] + 48*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k1, D], 
+       Momentum[k2, D]] + 64*(-1 + D^2)*mc^2*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2 - 64*D*(-1 + D^2)*mc^2*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2 - 
+     64*(1 - D)*mh^4*Pair[Momentum[k1, D], Momentum[k2, D]]^2 + 
+     64*(1 - D)*D^2*mh^4*Pair[Momentum[k1, D], Momentum[k2, D]]^2 - 
+     128*(-1 + D^2)*mh^4*Pair[Momentum[k1, D], Momentum[k2, D]]^2 + 
+     128*D*(-1 + D^2)*mh^4*Pair[Momentum[k1, D], Momentum[k2, D]]^2 - 
+     96*(1 - D)*(-1 + D^2)*mc^2*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2 - 64*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2 + 96*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2 + 64*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2 + 96*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2 - 64*(1 - D)*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^3 + 64*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^3 + 64*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^3 + 32*(-1 + D^2)*mc^2*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 32*D*(-1 + D^2)*mc^2*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]] - 
+     32*(1 - D)*mh^4*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]] + 32*(1 - D)*D^2*mh^4*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 64*(-1 + D^2)*mh^4*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+     64*D*(-1 + D^2)*mh^4*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]] - 24*(1 - D)*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 16*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 8*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 16*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 8*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 64*(-1 + D^2)*mc^2*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]] - 
+     64*D*(-1 + D^2)*mc^2*mh^2*Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]] - 64*(1 - D)*mh^4*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 64*(1 - D)*D^2*mh^4*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]] - 
+     128*(-1 + D^2)*mh^4*Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]] + 128*D*(-1 + D^2)*mh^4*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 96*(1 - D)*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+     32*(1 - D)*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 96*(1 - D)*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 64*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 32*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 64*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 96*(1 - D)*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]] - 128*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 16*(-1 + D^2)*mc^2*mh^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 16*D*(-1 + D^2)*mc^2*mh^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 
+     16*(1 - D)*mh^4*Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 
+     16*(1 - D)*D^2*mh^4*Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 
+     32*(-1 + D^2)*mh^4*Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 
+     32*D*(-1 + D^2)*mh^4*Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 
+     24*(1 - D)*(-1 + D^2)*mc^2*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 16*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 8*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 16*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 24*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 48*(1 - D)*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 64*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 16*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 64*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 144*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 
+     192*(1 - D)*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 8*(1 - D)*(-1 + D^2)*mc^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 + 16*(-1 + D^2)*mh^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 8*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 16*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 40*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 96*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 16*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^4 - 32*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 16*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 32*D*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 8*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) - 64*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 32*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 64*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 32*(1 - D)*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 32*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^3*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) - 32*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 16*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 32*D*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 24*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) - 96*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 48*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 96*D*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 112*(1 - D)*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 128*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) - 32*(-1 + D^2)*mh^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 16*(1 - D)*(-1 + D^2)*mh^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 32*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 48*(1 - D)*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 104*(1 - D)*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 24*(1 - D)*(-1 + D^2)*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) - 16*(1 - D)*D*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 - 8*(1 - D)*D^2*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 - 24*(1 - D)*(2 + D)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 + 16*(1 - D)*(3 + D)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 + 8*(1 - D)*D*(3 + D)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 - 32*(1 - D)*D*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 - 16*(1 - D)*D^2*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 - 48*(1 - D)*(2 + D)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 + 32*(1 - D)*(3 + D)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 + 16*(1 - D)*D*(3 + D)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 - 16*(1 - D)*D*mh^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 - 8*(1 - D)*D^2*mh^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 - 24*(1 - D)*(2 + D)*mh^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 + 16*(1 - D)*(3 + D)*mh^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 + 8*(1 - D)*D*(3 + D)*mh^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 - 16*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^3 - 8*D*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^3 + 8*(2 + D)*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^3 - 16*(-1 + D^2)*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^3 - 8*D*(-1 + D^2)*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^3 + 8*(2 + D)*(-1 + D^2)*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^3 + 2*(-2 - D)*(1 - D)*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^4 + 2*(1 - D)*D*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^4 + (-2 - D)*(1 - D)*D*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^4 + (1 - D)*D^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^4 - 2*(1 - D)*(2 + D)*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^4 - (1 - D)*D*(2 + D)*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^4 + (1 - D)*(2 + D)*(4 + D)*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^4))/((1 - D)*(-1 + D^2)*
+    (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+      2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+       Momentum[k2, D]])^2) - ((I/32)*gchi^3*Pi^2*A0[mh^2]*
+    (4*(1 - D)*D*(-1 + D^2)*mc^2*Pair[Momentum[k1, D], Momentum[k1, D]]^3*
+      Pair[Momentum[k1, D], Momentum[k2, D]] - 4*(1 - D)*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k1, D], 
+       Momentum[k2, D]] + 16*(1 - D)*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2 - 16*(1 - D)*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2 + 16*(1 - D)*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^3 - 16*(1 - D)*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^3 - 8*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 8*(1 - D)*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 8*D^2*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 16*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 8*(1 - D)*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 16*D^2*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 8*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^4*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 4*(1 - D)*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^4*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 8*D^2*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^4*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 32*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+     44*(1 - D)*D*(-1 + D^2)*mc^2*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 32*D^2*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+     64*D*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 20*(1 - D)*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]] - 
+     64*D^2*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 32*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]] - 
+     32*D^2*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]^3*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 32*D*(-1 + D^2)*mc^2*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]] + 64*(1 - D)*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 32*D^2*(-1 + D^2)*mc^2*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]] + 64*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 64*D^2*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]] + 32*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 48*(1 - D)*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 32*D^2*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] + 16*(1 - D)*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 16*(1 - D)*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]] - 64*(1 - D)*D*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]^3*
+      Pair[Momentum[k2, D], Momentum[k2, D]] - 16*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 16*(1 - D)*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 16*D^2*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 32*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 16*(1 - D)*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 32*D^2*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 
+     8*D*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]^3*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 4*(1 - D)*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 8*D^2*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 32*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 
+     44*(1 - D)*D*(-1 + D^2)*mc^2*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 32*D^2*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 
+     64*D*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 20*(1 - D)*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 
+     64*D^2*(-1 + D^2)*mh^2*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 64*(1 - D)*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 
+     16*(1 - D)*D*(-1 + D^2)*mc^2*Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 16*(1 - D)*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 
+     32*D*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 112*(1 - D)*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 + 32*D^2*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2 - 8*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 + 8*(1 - D)*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 + 8*D^2*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 + 16*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 + 8*(1 - D)*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 16*D^2*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 
+     8*D*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 20*(1 - D)*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 + 8*D^2*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 + 4*(1 - D)*D*(-1 + D^2)*mc^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 4*(1 - D)*D*(-1 + D^2)*mh^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 
+     32*D*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 64*(1 - D)*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^3 + 
+     32*D^2*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3 - 
+     8*D*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^4 - 12*(1 - D)*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^4 + 8*D^2*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^4 + 
+     48*D*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 + 24*D^2*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 - 24*D*(2 + D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 + 48*D*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 + 24*D^2*(-1 + D^2)*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 - 24*D*(2 + D)*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2 + 8*(1 - D)*D*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) - 8*(1 - D)*D^3*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^3*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 32*(1 - D)*D*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) - 32*(1 - D)*D^3*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 32*(1 - D)*D*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) - 32*(1 - D)*D^3*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 16*(1 - D)*D*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) - 16*(1 - D)*D^3*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 32*(1 - D)*D*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) - 32*(1 - D)*D^3*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 8*(1 - D)*D*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^3*
+      (2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) - 8*(1 - D)*D^3*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]^3*
+      (2*mh^2 + Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+        Momentum[k2, D]]) + 16*D*(-1 + D^2)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k1, D], 
+       Momentum[k2, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (2*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       4*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+       2*Pair[Momentum[k2, D], Momentum[k2, D]]) - 
+     16*D^2*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(2*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       4*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+       2*Pair[Momentum[k2, D], Momentum[k2, D]]) + 
+     32*D*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(2*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       4*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+       2*Pair[Momentum[k2, D], Momentum[k2, D]]) - 
+     32*D^2*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(2*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       4*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+       2*Pair[Momentum[k2, D], Momentum[k2, D]]) + 
+     16*D*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (2*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       4*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+       2*Pair[Momentum[k2, D], Momentum[k2, D]]) - 
+     16*D^2*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (2*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       4*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+       2*Pair[Momentum[k2, D], Momentum[k2, D]]) + 
+     48*D*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (2*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       4*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+       2*Pair[Momentum[k2, D], Momentum[k2, D]]) - 
+     48*D^2*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*
+      (2*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       4*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+       2*Pair[Momentum[k2, D], Momentum[k2, D]]) + 
+     16*D*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3*
+      (2*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       4*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+       2*Pair[Momentum[k2, D], Momentum[k2, D]]) - 
+     16*D^2*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^3*
+      (2*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+       4*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+       2*Pair[Momentum[k2, D], Momentum[k2, D]]) - 
+     2*(-2 - D)*(1 - D)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2*(12*mh^2 + 
+       7*D*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]])) - 2*(1 - D)*D*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2*(12*mh^2 + 
+       7*D*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]])) - (-2 - D)*(1 - D)*D*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2*(12*mh^2 + 
+       7*D*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]])) - (1 - D)*D^2*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2*(12*mh^2 + 
+       7*D*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]])) + 2*(1 - D)*(2 + D)*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2*(12*mh^2 + 
+       7*D*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]])) + (1 - D)*D*(2 + D)*Pair[Momentum[k1, D], 
+       Momentum[k1, D]]*Pair[Momentum[k2, D], Momentum[k2, D]]*
+      (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2*(12*mh^2 + 
+       7*D*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]])) - (1 - D)*(2 + D)*(4 + D)*
+      Pair[Momentum[k1, D], Momentum[k1, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+        2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+         Momentum[k2, D]])^2*(12*mh^2 + 
+       7*D*(Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]])) - 8*(1 - D)*D*
+      Pair[Momentum[k1, D], Momentum[k1, D]]^2*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) - 
+     4*(1 - D)*D^2*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) - 
+     12*(1 - D)*(2 + D)*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) + 
+     8*(1 - D)*(3 + D)*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) + 
+     4*(1 - D)*D*(3 + D)*Pair[Momentum[k1, D], Momentum[k1, D]]^2*
+      Pair[Momentum[k2, D], Momentum[k2, D]]*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) - 
+     16*(1 - D)*D*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) - 
+     8*(1 - D)*D^2*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) - 
+     24*(1 - D)*(2 + D)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) + 
+     16*(1 - D)*(3 + D)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) + 
+     8*(1 - D)*D*(3 + D)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k1, D], Momentum[k2, D]]*Pair[Momentum[k2, D], 
+       Momentum[k2, D]]*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) - 
+     8*(1 - D)*D*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) - 
+     4*(1 - D)*D^2*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) - 
+     12*(1 - D)*(2 + D)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) + 
+     8*(1 - D)*(3 + D)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]])) + 
+     4*(1 - D)*D*(3 + D)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+      Pair[Momentum[k2, D], Momentum[k2, D]]^2*(-(D*mh^4) + 
+       2*D*(mh^2 - 2*Pair[Momentum[k1, D], Momentum[k1, D]] - 
+         4*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+         2*Pair[Momentum[k2, D], Momentum[k2, D]])*
+        (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+          Momentum[k2, D]]) - mh^2*(-(D*mh^2) + 
+         4*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         4*D*Pair[Momentum[k1, D], Momentum[k1, D]] + 
+         8*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         8*D*Pair[Momentum[k1, D], Momentum[k2, D]] + 
+         4*Pair[Momentum[k2, D], Momentum[k2, D]] + 
+         4*D*Pair[Momentum[k2, D], Momentum[k2, D]]))))/
+   ((1 - D)*D*(-1 + D^2)*Pair[Momentum[k1, D], Momentum[k1, D]]*
+    Pair[Momentum[k2, D], Momentum[k2, D]]*
+    (Pair[Momentum[k1, D], Momentum[k1, D]] + 
+      2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+       Momentum[k2, D]])^2), (3*I)*gchi*lam*Pi^2*A0[mh^2] + 
+  ((3*I)/2)*gchi*lam*Pi^2*B0[Pair[Momentum[k1, D], Momentum[k1, D]] + 
+     2*Pair[Momentum[k1, D], Momentum[k2, D]] + Pair[Momentum[k2, D], 
+      Momentum[k2, D]], mh^2, mh^2]*(2*mh^2 - Pair[Momentum[k1, D], 
+     Momentum[k1, D]] - 2*Pair[Momentum[k1, D], Momentum[k2, D]] - 
+    Pair[Momentum[k2, D], Momentum[k2, D]])}

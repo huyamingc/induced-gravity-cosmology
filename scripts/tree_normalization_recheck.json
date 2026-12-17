@@ -1,0 +1,49 @@
+{
+  "status": "historical audit of the factor-4 fix; the corrected 8 pi branch is now used in main.tex and the v3 gates",
+  "symbolic": {
+    "L_radial_series": "1/2 - x/f",
+    "coefficient_of_x_dh2": "-1/f",
+    "vertex_factor_relative_to_i_gchi_p1dotp2": "2",
+    "conclusion": "true coefficient is -gchi (not -gchi/2) for one real component; amplitude and width are 2x and 4x the current manuscript values"
+  },
+  "current_v3": {
+    "factor": 1,
+    "N": 51.050420523798216,
+    "lambda0": 6.43571490569048e-08,
+    "ns": 0.9623500888601076,
+    "r": 0.00408557540304339,
+    "mchi": 31891689314277.85,
+    "Gamma_GeV": 8.935339833961205,
+    "T_reh_GeV": 2521730900.0826063,
+    "iterations": 7,
+    "rematch": {
+      "m_over_Hinf": 0.0020036355591926984,
+      "g": 4.492670316752629e-08,
+      "m_psi_GeV": 32835579544.049942,
+      "n_over_H3": 2.620074243692195e-06
+    }
+  },
+  "corrected_factor4": {
+    "factor": 4,
+    "N": 51.27796022815103,
+    "lambda0": 6.380820230915686e-08,
+    "ns": 0.9625130102833197,
+    "r": 0.004051197357120613,
+    "mchi": 31755384867546.695,
+    "Gamma_GeV": 35.285041617773686,
+    "T_reh_GeV": 5011162889.631627,
+    "iterations": 6,
+    "rematch": {
+      "m_over_Hinf": 0.001429123504630428,
+      "g": 3.2044653623604e-08,
+      "m_psi_GeV": 23420475993.883453,
+      "n_over_H3": 1.848514181233214e-06
+    }
+  },
+  "fixed_mchi_4x": {
+    "mchi": 31891689314277.85,
+    "Gamma_GeV": 35.74135933584482,
+    "T_reh_GeV": 5043461800.165213
+  },
+  "note": "The corrected factor-4 fixed point is the value now stored in chi_to_hh_check.json as the active benchmark; the old 32-pi point is stored in superseded_wrong_32pi_point.  The proof is the kinetic-term expansion."
+}

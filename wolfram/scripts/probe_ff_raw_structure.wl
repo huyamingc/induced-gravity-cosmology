@@ -1,0 +1,11 @@
+$FeynCalcStartupMessages = False;
+$LoadAddOns = {"FeynArts"};
+Get["FeynCalc`"];
+$FAVerbose = 0;
+raw = Get["D:/work/papers/llun/wolfram/results/smchi_ff_raw_nowf.wl"];
+Print["RAWSTR head=", FullForm[Head[raw]], " len=", Length[raw]];
+items = List @@ raw;
+Print["RAWSTR items len=", Length[items], " head item=", FullForm[Head[items[[1]]]]];
+sub = Head[raw] @@ Take[items, 188];
+Print["RAWSTR sub head=", FullForm[Head[sub]], " len=", Length[sub], " FullFormHead Short=", Short[Head[sub], 10]];
+Exit[0];
