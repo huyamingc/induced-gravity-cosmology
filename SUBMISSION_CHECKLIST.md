@@ -94,7 +94,8 @@
 
 ## 提交前仍需作者确认/执行
 
-- [x] **commit/push 仓库**：已提交为 `dd24282` 并推送到 `origin/main`；
+- [x] **commit/push 仓库**：第一轮为 `dd24282`，物理陈述收紧为 `2b1e6e1`，
+  均已推送到 `origin/main`；
   `main.tex`、PDF、源码 zip、README、派生数审计与数据均已入库。
   未跟踪的 `InducedGravity_ZPenergy_SpacetimeBubbles/` 按约定未提交；
   `wolfram/archive/debug_outputs/` 等本地大文件也未提交。

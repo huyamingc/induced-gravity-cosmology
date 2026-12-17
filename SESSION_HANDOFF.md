@@ -15,7 +15,8 @@
 > 第一轮修复提交为 `dd24282`（已推送 `origin/main`）。这轮又删除了引力子通道
 > 的 \(R^2\) 结构对比、明确 tadpole 系数的 \(\mu\) 依赖、用 \(<10^{-59}\)
 > 的显式预算替换 \(10^{-10}\)、把短 Floquet 扫描写成不能排除共振，
-> 并校正 \(\lambda_{\rm self}\)、anomaly 宽度的归一化/温度口径。详见 README 的
+> 并校正 \(\lambda_{\rm self}\)、anomaly 宽度的归一化/温度口径。本轮提交为
+> `2b1e6e1`（已推送 `origin/main`）。详见 README 的
 > "Prose consistency repair"、`scripts/audit_v3_prose.py` 与
 > `scripts/v3_prose_audit_report.md`。
 > 下列按日期排列的历史记录保留当时状态，具体旧数字以本段和当前 README 为准。
