@@ -1,5 +1,19 @@
 # 新会话续推导交接（2026-12-17）
 
+> **最新状态（2026-12-17 夜间，派生数字与 README 一致性修复）**：
+> 主稿仍为树级 benchmark，但清除了旧基准残留并修正 \(n_s\) 窗口逻辑。
+> 当前 `main.tex` 58 页，SHA-256
+> `3df9486f0f4a2619ac160dae0b5ebd5b2da36c8cb031ae2198878b7b23da5724`；
+> `main.pdf` SHA-256
+> `5c39ccdb26a0a080b88cb8b79a978dc3ec744919baa536fd7ce208d54f30a5bb`；
+> `submission/EPJC_v3_source_2026-12-17.zip` SHA-256
+> `69eacfe8853d4fdf66b6960e7b727821896ee5c6e664d99cc4e98e9c0365893c`。
+> 活跃门控：`v3_verify.py` exit 0、`verify_v3_claims.py` 14/0、
+> `v3_regression.py` exit 0、`audit_v3_prose.py` 39/0、
+> `audit_tex_numbers.py` exit 0、`audit_repository_layout.py` 19/0；
+> `pdflatex` 两遍 exit 0、0 overfull box、0 undefined reference。
+> 下列按日期排列的历史记录保留当时状态，具体旧数字以本段和当前 README 为准。
+
 > **2026-12-17 16:00 已修正**：主稿树级 χ→HH 归一化由
 > `L ⊃ -gχ χ|DH|²` 改为正确的 `L ⊃ -2gχ χ|DH|²`
 > （`Ω^{-2}=e^{-2χ/f}=1-2χ/f+…`，`gχ=1/(M√(6+1/ξ))`），总宽由
@@ -24,9 +38,9 @@
   2. 冻结原始版本，并把 v3 作为当前主体；
   3. 在 README / 审计文件中记录有用路径；
   4. 把必要聊天内容写入本交接文件。
-- **当前主稿**：根目录 `main.tex` / `main.pdf`（v3，59 页），
-  SHA-256 `ffff888c3c4f51921787e99093a0ec034ba56247669ac2c537138386a80c948d`（tex）。
-  当前 PDF 哈希 `b502c9456206f115751413436ade56f6ea952e4c4b20a10a3220ef2461afd1ae`。
+- **当前主稿**：根目录 `main.tex` / `main.pdf`（v3，58 页），
+  SHA-256 `3df9486f0f4a2619ac160dae0b5ebd5b2da36c8cb031ae2198878b7b23da5724`（tex）。
+  当前 PDF 哈希 `5c39ccdb26a0a080b88cb8b79a978dc3ec744919baa536fd7ce208d54f30a5bb`。
   （19:55 按选项 B 加入 hybrid EFT scheme：gχ 与 χff 用 MSbar、外场/质量
   on-shell、μ0=mχ、gχ(μ0) 为输入；RG 方程、UV matching 限制；仍 59 页，
   gates 全过。）
@@ -54,27 +68,30 @@
   未闭合，但按“明确标注限制”的验收口径已结项）。新会话如继续做一圈，请把它当成新任务，不要
   伪称已有完整 NLO 结果。
 
-## 2. 树级结果（当前论文 headline，已修正并验证）
+## 2. 树级结果（当前论文 headline，2026-12-17 夜间核对）
 
-拉氏量中的算符必须是
+拉氏量中的算符是
 \[
- -g_\chi\chi\,|D_\mu H|^2,\qquad g_\chi=\frac{1}{M_{\rm Pl}\sqrt{6+1/\xi}}.
+ -2g_\chi\chi\,|D_\mu H|^2,\qquad g_\chi=\frac{1}{M_{\rm Pl}\sqrt{6+1/\xi}},
 \]
-旧 v3 曾漏掉全同粒子因子 1/2 使用 \(8\pi\)；正确树级总宽（4 个实分量）为
+来自 \(\Omega^{-2}=e^{-2\chi/f}=1-2\chi/f+\cdots\)。正确树级总宽
+（四个实分量，每个带 \(1/2\) 全同粒子因子）为
 \[
  \Gamma_{\chi\to HH}^{\rm tree}
- =\frac{g_\chi^2m_\chi^3}{32\pi}
- =8.935339833961205\ {\rm GeV}.
+ =\frac{g_\chi^2m_\chi^3}{8\pi}
+ =35.285041617773686\ {\rm GeV}.
 \]
-每个实分量振幅是 \(g_\chi(m_\chi^2-2m_H^2)/2\)，不是 \(g_\chi m_\chi^2\)。
-FeynRules `ComputeWidths` 与 FeynArts/FeynCalc 树振幅均已独立确认。当前树级固定点：
+每个实分量的 on-shell 振幅是 \(g_\chi(m_\chi^2-2m_H^2)\)。FeynRules
+`ComputeWidths` 与 FeynArts/FeynCalc 树振幅均已独立确认。当前树级固定点：
 
-- `T_reh=2.5217309000826063e9 GeV`，`N=51.050420523798216`
-- `lambda0=6.43571490569048e-8`，`m_chi=3.189168931427785e13 GeV`
-- `ns=0.9623500888601076`，`r=0.00408557540304339`
-- `H_inf=1.6064716259346793e13 GeV`，`V0=4.590782425919381e63 GeV^4`
-- `g=4.492670316752629e-8`，`m_psi=3.2835579544049942e10 GeV`
-- `m_psi/H_inf=0.0020036355591926984`，isocurvature est. `6.092239168794096e-14`。
+- `T_reh=5.011162889631627e9 GeV`，`N=51.27796022815103`
+- `lambda0=6.380820230915686e-8`，`m_chi=3.1755384867546695e13 GeV`
+- `ns=0.9625146824222156`，`r=0.004050683236583261`
+- `H_inf=1.599540724639136e13 GeV`，`V0=4.5510309541288304e63 GeV^4`
+- `g=3.2044653623604e-8`，`m_psi=2.3420475993883453e10 GeV`
+- `m_psi/H_inf=1.4642000439949552e-3`（基准 \(H_{\rm inf}\)）；
+  `n_psi/H_inf^3=1.987992525405234e-6`（同用基准 \(H_{\rm inf}\)）；
+  isocurvature est. `6.04031e-14`。
 
 这些值在 `scripts/chi_to_hh_check.json`、`scripts/rematch_after_higgs.json`、
 `scripts/v3_benchmark.json`；旧因子四结果只保留在 `superseded_*` 字段。

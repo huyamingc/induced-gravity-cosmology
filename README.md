@@ -5,14 +5,15 @@ Paper: **Induced-Gravity Cosmology: Inflation, Dark Energy, and Dark Matter from
 Target journal: **Eur. Phys. J. C** (Springer Nature `sn-jnl`; SCOAP3 covers the journal, APC = 0).
 
 > **Version status (2026-12-17).** `main.tex` and `main.pdf` are now the
-> **v3 main manuscript** (59 pages). The original manuscript is frozen at
+> **v3 main manuscript** (58 pages). The original manuscript is frozen at
 > [`archive/original_v1/main.tex`](archive/original_v1/main.tex) and
 > [`archive/original_v1/main.pdf`](archive/original_v1/main.pdf), with
 > SHA-256 snapshots in `archive/original_v1/SHA256SUMS.txt`. The pre-promotion
 > v3 copy is in `archive/v3_promotion/`. The old 152-claim provenance and
 > `run_all.py` description below documents the **frozen v1 baseline**, not the
 > active v3 manuscript. The active paper gate is `scripts/v3_verify.py`,
-> `scripts/verify_v3_claims.py` and `scripts/v3_regression.py`.
+> `scripts/verify_v3_claims.py`, `scripts/v3_regression.py`,
+> `scripts/audit_v3_prose.py` and `scripts/audit_repository_layout.py`.
 > A detailed Chinese continuation record is in
 > [`SESSION_HANDOFF.md`](SESSION_HANDOFF.md).
 >
@@ -27,6 +28,12 @@ Target journal: **Eur. Phys. J. C** (Springer Nature `sn-jnl`; SCOAP3 covers the
 > and `scripts/audit_tree_normalization.py` for the derivation and the
 > factor-by-factor check. The old $32\pi$ point is stored in
 > `scripts/chi_to_hh_check.json` as `superseded_wrong_32pi_point`.
+>
+> **Prose consistency repair (2026-12-17):** the active `main.tex` no longer
+> carries values left from the old $T_{\rm reh}=10^9$ GeV or $2.1\times10^8$ GeV
+> benchmarks. The corrected derived quantities are independently checked by
+> `scripts/audit_v3_prose.py`; the active benchmark numbers themselves are
+> unchanged. The active PDF is now 58 pages after the display-equation split.
 
 In pure induced gravity, a single real scalar $\Phi$ with non-minimal coupling
 $\xi\Phi^2R$ and a $\mathbb{Z}_2$-symmetric potential generates the Planck mass
@@ -38,28 +45,33 @@ $w_0=-1$ and is therefore exposed to DESI DR2.
 
 **Last active verification** (author machine, Python 3.13): `v3_verify.py`
 exit 0; `verify_v3_claims.py` 14 claims / 0 failures; `v3_regression.py`
-exit 0; `audit_repository_layout.py` 19 checks / 0 failures; `pdflatex main.tex`
-twice exit 0; active PDF **59 pages** (no overfull boxes and no undefined
-references in the final build). The old v1 baseline audits (152 claims, 93
-consistency checks) remain historical records for `archive/original_v1/`,
-not a certification of the current v3 main.
+exit 0; `audit_v3_prose.py` 39 checks / 0 failures; `audit_tex_numbers.py`
+exit 0; `audit_repository_layout.py` 19 checks / 0 failures;
+`pdflatex main.tex` twice exit 0; active PDF **58 pages** (no overfull boxes
+and no undefined references in the final build). The old v1 baseline audits
+(152 claims, 93 consistency checks) remain historical records for
+`archive/original_v1/`, not a certification of the current v3 main.
 
 ## Project map (roles → files)
 
 | Role | File |
 |---|---|
 | ORCH (v3) | `scripts/v3_verify.py`, `scripts/verify_v3_claims.py`, `scripts/v3_regression.py` |
+| AUDIT (v3 derived prose) | `scripts/audit_v3_prose.py` → `scripts/v3_prose_audit_report.md` |
+| AUDIT (layout) | `scripts/audit_repository_layout.py` → `scripts/repository_layout_report.json`, `scripts/repository_layout_report.md` |
 | ORCH (frozen v1 baseline) | `scripts/run_all.py` |
 | LIB | `scripts/cosmo_model.py`, `scripts/derive_from_action.py`, `scripts/order_estimates.py` |
-| COMPUTE (PAPER) | `scripts/lock_n_convention.py`, `scripts/background_and_reheating.py`, `scripts/psi_*.py`, `scripts/dm_gap_closure_test.py`, `scripts/treh_error_band.py`, `scripts/residual_quintessence.py` |
+| COMPUTE (v3 active) | `scripts/chi_to_hh_check.py`, `scripts/rematch_after_higgs.py`, `scripts/treh_error_band_v3.py`, `scripts/audit_hard_tadpole_v3.py`, `scripts/floquet_higgs_check.py`, `scripts/floquet_expanding_higgs.py` |
+| COMPUTE (shared / v1 lineage) | `scripts/lock_n_convention.py`, `scripts/background_and_reheating.py`, `scripts/psi_*.py`, `scripts/dm_gap_closure_test.py`, `scripts/treh_error_band.py`, `scripts/residual_quintessence.py` |
 | PLOT | `scripts/fig1_einstein_potential.py`, `scripts/fig2_ns_r.py`, `scripts/fig3_domain_wall.py` |
+| PACKAGING | `scripts/make_submission_zip.py` → `submission/EPJC_v3_source_2026-12-17.zip` |
+| Wolfram diagram-count helper | `scripts/count_ff_diagrams.py` |
 | CLAIM (v3 active) | `scripts/verify_v3_claims.py` (14 active claims) |
 | CLAIM (v1 frozen baseline) | `scripts/verify_numerics.py` (152 old claims) |
 | TABLE (v1 frozen baseline) | `scripts/consistency_checks.py` |
 | STALE (v1 frozen baseline) | `scripts/audit_tex_numbers.py`, `scripts/audit_provenance.py` |
 | RNUM (v1 frozen baseline) | `scripts/audit_readme_numbers.py` |
 | PMAP (v1 frozen baseline) | `scripts/provenance_map.py` |
-| LAYOUT (archive / v3 / wolfram) | `scripts/audit_repository_layout.py` → `scripts/repository_layout_report.json`, `scripts/repository_layout_report.md` |
 | Manuscript (active) | `main.tex` = v3 |
 | Frozen original | `archive/original_v1/main.tex`, `archive/original_v1/main.pdf`, `archive/original_v1/SHA256SUMS.txt` |
 | One-loop Wolfram work area | `wolfram/README.md` (models, scripts, results, logs, archive) |
@@ -69,7 +81,7 @@ not a certification of the current v3 main.
 
 ```text
 main.tex     # active v3 manuscript (EPJC / sn-jnl)
-main.pdf     # compiled active v3 output (pdflatex x2, 59 pages)
+main.pdf     # compiled active v3 output (pdflatex x2; page count in status line)
 archive/original_v1/              # frozen original v1 main.tex/main.pdf + SHA-256
 archive/v3_promotion/             # pre-promotion v3 source/PDF
 wolfram/                          # FeynRules/FeynArts/FeynCalc one-loop work area
@@ -79,7 +91,11 @@ sn-mathphys-num.bst      # numbered physics bibliography style
 figures/*.pdf            # figures included by the manuscript
 scripts/*.py             # numerical verification, audits, and figure scripts
 scripts/*.md, *.json     # v1 generated reports are ignored; selected v3 inputs/outputs are force-tracked
+docs/README.md, docs/v1_to_v3_change_review.md, docs/v1_to_v3_unified.diff
 docs/v3/                   # preserved v3 working documents (history; not submission)
+requirements.txt          # pinned Python dependencies for the active scripts
+MAINTENANCE.md            # public maintainer history; excluded from the journal source zip
+SESSION_HANDOFF.md        # continuation record; excluded from the journal source zip
 README.md
 LICENSE                  # MIT for the code; manuscript text (c) the author
 .gitignore
@@ -119,67 +135,48 @@ previous overfull boxes.
 - Independent researcher; affiliation records the city/country of residence
   (Guiyang, Guizhou, China). ORCID: 0009-0003-1406-0485
 - Funding: no funding was received for this study
-- Data availability: numerical artefacts are regenerated by `scripts/run_all.py`
+- Data availability: the active v3 results are regenerated by the commands under
+  "Reproducing the v3 headline"; `scripts/run_all.py` verifies only the archived v1 baseline
 - Code availability: this repository (MIT for code)
 - AI use: declared in the manuscript Acknowledgements (Springer Nature policy)
 
 ## Numerical scripts
 
-> **Legacy v1 baseline notice.** The 152-claim registry, `run_all.py`,
-> `consistency_checks.py`, `audit_tex_numbers.py`, `audit_readme_numbers.py`,
-> `audit_provenance.py` and the generated provenance block in this README were
-> written for the original manuscript now frozen at `archive/original_v1/`.
-> They are retained as historical reproducibility records and must not be
-> interpreted as the active v3 gate. The active v3 checks are the three
-> `v3_*.py` / `verify_v3_claims.py` commands listed below and in “Main
-> manuscript (v3)”.
-
-Environment (local; do not commit the venv). Python **3.11+** recommended;
-measured on 3.13.
+**Active v3 verification.** The active checks are the v3 commands in the
+"Reproducing the v3 headline" subsection below, together with the layout audit
+and the prose-consistency audit `scripts/audit_v3_prose.py`. They are
+summarised in the Project map above. There is no single legacy orchestrator
+for the v3 calculation.
 
 ```powershell
 python -m venv scripts\.venv
-scripts\.venv\Scripts\python.exe -m pip install numpy scipy matplotlib mpmath
+scripts\.venv\Scripts\python.exe -m pip install -r requirements.txt
 $env:PYTHONUNBUFFERED=1
-& scripts\.venv\Scripts\python.exe scripts\run_all.py
 ```
 
-`scripts/run_all.py` is the single entry point. It runs every verification and
-figure script in order and regenerates the reports (`scripts/*.md`, `*.json`)
-and the three figures. Measured end-to-end runtime on the author's machine is
-**20–25 minutes**, of which `psi_abundance_oscillating.py` takes ~5.5 min,
-`dm_gap_closure_test.py` 10–15 min and `psi_mode_oscillating.py` ~4 min (numba
-sequential core); `treh_error_band.py` finishes in under a second. On a Windows
-console, either run through `run_all.py` (it reconfigures the output streams to
-UTF-8) or set `$env:PYTHONIOENCODING='utf-8'` before running a single script.
+`requirements.txt` pins the versions measured on Python 3.13. `numba` is
+optional for correctness: `psi_mode_oscillating.py` falls back to pure Python
+without it, but the quoted speed assumes the compiled core.
 
-**Fast path (audits only).** If `scripts/*.json` artefacts from a previous full
-run are already present, the documentation/table audits finish in well under a
-second:
+> **Legacy v1 baseline notice.** The 152-claim registry, `run_all.py`,
+> `consistency_checks.py`, `audit_readme_numbers.py`, `audit_provenance.py`,
+> and the generated provenance block in this README were written for the
+> original manuscript now frozen at `archive/original_v1/`. They are retained
+> as historical reproducibility records and are **not** the active v3 gate.
+> `run_all.py` runs none of the active v3 scripts and is **not** the entry
+> point for this work. `audit_tex_numbers.py` is a v1-era auditor but still
+> scans the shared active `main.tex`; after the v3 consistency repair it exits
+> zero, and it remains a useful regression check for its legacy patterns.
+> `audit_v3_prose.py` is the active regression gate for the corrected v3
+> derived numbers and prose claims.
 
-```powershell
-$env:PYTHONUNBUFFERED='1'
-& scripts\.venv\Scripts\python.exe scripts\verify_numerics.py
-& scripts\.venv\Scripts\python.exe scripts\consistency_checks.py
-& scripts\.venv\Scripts\python.exe scripts\audit_tex_numbers.py
-& scripts\.venv\Scripts\python.exe scripts\audit_provenance.py
-& scripts\.venv\Scripts\python.exe scripts\provenance_map.py
-& scripts\.venv\Scripts\python.exe scripts\audit_readme_numbers.py
-```
+### Legacy v1 scripts and their roles (not the v3 gate)
 
-Re-run the full `run_all.py` after any change to the manuscript, to a physics
-script, or to this README. Auditors exit non-zero on failure; `run_all.py`
-propagates that as a non-zero run status.
-
-### Scripts and their roles
-
-Every computational script below solves the stated equations numerically and
-its numbers may be quoted. The paper also prints a block of order-of-magnitude
-claims; those are checked inside `verify_numerics.py` against a decade
-tolerance (convention: "Exact values vs order-of-magnitude claims" below).
-`cosmo_model.py` and `order_estimates.py` are
-libraries: they are imported by other scripts and are not standalone entries in
-`run_all.py`.
+The table below is the historical v1 role list. Its "current paper" and
+"every claim" wording refers to the frozen original, not to the active v3
+manuscript. Shared libraries such as `cosmo_model.py` and
+`order_estimates.py` are imported by active scripts as well as by this old
+pipeline; `run_all.py` is the frozen-v1 orchestrator only.
 
 | Script | Role | Content |
 |---|---|---|
@@ -196,7 +193,7 @@ libraries: they are imported by other scripts and are not standalone entries in
 | `residual_quintessence.py` | exact / cross-check | Two-fluid integration, $\Delta w$ budget |
 | `verify_numerics.py` | audit | Recomputes every quantitative claim printed in the paper from the current scripts |
 | `consistency_checks.py` | audit | Parses Table I and Table 2 from the `.tex`, checks cells against producing scripts, compares independent routes, and verifies figure links in both directions |
-| `audit_tex_numbers.py` | audit | Scans the `.tex` for superseded values and stale wording; the pattern list lives at the top of the script (regression patterns from every round). Survivors must sit in comparison/historical context, and every quote of the `45--56` band must carry the `N_max = 55.6` cap nearby |
+| `audit_tex_numbers.py` | v1-era audit, still scans active `main.tex` | Scans for its historical superseded values and wording. Its former fixed window-cooccurrence rule is obsolete after the 2026-12-17 repair; the active window and derived-number checks are in `audit_v3_prose.py` |
 | `audit_provenance.py` | audit | Reverse sweep of the `.tex` magnitudes; writes `provenance_coverage.json/.md` (mechanism and classification: "Reverse provenance" below) |
 | `audit_readme_numbers.py` | audit | Recomputes the prose numbers in this README from the scripts; a reworded sentence that loses coverage is a failure |
 | `provenance_map.py` | audit / documentation | Parses `verify_numerics.py` and regenerates the Data-provenance block in this README |
@@ -208,7 +205,13 @@ README audit then reads. `audit_provenance.py` also runs after
 `verify_numerics.py`, because it resolves the printed values from the claim
 registrations.
 
-## Forward provenance
+> **Archived v1 provenance.** The forward/reverse/exemption text and the
+> generated block below describe the frozen original in `archive/original_v1/`,
+> not the active v3 manuscript. Their "every number" statements and pass
+> counts must not be read as v3 certification. Active v3 claims are the 14
+> entries in `verify_v3_claims.py` plus `audit_v3_prose.py`.
+
+## Legacy v1 forward provenance
 
 Every number the manuscript quotes from the model is produced by a script in
 `scripts/`, stored as a `.json`/`.md` artefact, and re-checked by
@@ -216,7 +219,7 @@ Every number the manuscript quotes from the model is produced by a script in
 `consistency_checks.py` (every table cell). The generated block at the bottom
 of this file maps each claim to the exact expression the audit evaluates.
 
-## Reverse provenance
+## Legacy v1 reverse provenance
 
 The forward chain cannot see a number that was never registered, so
 `scripts/audit_provenance.py` runs the reverse direction: it extracts every
@@ -229,7 +232,7 @@ comparison wording, or an entry of its `EXEMPT` table -- otherwise
 
 Coverage: **443 scientific magnitudes** classified, **152 registered claim call sites**, **0 untraced magnitudes** (any untraced value fails `run_all.py`).
 
-## Exemptions
+## Legacy v1 exemptions
 
 The `EXEMPT` dictionary in `scripts/audit_provenance.py` is the only door for
 sourceless magnitudes, one reason per entry. Four categories live there:
@@ -241,7 +244,7 @@ parametric estimates the text marks with `~`/`leq` and no closed form
 by the other auditors (`7.46e-8` by `audit_tex_numbers`, the dilution factor
 by `consistency_checks`).
 
-## New-number workflow
+## Legacy v1 new-number workflow
 
 1. Write the number into `main.tex`.
 2. Produce it: a closed form in `order_estimates.py`, or an artefact from the
@@ -252,7 +255,7 @@ by `consistency_checks`).
 4. Run the audits (fast path above) — all must exit 0.
 5. Re-run `provenance_map.py` so the generated block below stays current.
 
-## Known corrections (found by the reverse sweep, not a referee)
+## Legacy v1 known corrections (found by the reverse sweep, not a referee)
 
 - *Numerical errors (2):* App. D quoted an `$m_\chi/H$` floor of `1e50`, which
   overstates the smallest ratio by ~37 decades (real values: `~5e14` at the
@@ -264,36 +267,36 @@ by `consistency_checks`).
   domain-wall `e^{-3N} ~ 1e-65` (real `8.7e-67`), were moved to the decades the
   locked constants actually give.
 
-## Dark-matter convention (paper Sec. V)
+## Dark-matter convention (paper Sec. V; active v3 benchmark)
 
-With the true mode-equation spectrum on the exact homogeneous background — the
-end-of-inflation transition **and** the oscillating-condensate era — abundance
-matching lands on the **light branch**: g ~ 1.5e-7, m_psi ~ 1.1e11 GeV (cold
-dark matter). `psi_mode_oscillating.py` produces this primary value and
-separates its two systematics, the oscillating condensate and the slow-roll
-transition shape; the earlier transition-only calculation
-(`psi_abundance_oscillating.py` / `dm_gap_closure_test.py`) gives the labelled
-baseline g = 1.0e-7, m_psi = 7.5e10 GeV. The heavy branch of the exponential
-closed form overproduces at the model's own $T_{\rm reh}$. The systematics
-chain, validation battery, and remaining (3D lattice) cross-check are in paper
-Sec. V / App. D0 and in the generated claim table below.
+The active benchmark is $T_{\rm reh}=5.011\times10^9$ GeV. Rematching the
+saved exact homogeneous-background mode-equation spectrum at this temperature
+gives $g=3.2045\times10^{-8}$, $m_\psi=2.3420\times10^{10}$ GeV and
+$m_\psi/H_{\rm inf}=1.4641\times10^{-3}$, with the benchmark
+$H_{\rm inf}=1.5995\times10^{13}$ GeV. The light branch at
+$m_\psi\ll H_{\rm inf}$ is the relevant abundance-matched solution; the heavy
+branch overproduces. The matching imposes $\Omega_\psi=0.265$ at the homogeneous
+level. A fresh mode integration on the $N=51.28$ background remains open.
 
-`treh_error_band.py` shows that the matching point is a window, not a number:
-on the light branch $g$ and $m_\psi$ scale as $T_{\rm reh}^{-1/2}$, so a
-factor-100 band in $T_{\rm reh}$ moves them by a factor 10, while it moves n_s by only ~1.1e-3 and r by ~5.5 percent.
-The branch stays cold dark matter across the whole band, and the
-exact-background multiplier 1.48 scales the whole window unchanged. The same
-script verifies the exact relation
-$m_\psi/H_{\rm inf} = (g/\sqrt{\xi})\,(M_{\rm Pl}/H_{\rm inf})$.
+The density is quoted with the benchmark $H_{\rm inf}$:
+$n_\psi/H_{\rm inf}^3=1.99\times10^{-6}$. In the saved-spectrum normalization
+$H_{\rm inf}^{\rm(spec)}=1.6388\times10^{13}$ GeV its direct value is
+$1.85\times10^{-6}$; these are the same physical density. The rematch uses the
+saved-spectrum dilution $5.11\times10^{-92}$. Replacing it by the $N=51.28$
+end density, $5.37\times10^{-92}$, would lower the matched $g$ by about 2.3%.
+This 5% normalization difference is within the stated fresh-background
+systematic; it does not change the headline quoted above.
 
-The $N\leftrightarrow T_{\rm reh}$ matching behind every tabulated $T_{\rm reh}^*$
-uses comoving-entropy conservation across the radiation era
-(`derive_from_action.N_match_derived` with `entropy_matching=True`) together
-with $\rho_{\rm end}=K_{\rm end}+V_{\rm end}$. The independent first-principles
-recomputation in `background_and_reheating.py` agrees with that table to 0.092 percent at N=50 and 0.087 percent at N=55.
-Both routes share the same exact $\lambda_0$
-(`cosmo_model.lambda0_for_As_locked`); what remains is an implementation
-difference, not a difference in approximation level.
+`treh_error_band_v3.py` anchors the window at the active benchmark. On the
+light branch $g$ and $m_\psi$ scale approximately as $T_{\rm reh}^{-1/2}$;
+across a factor-100 band in $T_{\rm reh}$ they move by a factor 10, while
+$n_s$ moves by about $1.1\times10^{-3}$ and $r$ by about 5.5%. That table is a
+scaling propagation anchored at the directly rematched point, not a set of
+independent abundance matches.
+
+The older transition-only solution and the former factor-1.48 multiplier are
+archived v1 material, not current benchmark values. All active derived
+numbers are checked by `scripts/audit_v3_prose.py`.
 
 ## Exact values vs order-of-magnitude claims
 
@@ -621,8 +624,9 @@ and automatically generated `scripts/*.md`/`*.json`. The selected v3
 benchmark inputs/outputs and reports (for example `chi_to_hh_check.json`,
 `v3_benchmark.json`, `treh_error_band_v3.json`, `hard_tadpole_v3.json`,
 `repository_layout_report.json`) are intentionally tracked with `git add -f`
-so the v3 gates can be inspected from a clone. Local-only files such as
-`CLAUDE.md` are **not** part of the submission.
+so the v3 gates can be inspected from a clone. Repository notes such as
+`MAINTENANCE.md` are public maintenance history but are **not** part of the
+journal submission. Local-only files such as `CLAUDE.md` are also not submitted.
 `.gitattributes` pins `* -text` so every platform checks out byte-exact files.
 `archive/` holds the frozen v1 snapshot, v3 promotion snapshot, and the
 pre-tree-factor-4 source; `docs/v3/` holds the preserved v3 working documents;
@@ -632,7 +636,7 @@ source zip; all are kept at repository root for traceability.
 ## Main manuscript (v3; 2026-12-16, tree normalisation corrected 2026-12-17)
 
 `main.tex` is now the **active v3 main manuscript** and `main.pdf` is its
-59-page compiled PDF. The previous `main_v3.tex`/`main_v3.pdf` names were
+58-page compiled PDF. The previous `main_v3.tex`/`main_v3.pdf` names were
 promoted to `main.*`; the pre-promotion copies remain in
 `archive/v3_promotion/`. The abstract, front-matter note, body and tables now
 use one leading derivative-Higgs benchmark:
@@ -655,11 +659,12 @@ the `HuCompanion` citation has been removed.
 | Role | File |
 |---|---|
 | active v3 manuscript | `main.tex` |
-| active v3 compiled PDF | `main.pdf` (59 pages) |
+| active v3 compiled PDF | `main.pdf` (58 pages) |
 | frozen v1 original | `archive/original_v1/main.tex`, `archive/original_v1/main.pdf`, `archive/original_v1/SHA256SUMS.txt` |
 | v3 headline arithmetic check | `scripts/v3_verify.py` → `scripts/v3_benchmark.json`, `scripts/v3_verification_report.md` |
 | v3 active-claims registry | `scripts/verify_v3_claims.py` → `scripts/v3_claims_report.json`, `scripts/v3_claims_report.md` (14 claims, 0 failures) |
 | v3 regression gate | `scripts/v3_regression.py` → `scripts/v3_regression_report.md` |
+| v3 derived-prose consistency gate | `scripts/audit_v3_prose.py` → `scripts/v3_prose_audit_report.md` |
 | Higgs-channel width/rematch inputs | `scripts/chi_to_hh_check.py`, `scripts/rematch_after_higgs.py` (and their `.json` outputs in `scripts/`) |
 | Benchmark-anchored $T_{\rm reh}$ window (Table 2) | `scripts/treh_error_band_v3.py` → `scripts/treh_error_band_v3.json`, `scripts/treh_error_band_v3.md` |
 | Hard-tadpole / Ricci-displacement arithmetic recheck | `scripts/audit_hard_tadpole_v3.py` → `scripts/hard_tadpole_v3.json` |
@@ -701,6 +706,8 @@ The earlier $32\pi$ branch is retained in
 | $\lambda_0$, $H_{\rm inf}$ | $6.3808\times10^{-8}$, $1.5996\times10^{13}$ GeV | `scripts/v3_verify.py` interpolation of the same table |
 | $V_0$, $m_\chi$, $U^{1/4}$ | $4.5516\times10^{63}$ GeV$^4$, $3.1755\times10^{13}$ GeV, $8.2137\times10^{15}$ GeV | `scripts/v3_verify.py` from the action formulas |
 | $g$, $m_\psi$, $m_\psi/H_{\rm inf}$ | $3.2045\times10^{-8}$, $2.3420\times10^{10}$ GeV, $1.4641\times10^{-3}$ | `scripts/rematch_after_higgs.py` → `scripts/rematch_after_higgs.json`; ratio with benchmark $H_{\rm inf}$ in `scripts/v3_verify.py` |
+| $n_\psi/H_{\rm inf}^3$ | $1.99\times10^{-6}$ at benchmark $H_{\rm inf}$ | `rematch_after_higgs.json: n_over_H3_at_benchmark_H` (saved-spectrum value $1.85\times10^{-6}$ uses $1.6388\times10^{13}$ GeV) |
+| dilution, $H_{\rm reh}$, residual density | $5.11\times10^{-92}$, $35.3$ GeV, $8.36\times10^{-29}$ GeV$^4$ | `cosmo_model.py`; independently rechecked by `scripts/audit_v3_prose.py`; the alternative $N=51.28$ dilution is $5.37\times10^{-92}$ |
 | $T_{\rm reh}$ window and its anchor | $T=5.011\times10^9$ GeV row; $g\propto T_{\rm reh}^{-1/2}$ | `scripts/treh_error_band_v3.py` → `scripts/treh_error_band_v3.json` |
 | isocurvature energy fraction | $6.040\times10^{-14}$ | `scripts/v3_verify.py` leading stochastic-spectator estimate |
 | Minkowski Floquet band | $\kappa\simeq0.4$–$0.7$, $\mu\simeq0.13$–$0.22\,m_\chi$ | `scripts/floquet_higgs_check.py` |
@@ -718,6 +725,7 @@ python scripts\rematch_after_higgs.py
 python scripts\v3_verify.py
 python scripts\verify_v3_claims.py
 python scripts\v3_regression.py
+python scripts\audit_v3_prose.py
 python scripts\audit_repository_layout.py
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
 pdflatex -interaction=nonstopmode -halt-on-error main.tex
@@ -729,7 +737,12 @@ asserts that the v3 abstract quotes it. `verify_v3_claims.py` checks the
 14 active v3 headline/derived claims against the source artefacts, with
 rounding-level tolerances. `v3_regression.py` additionally
 recomputes the fixed-point and rematch residuals, checks the Table 1 new row,
-and rejects superseded one-pass values. Both pass.
+and rejects superseded one-pass values. `audit_v3_prose.py` covers the derived
+numbers and stale prose that the 14-headline registry does not cover: dilution,
+$H_{\rm reh}$/GW scale, $V_{\rm end}/K_{\rm end}$, the $n_s$ window, the
+anomaly-channel $N$ shift, tadpole displacement, Tremaine--Gunn estimate,
+README normalization, and legacy entry-point wording. All listed active
+checks must pass.
 
 ### What is *not* certified
 
@@ -744,10 +757,16 @@ and rejects superseded one-pass values. Both pass.
   used ordinary rather than covariant derivatives in the dimension-five
   operator, so its gauge-dependent amplitudes (including the formerly quoted
   provisional numbers) are invalid and archived under
-  `wolfram/archive/partial_derivative_invalid/`. The corrected covariant
-  simplified model (`L_SM - g_chi chi |DH|^2`) has 13 topology blocks / 208
-  particle-level diagrams and 41 one-loop 1PI vertex diagrams in Feynman
-  gauge. The full conformal-factor theory also has induced chi-fermion
+  `wolfram/archive/partial_derivative_invalid/`. The corrected-derivative
+  simplified model (`chiSM.fr`) has 13 topology blocks / 208 particle-level
+  diagrams and 41 one-loop 1PI vertex diagrams in Feynman gauge. **It still
+  uses the old coupling normalization** (`-g_chi chi |DH|^2` with
+  `gchi=1/(M_P sqrt(6+1/xi))` in `SMchi_FA.pars`), not the corrected
+  `-2 g_chi chi |DH|^2`. Its amplitudes may therefore be used only for
+  ratios (such as the finite-part/renormalization diagnostics); no absolute
+  NLO normalization may be quoted until the model is regenerated with `2*gchi`.
+  Only the trial `chiSM_ff.fr` has the coefficient `2*gchi`. The full
+  conformal-factor theory also has induced chi-fermion
   couplings; a trial model adding the linear (1-g_chi chi) Yukawa factor has
   505 particle-level diagrams and 257 noWF (1PI-candidate) diagrams. After
   correcting an evaluation-order bug, the 216 extra fermionic diagrams

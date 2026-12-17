@@ -1,0 +1,45 @@
+# v3 prose consistency audit
+
+| check | result | detail |
+|---|---|---|
+| dilution(T_reh=5.011e9, saved normalization) | PASS | 5.113347e-92 |
+| dilution at N=51.28 end density | PASS | 5.367433e-92 |
+| residual condensate density | PASS | 8.355997e-29 GeV^4 |
+| H_reh at benchmark | PASS | 35.2850 GeV |
+| preheating GW scale | PASS | 2.0998e-39 |
+| V_end at benchmark | PASS | 1.297970e+63 |
+| K_end at benchmark | PASS | 2.588254e+62 |
+| Tremaine-Gunn Q~m_psi^4 | PASS | 3.00873e+41 |
+| n_s-only 2sigma lower edge | PASS | N=44.003 |
+| n_s-only 2sigma upper edge | PASS | N=72.592 |
+| n_s 1sigma lower edge | PASS | N=48.847 |
+| anomaly-channel Delta N | PASS | 1.0574 |
+| n_psi at benchmark H | PASS | 1.987993e-06 |
+| main.tex has m_\psi\simeq1.46\times10^{-3}H_{\rm inf} | PASS | present |
+| main.tex has 5.11\times10^{-92} | PASS | present |
+| main.tex has 5.37\times10^{-92} | PASS | present |
+| main.tex has 1.99\times10^{-6} | PASS | present |
+| main.tex has 8.36\times10^{-29} | PASS | present |
+| main.tex has 2.1\times10^{-39} | PASS | present |
+| main.tex has 35.3 | PASS | present |
+| main.tex has 2.6\times10^{62} | PASS | present |
+| main.tex has 1.30\times10^{63} | PASS | present |
+| main.tex has 3.0\times10^{41} | PASS | present |
+| main.tex has \Delta N\simeq1.06 | PASS | present |
+| main.tex has N\approx44 | PASS | present |
+| main.tex has N\approx44.0 | PASS | present |
+| main.tex has 55.6 | PASS | present |
+| main.tex has 3.02N | PASS | present |
+| main.tex has \mathcal{G}\mathcal{G} | PASS | present |
+| main.tex has v3\_regression.py | PASS | present |
+| main.tex has audit\_v3\_prose.py | PASS | present |
+| main.tex stale numeric/window/entry-point strings | PASS | absent |
+| 45--56 absent from README active text | PASS | absent |
+| old README dark-matter numbers removed | PASS | old DM section absent |
+| README carries active benchmark g and m_psi | PASS | active values present |
+| README active entry point is not run_all | PASS | legacy wording absent |
+| README mentions new prose gate | PASS | present |
+| README mentions requirements.txt | PASS | present |
+| wolfram README warns about old one-loop normalization | PASS | caution present |
+
+39 checks, 0 failures

@@ -11,6 +11,10 @@ import math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+import sys
+sys.path.insert(0, str(ROOT / "scripts"))
+import cosmo_model as cm
+
 d = json.loads((ROOT / "scripts/psi_mode_oscillating.json").read_text(encoding="utf-8"))
 scan = d["scan"]
 chi = json.loads((ROOT / "scripts" / "chi_to_hh_check.json").read_text(encoding="utf-8"))
@@ -51,12 +55,24 @@ for _ in range(200):
     else:
         lo = mid
 m_star = math.sqrt(lo * hi)
+n_star = n_at(m_star)
+band = json.loads((ROOT / "scripts/treh_error_band_v3.json").read_text(encoding="utf-8"))
+anchor = next(r for r in band["rows"] if abs(r["T_reh_GeV"] - T_new) < 1e-6 * T_new)
+N_bench = anchor["N"]
+H_bench = anchor["H_inf_GeV"]
 
 out = {
     "T_old_GeV": T_old, "T_new_GeV": T_new, "m0_over_Hinf": m0,
     "n0_over_H3": n0,
     "m_over_Hinf_new": m_star,
-    "n_over_H3_new": n_at(m_star),
+    "n_over_H3_new": n_star,
+    "n_over_H3_note": "n_over_H3_new uses the saved-spectrum background H=1.6388e13 GeV.",
+    "N_benchmark": N_bench,
+    "H_inf_benchmark_GeV": H_bench,
+    "n_over_H3_at_benchmark_H": n_star * (H / H_bench) ** 3,
+    "dilution_at_Tnew": cm.dilution(T_new),
+    "dilution_at_Tnew_Nbench": cm.dilution(T_new, N_bench, chi["xi"]),
+    "normalization_note": "g_new uses the saved-spectrum matching (H=1.6388e13 GeV and the N=50 end-density reference of cosmo_model.dilution). Evaluating the dilution at N=51.28 instead raises Omega by about 5% and would lower the matched g by about 2.3%; this is the open fresh-background systematic.",
     "g_new": m_star * H / PhiV,
     "m_psi_GeV_new": m_star * H,
     "m_over_Hinf_note": "m_over_Hinf_new uses the spectrum background H_inf (1.6388e13 GeV); the benchmark m_psi/H_inf at N=51.28 (H_inf=1.60e13 GeV) is computed in v3_verify.py.",

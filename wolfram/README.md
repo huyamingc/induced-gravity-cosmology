@@ -10,6 +10,11 @@ submission package.
 - 树级宽度归一化已由旧 32π 改为正确的 8π（`ΓχHH=35.285 GeV`），
   已通过 `scripts/v3_verify.py` 等 gate 检查（详见
   [`results/tree_normalization_audit_2026_12_17.md`](results/tree_normalization_audit_2026_12_17.md)）。
+- **旧归一化警告（2026-12-17 补记）**：主 41 图模型 `chiSM.fr` / `SMchi_FA.pars`
+  仍使用修正前的 `-gchi chi |DH|^2`、`gchi=1/(M_P sqrt(6+1/xi))`；论文与树级
+  基准的正确算符是 `-2*gchi chi |DH|^2`。因此这些圈图振幅**只能用于比值**
+  （如有限部分、极点/μ 斜率等诊断），不能引用绝对 NLO 归一化；绝对宽度须先把
+  模型重新生成为 `2*gchi`。只有 trial `chiSM_ff.fr` 的 `Lchi` 系数是 `2*gchi`。
 - **一圈 O(g²) on-shell 宽度尚未闭合**，没有任何 NLO 数字进入 headline。
   41 图 1PI 以及 257 图 trial模型的有限部分仍是 Feynman 规范诊断；没有
   完整 LSZ/反项或一般 Rξ 的独立验证。

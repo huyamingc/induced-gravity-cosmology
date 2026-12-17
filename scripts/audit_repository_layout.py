@@ -48,7 +48,7 @@ def main() -> int:
           "35.3" in text and r"8\pi" in text and "main_v3.tex" not in text)
     check("main.pdf exists and is nonempty", main_pdf.exists() and main_pdf.stat().st_size > 100000)
     log = (ROOT / "main.log").read_text(encoding="utf-8", errors="replace") if (ROOT / "main.log").exists() else ""
-    check("active main.pdf is 59 pages", "Output written on main.pdf (59 pages" in log)
+    check("active main.pdf is 58 pages", "Output written on main.pdf (58 pages" in log)
     check("old main_v3.tex removed from root", not (ROOT / "main_v3.tex").exists())
     check("pre-promotion copy archived", (ROOT / "archive" / "v3_promotion" / "main_v3.tex").exists())
 

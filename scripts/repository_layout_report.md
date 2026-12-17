@@ -9,7 +9,7 @@ Checks: 19, failures: 0.
 | active main.tex is promoted v3 | OK |  |
 | active main.tex contains corrected 8pi tree-level claim | OK |  |
 | main.pdf exists and is nonempty | OK |  |
-| active main.pdf is 59 pages | OK |  |
+| active main.pdf is 58 pages | OK |  |
 | old main_v3.tex removed from root | OK |  |
 | pre-promotion copy archived | OK |  |
 | Wolfram work-area layout | OK | missing=[] |
